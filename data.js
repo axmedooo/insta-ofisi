@@ -17,7 +17,7 @@ window.OFIS = {
     kurgu: "Dışa aktarma ayarları, güvenli alanlar ve her Reels için kurgu notları hazır.",
     analist: "Başlangıç: 0 gönderi, 0 takipçi. 30 günlük hedefler ve izlenecek 5 metrik belirlendi.",
     topluluk: "Biyografi güncellendi (GitHub + LinkedIn). Yorum ve DM yanıt şablonları hazır, 5 profil işi kaldı.",
-    yetenek: "skills.sh'de Instagram ve içerik için 8 skill buldu. Hiçbirini kurmadı, sadece öneriyor."
+    yetenek: "skills.sh'de Instagram ve içerik için 8 skill buldu. Sahibinin isteğiyle en iyisi kuruldu: social (coreyhaines31/marketingskills, 65K yıldız). Diğerleri öneri olarak duruyor."
   },
   trends: [
     { format: "Build in public devlog", why: "\"Day 1, Day 2…\" serisi takip etmek için sebep verir; ilerleme görünür.", forUs: "Runeveil devlog serisi" },
@@ -160,7 +160,7 @@ window.OFIS = {
     ]
   },
   skills: [
-    { name: "social-content", pkg: "coreyhaines31/marketingskills@social-content", installs: "67K", why: "Sosyal medya içerik planı ve gönderi yazımı; en çok kurulan pazarlama skill'i." },
+    { name: "social ✅ kurulu", pkg: "coreyhaines31/marketingskills@social", installs: "67K", why: "KURULDU (10 Ara). Sosyal medya içerik planı ve gönderi yazımı; en çok kurulan pazarlama skill'i." },
     { name: "instagram-marketing", pkg: "sergebulaev/instagram-skills@instagram-marketing", installs: "1.9K", why: "Instagram'a özel büyüme ve içerik stratejisi." },
     { name: "insta-audit", pkg: "melvynx/video-agent-skills@insta-audit", installs: "3.1K", why: "Profil denetimi: bio, ızgara, Reels; birkaç gönderiden sonra işe yarar." },
     { name: "instagram-reels-publishing", pkg: "social-media-skills/skills@instagram-reels-publishing", installs: "2.3K", why: "Reels yayın kontrol listesi: kapak, açıklama, zamanlama." },
