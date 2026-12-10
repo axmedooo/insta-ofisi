@@ -47,6 +47,11 @@ th{color:var(--mut);font-weight:600}
 .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(255,255,255,.2)}
 .bar{height:6px;background:#262b31;border-radius:4px;margin-top:6px}.bar i{display:block;height:100%;border-radius:4px;background:var(--acc)}
 .chk{display:flex;gap:8px;margin:5px 0}.chk span{flex:none}
+.tab.lead{border-color:#d4af37;font-weight:600}
+.team{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:start;font-size:13px}
+.team button{background:transparent;border:0;color:var(--text);font:inherit;font-weight:600;padding:0;cursor:pointer;text-align:left;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.team button:hover{color:var(--acc)}.team button i{width:8px;height:8px;border-radius:50%}
+.team span{color:var(--mut)}
 .foot{color:var(--mut);font-size:12.5px;border-top:1px solid var(--line);padding:10px 20px}
 .foot a{color:var(--acc)}
 @media (max-width:900px){#app{grid-template-columns:1fr;grid-template-rows:58vh auto;height:auto}aside{border-left:0;border-top:1px solid var(--line)}#out{overflow:visible}}
@@ -75,6 +80,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 
 // hair styles: short, long, bun, buzz, curly
 const AGENTS=[
+ {key:'lider',name:'Ofis Lideri',role:'Ekibi yönetir: öncelikler, onayını bekleyenler, riskler',color:'#d4af37',screen:'chart2',lead:true,look:{shirt:'#1e2a3a',pants:'#1e2a3a',skin:'#e2b48e',hair:'#2b1d14',style:'short'}},
  {key:'trend',name:'Trend Avcısı',role:'Reels trendleri ve işe yarayan formatlar',color:'#e4572e',screen:'chart',look:{shirt:'#2f4858',pants:'#22252a',skin:'#d9a982',hair:'#2a1c12',style:'short'}},
  {key:'strateji',name:'İçerik Stratejisti',role:'İçerik sütunları ve haftalık plan',color:'#f2a541',screen:'calendar',look:{shirt:'#e8e2d6',pants:'#3b3f46',skin:'#f0c8a8',hair:'#5a3a22',style:'long'}},
  {key:'senarist',name:'Reels Senaristi',role:'Hook ve sahne sahne senaryo',color:'#8fb339',screen:'text',look:{shirt:'#7a2e2e',pants:'#2b2d31',skin:'#c68a64',hair:'#121212',style:'curly'}},
@@ -96,6 +102,11 @@ function pre(t){return el('pre','',t)}
 function table(head,rows){const t=el('table');const tr=el('tr');head.forEach(h=>tr.append(el('th','',h)));t.append(tr);rows.forEach(r=>{const x=el('tr');r.forEach(v=>{const td=el('td');if(v instanceof Node)td.append(v);else td.textContent=v;x.append(td)});t.append(x)});return t}
 
 const VIEWS={
+ lider(o){const L=D.leader;o.append(h3('Haftanın odağı'),el('p','',L.focus));
+  o.append(h3('Öncelikler'));const ol=el('ol');L.priorities.forEach(t=>ol.append(el('li','',t)));o.append(ol);
+  o.append(h3('Onayını bekleyenler'));const k=card();L.approvals.forEach(t=>{const r=el('div','chk');r.append(el('span','','⬜'),el('span','',t));k.append(r)});o.append(k);
+  o.append(h3('Ekip durumu'));const tm=el('div','team');AGENTS.forEach((a,i)=>{if(a.lead)return;const b=el('button');b.type='button';const d=el('i');d.style.background=a.color;b.append(d,a.name);b.onclick=()=>pick(i,true);tm.append(b,el('span','',D.status[a.key]))});o.append(tm);
+  o.append(h3('Riskler'),list(L.risks))},
  trend(o){o.append(h3('İşe yarayan formatlar'));D.trends.forEach(t=>{const c=card(t.format,t.why);c.append(el('div','',''),el('span','tag','Bizde: '+t.forUs));o.append(c)})},
  strateji(o){o.append(h3('İçerik sütunları'));D.pillars.forEach(p=>{const c=card(p.name+' · %'+p.share,p.desc);const b=el('div','bar');const i=el('i');i.style.width=p.share+'%';b.append(i);c.append(b);o.append(c)});
   o.append(h3('Haftalık plan (Bakü saati)'));o.append(table(['Tarih','Saat','Tür','Gönderi'],D.plan.map(p=>[p.date+' '+p.day,p.time,el('span','tag',p.type),p.title])))},
@@ -113,7 +124,7 @@ const VIEWS={
   o.append(h3('Yanıt şablonları'));D.community.replies.forEach(r=>{const c=card(r.when);c._row.append(copyBtn(r.text));c.append(pre(r.text));o.append(c)})},
  yetenek(o){o.append(h3('Önerilen skill\'ler (skills.sh)'));D.skills.forEach(s=>{const c=card(s.name+' · '+s.installs+' kurulum',s.why);const cmd='npx skills add '+s.pkg+' -g -y';c._row.append(copyBtn(cmd,'Komutu kopyala'));c.append(pre(cmd));o.append(c)});o.append(h3('Eklenmeyenler'),el('p','',D.skipped))}
 };
-function renderTabs(){const t=$('tabs');t.replaceChildren();AGENTS.forEach((a,i)=>{const b=el('button','tab');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===sel);const d=el('i');d.style.background=a.color;b.append(d,el('span','',a.name));b.onclick=()=>pick(i,true);t.append(b)})}
+function renderTabs(){const t=$('tabs');t.replaceChildren();AGENTS.forEach((a,i)=>{const b=el('button',a.lead?'tab lead':'tab');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===sel);const d=el('i');d.style.background=a.color;b.append(d,el('span','',a.name));b.onclick=()=>pick(i,true);t.append(b)})}
 function renderOut(){const a=AGENTS[sel],o=$('out');o.replaceChildren(el('h2','',a.name),el('p','role',a.role),el('p','status',D.status[a.key]));VIEWS[a.key](o);o.scrollTop=0}
 function pick(i,fly){sel=i;try{localStorage.setItem('io-agent',AGENTS[i].key)}catch(e){}renderTabs();renderOut();if(window.__focus)window.__focus(i,fly)}
 $('acct').textContent='@'+D.account.handle+' · '+D.account.posts+' gönderi · '+D.account.followers+' takipçi · paket: '+D.date;
@@ -251,8 +262,8 @@ function start3D(){
  // ---- private offices: each worker has a separate room, with corridors and planters between rooms
  const seats=[],seatW=[],PI=Math.PI;
  const glass2=MAT.glass.clone();glass2.side=T.DoubleSide;MAT.frost.side=T.DoubleSide;
- const ACC=['#d9d2c5','#3e4a52','#c7b8a3','#4b3f36','#e2ddd4','#5a6b5d','#2f3a46','#b49a7d','#6e5e6f'];
- const RUG=['#8a6a4f','#3f5560','#7a6a55','#5b4a40','#6b7562','#8a5a44','#465a73','#7d6a5a','#556b6b'];
+ const ACC=['#3a3226','#d9d2c5','#3e4a52','#c7b8a3','#4b3f36','#e2ddd4','#5a6b5d','#2f3a46','#b49a7d','#6e5e6f'];
+ const RUG=['#6b5a3a','#8a6a4f','#3f5560','#7a6a55','#5b4a40','#6b7562','#8a5a44','#465a73','#7d6a5a','#556b6b'];
  // a wall segment inside parent p (from x0,z0 to x1,z1): glass = full height glass with a frosted band, half = low solid wall with glass above
  const wallP=(p,x0,z0,x1,z1,type,door,lm)=>{const len=Math.hypot(x1-x0,z1-z0),g=G((x0+x1)/2,0,(z0+z1)/2,Math.atan2(-(z1-z0),x1-x0),p);
   const parts=door!=null?[[-len/2,door-.5],[door+.5,len/2]]:[[-len/2,len/2]];
@@ -296,15 +307,17 @@ function start3D(){
   const pl=new T.PointLight('#ffe2bd',.35,9,2);pl.position.set(cx,3.6,cz);S.add(pl);pls.push(pl)};
  S.updateMatrixWorld(true);
  // back row along the windows, left and right columns, one room in the middle
- room(0,-20,-14.4,6,5.2,0,['back','left']);
- room(1,-11.25,-14.4,5.5,5.2,0,['back']);
- room(2,-2.75,-14.4,5.5,5.2,0,['back']);
- room(3,19.5,-14.4,7,5.2,0,['back','right']);
- room(4,-20.4,-6,5.2,5.2,PI/2,['back']);
- room(5,-20.4,2.2,5.2,5.2,PI/2,['back']);
- room(6,20.4,-5,5.2,5.2,-PI/2,['back']);
- room(7,20.4,3.2,5.2,5.2,-PI/2,['back']);
- room(8,-7.75,-1.4,5.5,5.2,0,[]);
+ // the leader's corner office on the front wall, its glass door facing the whole floor
+ room(0,-8,14.2,7,5.4,PI,['back']);
+ room(1,-20,-14.4,6,5.2,0,['back','left']);
+ room(2,-11.25,-14.4,5.5,5.2,0,['back']);
+ room(3,-2.75,-14.4,5.5,5.2,0,['back']);
+ room(4,19.5,-14.4,7,5.2,0,['back','right']);
+ room(5,-20.4,-6,5.2,5.2,PI/2,['back']);
+ room(6,-20.4,2.2,5.2,5.2,PI/2,['back']);
+ room(7,20.4,-5,5.2,5.2,-PI/2,['back']);
+ room(8,20.4,3.2,5.2,5.2,-PI/2,['back']);
+ room(9,-7.75,-1.4,5.5,5.2,0,[]);
  // planters in the corridors between rooms
  const planter=(x,z,ry,len)=>{const g=G(x,0,z,ry);B(len,.45,.7,MAT.walnut,0,.225,0,g);B(len-.08,.02,.62,MAT.soil,0,.45,0,g,false);const top=G(0,.45,0,0,g);const n=Math.max(2,Math.round(len/1.1));for(let k=0;k<n;k++)plant(top?-len/2+(k+.5)*len/n:0,0,.75+rnd()*.3,top,MAT.walnut)};
  planter(-15.5,-14.6,PI/2,3.6);planter(-7,-14.6,PI/2,3.6);planter(1.5,-14.6,PI/2,3.6);planter(14.5,-14.6,PI/2,3.6);
@@ -370,7 +383,7 @@ function start3D(){
 
  // ---- greenery and storage in the open areas
  [[-13,6],[-3,8],[10,7.5],[11,-6],[-3,-7.2],[8,-5.5]].forEach(([x,z],i)=>plant(x,z,1+rnd()*.4,S,i%2?MAT.potDark:MAT.pot));
- shelf(S,-11,10,0,2.4);B(2.4,1.1,.5,MAT.white,-6,.55,Z1-.3);B(.7,.4,.5,M('#d9d9d6',.6),-6,1.3,Z1-.3);
+ shelf(S,-11,10,0,2.4);
 
  // ---- camera control
  const tgt=new T.Vector3(0,0.8,0),goal=tgt.clone();let th=.38,ph=.9,rad=44,radGoal=44;

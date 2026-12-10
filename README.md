@@ -1,6 +1,6 @@
 # avacenter · Instagram Office
 
-A 3D "AI office" that plans and prepares content for the **avacenter** Instagram page. Nine AI workers sit on the 32nd floor above the city. Each has a separate private office with its own color scheme, set apart from the others by corridors and planters. Every office follows the same layout: the desk faces the glass door, with a cabinet and bookshelf behind it, two guest chairs in front, a rug, a floor lamp and a plant. In the middle of the floor is a reception area with a backlit avacenter slat wall and a team table. There is also a glass meeting room, a lounge, a kitchen and a small content studio with a ring light. Click a worker to see what they produced.
+A 3D "AI office" that plans and prepares content for the **avacenter** Instagram page. Nine AI workers and their team leader sit on the 32nd floor above the city. Each has a separate private office with its own color scheme, set apart from the others by corridors and planters. Every office follows the same layout: the desk faces the glass door, with a cabinet and bookshelf behind it, two guest chairs in front, a rug, a floor lamp and a plant. In the middle of the floor is a reception area with a backlit avacenter slat wall and a team table. There is also a glass meeting room, a lounge, a kitchen and a small content studio with a ring light. Click a worker to see what they produced.
 
 **Live office:** https://axmedooo.github.io/insta-ofisi/
 **Instagram:** [@avaccenter](https://www.instagram.com/avaccenter/)
@@ -19,6 +19,7 @@ On Instagram we post what we're working on, in public: devlogs, quick C# tips, w
 
 | Worker | Job |
 | --- | --- |
+| Office Leader | Runs the team from a corner office on the front wall: the week's focus, priorities, what is waiting for the owner's approval, each worker's status and the risks |
 | Trend Hunter | Finds the Reels formats that work for developer and creator accounts |
 | Content Strategist | Content pillars and the weekly posting plan |
 | Reels Scriptwriter | Hooks and shot-by-shot scripts |

@@ -9,6 +9,7 @@ window.OFIS = {
     bio: "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   status: {
+    lider: "Ekibin bu haftaki işini topladı: plan hazır, 4 iş senin onayını bekliyor. İlk gönderi 11 Aralık Cuma 19:30'da.",
     trend: "Nişte işe yarayan 6 Reels formatını çıkardı. Canlı veri yok: vidIQ'da 1 kredi kaldı, Instagram araması 5 kredi.",
     strateji: "4 içerik sütunu ve 11-17 Aralık haftalık planı hazır: 4 Reels, 2 carousel, 1 story.",
     senarist: "3 Reels senaryosu yazdı: Runeveil devlog, aynı klibin 3 kurgusu, 60 dakikada web sitesi.",
@@ -18,6 +19,25 @@ window.OFIS = {
     analist: "Başlangıç: 0 gönderi, 0 takipçi. 30 günlük hedefler ve izlenecek 5 metrik belirlendi.",
     topluluk: "Biyografi güncellendi (GitHub + LinkedIn). Yorum ve DM yanıt şablonları hazır, 5 profil işi kaldı.",
     yetenek: "skills.sh'de Instagram ve içerik için 8 skill buldu. Sahibinin isteğiyle en iyisi kuruldu: social (coreyhaines31/marketingskills, 65K yıldız). Diğerleri öneri olarak duruyor."
+  },
+  leader: {
+    focus: "Bu haftanın tek hedefi düzenli paylaşıma başlamak: 7 günde 7 gönderi. Takipçi sayısı şimdilik ikinci planda; Instagram'ın hesabı tanıması için ilk iki hafta istikrar her şeyden önemli.",
+    priorities: [
+      "Devlog #1'i Perşembe akşamı çek: Reels Senaristi'nin 5 sahnelik planı hazır.",
+      "Carousel'ı Cuma hazırla: Görsel Tasarımcı'nın şablonu ve 7 slayt metni hazır.",
+      "Telefonda bağlantıları tıklanabilir yap: profil ziyaretlerini GitHub ve LinkedIn'e çevirir.",
+      "Her gönderiden sonraki ilk 30 dakikada yorumlara cevap ver: Topluluk Yöneticisi'nin şablonları hazır."
+    ],
+    approvals: [
+      "11 Ara 19:30 · \"Devlog #1: Runeveil\" Reels'ini çek, kurgula ve paylaş.",
+      "12 Ara 12:00 · \"5 C# things I wish I knew as a junior\" carousel'ını paylaş.",
+      "Profil kategorisini Yazılım Geliştirici ya da Dijital İçerik Üreticisi yap.",
+      "Yetenek Avcısı'nın önerdiği diğer skill'leri kurup kurmamaya karar ver."
+    ],
+    risks: [
+      "vidIQ'da 1 kredi kaldı: Trend Avcısı canlı veri alamıyor, öneriler genel formatlara dayanıyor.",
+      "Hesapta henüz gönderi yok: ilk Reels'lerin erişimi düşük olabilir, bu normal. Seriyi bırakma."
+    ]
   },
   trends: [
     { format: "Build in public devlog", why: "\"Day 1, Day 2…\" serisi takip etmek için sebep verir; ilerleme görünür.", forUs: "Runeveil devlog serisi" },
