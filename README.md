@@ -1,6 +1,6 @@
 # avacenter · Instagram Office
 
-A 3D "AI office" that plans and prepares content for the **avacenter** Instagram page. Nine AI workers sit on the 32nd floor above the city. Each has a private glass-fronted office (seven along the windows, two glass pods in the middle) with a desk, a rug, a cabinet, a guest chair and plants. The floor also has a glass meeting room, a lounge, a kitchen and a small content studio with a ring light. Click a worker to see what they produced.
+A 3D "AI office" that plans and prepares content for the **avacenter** Instagram page. Nine AI workers sit on the 32nd floor above the city. Each has a separate private office with its own color scheme, set apart from the others by corridors and planters. Every office follows the same layout: the desk faces the glass door, with a cabinet and bookshelf behind it, two guest chairs in front, a rug, a floor lamp and a plant. In the middle of the floor is a reception area with a backlit avacenter slat wall and a team table. There is also a glass meeting room, a lounge, a kitchen and a small content studio with a ring light. Click a worker to see what they produced.
 
 **Live office:** https://axmedooo.github.io/insta-ofisi/
 **Instagram:** [@avaccenter](https://www.instagram.com/avaccenter/)
