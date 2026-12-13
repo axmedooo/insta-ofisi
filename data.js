@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "Haftalık odağı yeniledi: yeni 3 Reels ve 1 carousel ile 13-19 Aralık planı hazır, onay bekleyen 4 iş var.",
-    "trend": "Reels formatlarını tazeledi: izlenme süresi, paylaşım ve seri yapısı öne çıkıyor; 5 hashtag sınırı (Aralık 2025'te duyuruldu) zaten kurallarda, yeni kural değişikliği bulunamadı.",
-    "strateji": "Sütun paylarını korudu ve 13-19 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni haftalık planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil'deki duvara sıkışma bug'ının düzeltilmesi, 'works on my machine' POV'u ve 15 saniyede C# switch expression; ayrıca 5 C# hatası carousel'ı.",
+    "lider": "14-20 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
+    "trend": "3 trend aramasıyla formatları tazeledi: sert ilk 3 saniye ve yıl sonu özetleri öne çıktı; yeni bir Instagram kural değişikliği bulunamadı, 5 hashtag sınırı zaten kurallarda.",
+    "strateji": "Sütun paylarını korudu ve 14-20 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil düşman takibi devlog'u, C# ?? operatörü ve kurgu hataları; ayrıca C# ile snake oyunu carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için ilk 3 saniye ve paylaşım sinyaline odaklanan bir ipucu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve 'it works on my machine' Reels'i için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'content calendar' ve 'social media' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için açıklamalarda anahtar kelime kullanımına odaklanan bir ipucu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve oyun fikri önerileri için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'video captions' ve 'carousel' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "Bu hafta istikrarı sürdür ve 3 yeni Reels ile iki carousel'dan oluşan bir ritim kur. Önce ilk 3 saniyeyi güçlü yap, her gönderi sonrası yorumlara 30 dakika içinde cevap ver.",
+    "focus": "Bu hafta 14-20 Aralık planına sadık kal: 3 yeni Reels ve snake oyunu carousel'ı hazır. İlk 3 saniyeyi güçlendir, her gönderi sonrası yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "13 Ara carousel'ı için Reels Senaristi'nin 5 C# hatası metnini ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Pazartesi Reels'i için Reels Senaristi'nin Runeveil bug-fix planını çek: gerçek ekran kaydı şart.",
-      "Hook'ları Trend Avcısı'nın 'ilk 3 saniye ve paylaşım' notuna göre kontrol et.",
-      "Yorumlara Topluluk Yöneticisi'nin şablonlarıyla hızlı cevap ver."
+      "14 Ara Reels'i için Reels Senaristi'nin Devlog #3 planını kullan; gerçek ekran kaydı yoksa çekimi başka güne kaydır.",
+      "16 Ara carousel'ı için Reels Senaristi'nin snake kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Hook'ları Trend Avcısı'nın 'sert ilk 3 saniye' notuna göre kontrol et.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in anahtar kelime ipucunu uygula."
     ],
     "approvals": [
-      "13 Ara 12:00 · \"5 C# mistakes juniors make (and the fix)\" carousel'ını paylaş.",
-      "14 Ara 19:30 · \"Devlog #2: Squashing my RPG's wall bug\" Reels'ini çek, kurgula ve paylaş.",
-      "Bağlantıları tıklanabilir yap, isim alanını, Öne çıkanlar'ı ve sabitleme/kategori maddelerini tamamla (checklist'te açık).",
-      "Yetenek Avcısı'nın önerdiği diğer skill'leri kurup kurmamaya karar ver."
+      "14 Ara 19:30 · \"Devlog #3: Teaching my RPG enemies to chase\" Reels'ini çek, kurgula ve paylaş.",
+      "15 Ara 19:30 · \"C# in 15 seconds: the ?? operator\" Reels'ini çek, kurgula ve paylaş.",
+      "16 Ara 12:00 · \"Build a snake game in C#: 5 core ideas\" carousel'ını paylaş.",
+      "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Runeveil bug klibini gerçek ekran kaydıyla çekmek gerekiyor; yoksa 14 Ara Reels'i başka bir güne kayar."
+      "Devlog #3 için gerçek düşman-takip kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
@@ -58,9 +58,9 @@ window.OFIS = {
       "forUs": "'It works on my machine' anı"
     },
     {
-      "format": "Kameraya hikaye anlatımı",
-      "why": "Doğrudan kameraya anlatılan kısa hikâyeler 2026'da öne çıkan formatlardan.",
-      "forUs": "Bir bug'ı nasıl bulduğumun hikâyesi"
+      "format": "Sert ilk 3 saniye + tek fikir",
+      "why": "Üçüncü taraf raporlar Reels'te güçlü hook'un erişimi belirlediğini söylüyor; izlenme süresi ve tamamlanma uzunluktan önemli.",
+      "forUs": "Her Reels'i tek bir fikir ve ilk karede hook yazısıyla aç"
     },
     {
       "format": "15 saniyede ipucu",
@@ -69,8 +69,8 @@ window.OFIS = {
     },
     {
       "format": "Yıl sonu özeti carousel'ı",
-      "why": "Aralıkta samimi, paylaşılabilir içerik öne çıkıyor.",
-      "forUs": "2026'da öğrendiğim 5 şey (yıl sonuna doğru)"
+      "why": "Aralıkta '2026 Wrapped' tarzı özet carousel'ları öne çıkıyor.",
+      "forUs": "2026'da öğrendiğim 5 şey (yıl sonuna doğru, sadece gerçek rakam ve olaylarla)"
     }
   ],
   "pillars": [
@@ -97,19 +97,11 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "13 Ara",
-      "day": "Pazar",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "5 C# mistakes juniors make (and the fix)",
-      "pillar": "C# ipuçları"
-    },
-    {
       "date": "14 Ara",
       "day": "Pazartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "Devlog #2: Squashing my RPG's wall bug",
+      "title": "Devlog #3: Teaching my RPG enemies to chase",
       "pillar": "Runeveil devlog"
     },
     {
@@ -117,7 +109,7 @@ window.OFIS = {
       "day": "Salı",
       "time": "19:30",
       "type": "Reels",
-      "title": "POV: it works on my machine",
+      "title": "C# in 15 seconds: the ?? operator",
       "pillar": "C# ipuçları"
     },
     {
@@ -125,16 +117,16 @@ window.OFIS = {
       "day": "Çarşamba",
       "time": "12:00",
       "type": "Carousel",
-      "title": "Runeveil sprites: before / after",
-      "pillar": "Runeveil devlog"
+      "title": "Build a snake game in C#: 5 core ideas",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "17 Ara",
       "day": "Perşembe",
       "time": "19:30",
       "type": "Reels",
-      "title": "C# in 15 seconds: switch expressions",
-      "pillar": "C# ipuçları"
+      "title": "3 editing mistakes that make videos feel cheap",
+      "pillar": "Video kurgu"
     },
     {
       "date": "18 Ara",
@@ -147,6 +139,14 @@ window.OFIS = {
     {
       "date": "19 Ara",
       "day": "Cumartesi",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "Runeveil sprites: before / after",
+      "pillar": "Runeveil devlog"
+    },
+    {
+      "date": "20 Ara",
+      "day": "Pazar",
       "time": "20:00",
       "type": "Story",
       "title": "Poll: C# tips or Runeveil devlog next week?",
@@ -155,101 +155,65 @@ window.OFIS = {
   ],
   "reels": [
     {
-      "title": "Devlog #2: Squashing my RPG's wall bug",
-      "length": "18 sn",
-      "hook": "My RPG character kept getting stuck in walls. Here's the fix.",
+      "title": "Devlog #3: Teaching my RPG enemies to chase",
+      "length": "20 sn",
+      "hook": "My RPG enemies just stood there. Now they hunt you.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Karakter duvara sıkışıyor (gerçek ekran kaydı)",
-          "text": "My character keeps getting stuck in walls"
+          "visual": "Düşman hareketsiz duruyor, oyuncu yanından geçiyor (gerçek ekran kaydı)",
+          "text": "My enemies just stand there"
         },
         {
           "t": "2-6 sn",
-          "visual": "Çarpışma kodunun olduğu dosya, hızlı kaydırma",
-          "text": "Time to debug"
+          "visual": "Düşman hareket kodunun olduğu dosya, hızlı kaydırma",
+          "text": "Time to teach them to chase"
         },
         {
-          "t": "6-10 sn",
-          "visual": "Hatalı satır vurgulanıyor, düzeltme yazılıyor",
-          "text": "Found it."
+          "t": "6-11 sn",
+          "visual": "Takip eden satırlar vurgulanıyor",
+          "text": "Move one step toward the player"
         },
         {
-          "t": "10-14 sn",
-          "visual": "Aynı yerde karakter artık duvardan geçmiyor",
-          "text": "Fixed."
+          "t": "11-16 sn",
+          "visual": "Oyunda düşman oyuncuyu kovalıyor",
+          "text": "Now they hunt you"
         },
         {
-          "t": "14-18 sn",
-          "visual": "Oyun ekranı, karakter dolaşıyor",
-          "text": "Devlog #2. Follow for #3."
+          "t": "16-20 sn",
+          "visual": "Oyun ekranı, oyuncu kaçıyor",
+          "text": "Devlog #3. Follow for #4."
         }
       ],
-      "caption": "Devlog #2 of building Runeveil in public.\n\nA bug I showed in Devlog #1 is finally fixed: my character no longer gets stuck in walls.\n\nWhat bug drove you crazy the longest?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #3 of building Runeveil in public.\n\nMy enemies now chase the player instead of standing around. Small change, much scarier dungeon.\n\nWhat's the first thing you'd add to a dungeon crawler?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #2: THE WALL BUG",
-      "edit": "Gerçek ekran kaydı kullan (sahte bug gösterme). Önce-sonra aynı noktada, yan yana ya da arka arkaya. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
+      "cover": "DEVLOG #3: ENEMIES CHASE",
+      "edit": "Sadece gerçekten yaptığın ve kaydettiğin özelliği göster; kayıt yoksa bu Reels'i çekme, başka güne kaydır. Önce-sonra aynı sahnede arka arkaya. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
     },
     {
-      "title": "POV: it works on my machine",
+      "title": "C# in 15 seconds: the ?? operator",
       "length": "15 sn",
-      "hook": "POV: it works on my machine.",
+      "hook": "Stop writing null checks the long way in C#.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Sen kameraya bakıyorsun, laptop açık",
-          "text": "POV: it works on my machine"
-        },
-        {
-          "t": "2-5 sn",
-          "visual": "Terminalde program sorunsuz çalışıyor",
-          "text": "Me: ✅"
-        },
-        {
-          "t": "5-9 sn",
-          "visual": "Başka ekranda hata mesajı (kendi test projen)",
-          "text": "Everyone else: ❌"
-        },
-        {
-          "t": "9-12 sn",
-          "visual": "Alnına elini koyuyorsun",
-          "text": "Different setup. Same code."
-        },
-        {
-          "t": "12-15 sn",
-          "visual": "Laptop kapanıyor",
-          "text": "What's your worst 'works on my machine'?"
-        }
-      ],
-      "caption": "Every dev has been here.\n\nSame code, different machine, different result.\n\nWhat's your worst 'works on my machine' story?",
-      "hashtags": "#programming #developerlife #coding #csharp #juniordev",
-      "cover": "IT WORKS ON MY MACHINE",
-      "edit": "Kendi çektiğin görüntüler ve kendi ekranın. Hata mesajı sahnesinde kısa zoom. Müzik: Instagram kütüphanesinden hafif komik/lo-fi, düşük ses."
-    },
-    {
-      "title": "C# in 15 seconds: switch expressions",
-      "length": "15 sn",
-      "hook": "Stop writing long if-else chains in C#.",
-      "shots": [
-        {
-          "t": "0-2 sn",
-          "visual": "Uzun if-else zinciri ekranda",
-          "text": "Stop writing this in C#"
+          "visual": "Uzun if (name == null) bloğu ekranda",
+          "text": "Stop writing null checks like this"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: if (score >= 90) return \"A\"; else if...",
+          "visual": "Kod: string display; if (name == null) display = \"Guest\"; else display = name;",
           "text": "Too long"
         },
         {
           "t": "6-11 sn",
-          "visual": "Switch expression ile yeniden yazım",
-          "text": "score switch { >= 90 => \"A\", >= 80 => \"B\", _ => \"C\" }"
+          "visual": "Yeniden yazım: var display = name ?? \"Guest\";",
+          "text": "name ?? \"Guest\""
         },
         {
           "t": "11-14 sn",
           "visual": "Kod çalışıyor, çıktı görünüyor",
-          "text": "Same result. 1 expression."
+          "text": "Same result. One line."
         },
         {
           "t": "14-15 sn",
@@ -257,25 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "A C# switch expression with relational patterns:\n\nvar grade = score switch { >= 90 => \"A\", >= 80 => \"B\", _ => \"C\" };\n\nShorter than an if-else chain. Did you know this one?",
+      "caption": "The null-coalescing operator in C#:\n\nvar display = name ?? \"Guest\";\n\nIf name is null, you get \"Guest\". Otherwise you get name. Did you know this one?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# SWITCH EXPRESSION",
-      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Ekran kaydını 1080x1920'ye kırp. Müzik: Instagram kütüphanesinden sakin lo-fi."
+      "cover": "C# THE ?? OPERATOR",
+      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Ekran kaydını 1080x1920'ye kırp, önce uzun hali sonra kısa hali göster. Müzik: Instagram kütüphanesinden sakin lo-fi."
+    },
+    {
+      "title": "3 editing mistakes that make videos feel cheap",
+      "length": "18 sn",
+      "hook": "Three editing mistakes that make your video feel cheap.",
+      "shots": [
+        {
+          "t": "0-2 sn",
+          "visual": "Sen kameraya bakıyorsun, arkada kurgu programı",
+          "text": "3 edits that feel cheap"
+        },
+        {
+          "t": "2-6 sn",
+          "visual": "Kendi klibinde çok uzun, sessiz giriş",
+          "text": "1. Slow start"
+        },
+        {
+          "t": "6-10 sn",
+          "visual": "Kendi klibinde ses seviyesi dengesiz, müzik sesi bastırıyor",
+          "text": "2. Music louder than voice"
+        },
+        {
+          "t": "10-14 sn",
+          "visual": "Kendi klibinde ardı ardına aşırı geçiş efektleri",
+          "text": "3. Transition on every cut"
+        },
+        {
+          "t": "14-18 sn",
+          "visual": "Düzeltilmiş temiz versiyon",
+          "text": "Fix these three. Follow for more edits."
+        }
+      ],
+      "caption": "Three editing mistakes I try to avoid:\n\n1. A slow start\n2. Music louder than the voice\n3. A fancy transition on every cut\n\nWhich one do you still do?",
+      "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
+      "cover": "3 EDITS THAT FEEL CHEAP",
+      "edit": "Hatalı örnekleri kendi eski ya da bilerek bozduğun kliplerinle göster, başkasının videosunu kullanma. Son sahnede düzeltilmiş versiyon. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
     }
   ],
   "carousel": {
-    "title": "5 C# mistakes juniors make (and the fix)",
+    "title": "Build a snake game in C#: 5 core ideas",
     "slides": [
-      "5 C# mistakes juniors make (and the fix)",
-      "1 · Editing a list while looping\nforeach (var x in list) list.Remove(x); // throws\nFix: list.RemoveAll(x => x < 0);",
-      "2 · Empty catch blocks\ncatch (Exception) { }\nFix: log it or handle it.",
-      "3 · Comparing doubles with ==\nif (a == b) // risky\nFix: Math.Abs(a - b) < 0.0001",
-      "4 · Forgetting to dispose\nusing var file = File.OpenRead(path);\nIt closes itself at the end of the scope.",
-      "5 · Magic numbers\nif (state == 3) // what is 3?\nFix: use an enum like State.Running",
-      "Save this for your next code review.\nFollow for more junior-to-pro notes."
+      "Build a snake game in C#: 5 core ideas",
+      "1 · The game loop is a while loop\nwhile (running)\n{\n    Update();\n    Draw();\n    Thread.Sleep(100);\n}",
+      "2 · Store the snake as a list of points\nvar body = new List<(int X, int Y)>();\nbody.Add((10, 5));",
+      "3 · Move = add a head, drop the tail\nbody.Insert(0, newHead);\nbody.RemoveAt(body.Count - 1);",
+      "4 · Read keys without blocking\nif (Console.KeyAvailable)\n{\n    var key = Console.ReadKey(true).Key;\n}",
+      "5 · Hide the blinking cursor\nConsole.CursorVisible = false;",
+      "Save this if you want to build your own.\nFollow for more junior-to-pro notes."
     ],
-    "caption": "Mistakes I see (and make) all the time in C#. Save it for later.\n\nWhich one has bitten you?",
-    "hashtags": "#csharp #dotnet #programming #coding #learntocode"
+    "caption": "The core ideas behind a terminal snake game in C#. Small project, lots of fundamentals.\n\nWhat should I build next in the console?",
+    "hashtags": "#csharp #dotnet #programming #coding #gamedev"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #2 kapağı arka planı",
-        "text": "Dark pixel art dungeon wall with a glowing crack of amber light, empty center area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #3 kapağı arka planı",
+        "text": "Dark pixel art dungeon corridor with torchlight and a faint red glow at the far end, empty center area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "C# hatalar carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with subtle teal code-like grid lines fading out, soft film grain, 1080x1350, no text"
+        "for": "Snake game carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with a faint teal pixel grid and a subtle snake-shaped trail of dots, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "POV Reels kapağı",
-        "text": "Moody dark desk with a glowing laptop, warm amber lamp, shallow depth of field, empty top area for text, vertical, no text, no people"
+        "for": "Editing mistakes Reels kapağı",
+        "text": "Dark video editing timeline with colorful clip blocks out of focus, warm amber highlight, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta her Reels'in ilk 3 saniyesine bak: atlama oranı yüksekse hook'u kısalt. Pazar günü paylaşım ve kaydetme sayılarını karşılaştır, en çok paylaşılan formatı tekrarla."
+    "notes": "Bu hafta Reels açıklamalarına anahtar kelimeler ekle (ör. C# switch, game dev devlog): açıklama artık arama için de okunuyor. Her gönderi sonrası 48 saat içinde ilk 3 saniye atlama oranını not et ve en iyi hook'u tekrar kullan."
   },
   "community": {
     "checklist": [
@@ -415,6 +415,10 @@ window.OFIS = {
       {
         "when": "'Works on my machine' hikâyesi",
         "text": "Ha, I feel that! What fixed it in the end?"
+      },
+      {
+        "when": "Oyun fikri önerisi",
+        "text": "Love that idea! Adding it to my Runeveil list. What would you want it to do?"
       }
     ]
   },
