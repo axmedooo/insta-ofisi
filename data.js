@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "14-20 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
-    "trend": "3 trend aramasıyla formatları tazeledi: sert ilk 3 saniye ve yıl sonu özetleri öne çıktı; yeni bir Instagram kural değişikliği bulunamadı, 5 hashtag sınırı zaten kurallarda.",
-    "strateji": "Sütun paylarını korudu ve 14-20 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil düşman takibi devlog'u, C# ?? operatörü ve kurgu hataları; ayrıca C# ile snake oyunu carousel'ı.",
+    "lider": "15-21 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
+    "trend": "2 trend aramasıyla formatları tazeledi: yıl sonu 'Wrapped' özetleri ve gizli mesaj/yazı vurgulu Reels'ler öne çıktı; kaynaklar özgün olmayan içerik denetiminin sıkılaştığını söylüyor (resmi duyuru bulunamadı), 5 hashtag sınırı zaten kurallarda.",
+    "strateji": "Sütun paylarını korudu ve 15-21 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil sağlık çubuğu devlog'u, C# string interpolation ve J-cut kurgu hilesi; ayrıca C# ile bütçe takipçisi carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için açıklamalarda anahtar kelime kullanımına odaklanan bir ipucu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve oyun fikri önerileri için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'video captions' ve 'carousel' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için ilk 3 saniye ve kaydetme sinyaline odaklanan bir ipucu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve kod sorusu için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'instagram' ve 'short form video' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "Bu hafta 14-20 Aralık planına sadık kal: 3 yeni Reels ve snake oyunu carousel'ı hazır. İlk 3 saniyeyi güçlendir, her gönderi sonrası yorumlara 30 dakika içinde cevap ver.",
+    "focus": "Bu hafta 15-21 Aralık planına sadık kal: 3 yeni Reels ve bütçe takipçisi carousel'ı hazır. Hesapta henüz gönderi yok, bu yüzden önce ilk Reels'i yayına al ve her gönderi sonrası yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "14 Ara Reels'i için Reels Senaristi'nin Devlog #3 planını kullan; gerçek ekran kaydı yoksa çekimi başka güne kaydır.",
-      "16 Ara carousel'ı için Reels Senaristi'nin snake kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Hook'ları Trend Avcısı'nın 'sert ilk 3 saniye' notuna göre kontrol et.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in anahtar kelime ipucunu uygula."
+      "15 Ara Reels'i için Reels Senaristi'nin Devlog #4 planını kullan; gerçek sağlık çubuğu kaydı yoksa çekimi başka güne kaydır.",
+      "17 Ara carousel'ı için Reels Senaristi'nin bütçe takipçisi kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Hook'ları Trend Avcısı'nın 'sert ilk 3 saniye' notuna göre kontrol et; yıl sonu özeti carousel'ını 19 Ara'ya sakla.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in ilk 3 saniye ipucunu uygula."
     ],
     "approvals": [
-      "14 Ara 19:30 · \"Devlog #3: Teaching my RPG enemies to chase\" Reels'ini çek, kurgula ve paylaş.",
-      "15 Ara 19:30 · \"C# in 15 seconds: the ?? operator\" Reels'ini çek, kurgula ve paylaş.",
-      "16 Ara 12:00 · \"Build a snake game in C#: 5 core ideas\" carousel'ını paylaş.",
+      "15 Ara 19:30 · \"Devlog #4: Giving my RPG a health bar\" Reels'ini çek, kurgula ve paylaş.",
+      "16 Ara 19:30 · \"C# in 15 seconds: string interpolation\" Reels'ini çek, kurgula ve paylaş.",
+      "17 Ara 12:00 · \"Build a budget tracker in C#: 5 core ideas\" carousel'ını paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #3 için gerçek düşman-takip kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
+      "Devlog #4 için gerçek sağlık çubuğu kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
@@ -53,13 +53,13 @@ window.OFIS = {
       "forUs": "Ham klip → kurgu, eski sprite → yeni sprite"
     },
     {
-      "format": "POV: junior developer",
-      "why": "Yazılımcı topluluğu kendini görür, paylaşılan bir tür.",
-      "forUs": "'It works on my machine' anı"
+      "format": "Ekranda yazı vurgusu / gizli mesaj",
+      "why": "Yazı vurgulu ve merak uyandıran Reels'ler tekrar izlenmeyi artırıyor (trend blogları).",
+      "forUs": "Kodda önemli satırı vurgula, son karede küçük bir sürpriz yazı bırak"
     },
     {
       "format": "Sert ilk 3 saniye + tek fikir",
-      "why": "Üçüncü taraf raporlar Reels'te güçlü hook'un erişimi belirlediğini söylüyor; izlenme süresi ve tamamlanma uzunluktan önemli.",
+      "why": "Kaynaklar güçlü hook'lu kısa Reels'lerin erişimde öne çıktığını, izlenme süresi, kaydetme ve paylaşımın önemli olduğunu söylüyor.",
       "forUs": "Her Reels'i tek bir fikir ve ilk karede hook yazısıyla aç"
     },
     {
@@ -68,9 +68,9 @@ window.OFIS = {
       "forUs": "Tek C# ipucu, ekranda kod"
     },
     {
-      "format": "Yıl sonu özeti carousel'ı",
-      "why": "Aralıkta '2026 Wrapped' tarzı özet carousel'ları öne çıkıyor.",
-      "forUs": "2026'da öğrendiğim 5 şey (yıl sonuna doğru, sadece gerçek rakam ve olaylarla)"
+      "format": "Yıl sonu 'Wrapped' özeti carousel'ı",
+      "why": "Aralıkta '2026 Wrapped' tarzı özet gönderileri öne çıkıyor (trend blogları).",
+      "forUs": "2026'da yaptığım projeler (sadece gerçek proje ve olaylarla, uydurma rakam yok)"
     }
   ],
   "pillars": [
@@ -97,52 +97,44 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "14 Ara",
-      "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #3: Teaching my RPG enemies to chase",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "15 Ara",
       "day": "Salı",
       "time": "19:30",
       "type": "Reels",
-      "title": "C# in 15 seconds: the ?? operator",
-      "pillar": "C# ipuçları"
+      "title": "Devlog #4: Giving my RPG a health bar",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "16 Ara",
       "day": "Çarşamba",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "Build a snake game in C#: 5 core ideas",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: string interpolation",
       "pillar": "C# ipuçları"
     },
     {
       "date": "17 Ara",
       "day": "Perşembe",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "3 editing mistakes that make videos feel cheap",
-      "pillar": "Video kurgu"
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "Build a budget tracker in C#: 5 core ideas",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "18 Ara",
       "day": "Cuma",
       "time": "19:30",
       "type": "Reels",
-      "title": "My AI office makes YouTube Shorts",
-      "pillar": "Web işleri"
+      "title": "The J-cut: make your edits feel smooth",
+      "pillar": "Video kurgu"
     },
     {
       "date": "19 Ara",
       "day": "Cumartesi",
       "time": "12:00",
       "type": "Carousel",
-      "title": "Runeveil sprites: before / after",
-      "pillar": "Runeveil devlog"
+      "title": "My 2026 in code: projects I actually built",
+      "pillar": "Web işleri"
     },
     {
       "date": "20 Ara",
@@ -151,69 +143,77 @@ window.OFIS = {
       "type": "Story",
       "title": "Poll: C# tips or Runeveil devlog next week?",
       "pillar": "Runeveil devlog"
+    },
+    {
+      "date": "21 Ara",
+      "day": "Pazartesi",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "My AI office makes YouTube Shorts",
+      "pillar": "Web işleri"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #3: Teaching my RPG enemies to chase",
+      "title": "Devlog #4: Giving my RPG a health bar",
       "length": "20 sn",
-      "hook": "My RPG enemies just stood there. Now they hunt you.",
+      "hook": "My RPG hero could not tell how hurt he was. Now he can.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Düşman hareketsiz duruyor, oyuncu yanından geçiyor (gerçek ekran kaydı)",
-          "text": "My enemies just stand there"
+          "visual": "Oyuncu hasar alıyor ama ekranda hiçbir gösterge yok (gerçek ekran kaydı)",
+          "text": "I have no idea how hurt I am"
         },
         {
           "t": "2-6 sn",
-          "visual": "Düşman hareket kodunun olduğu dosya, hızlı kaydırma",
-          "text": "Time to teach them to chase"
+          "visual": "Sağlık çubuğunu çizen kod dosyası, hızlı kaydırma",
+          "text": "Time to add a health bar"
         },
         {
           "t": "6-11 sn",
-          "visual": "Takip eden satırlar vurgulanıyor",
-          "text": "Move one step toward the player"
+          "visual": "Çubuğun genişliğini hesaplayan satır vurgulanıyor",
+          "text": "Width = health / max health"
         },
         {
           "t": "11-16 sn",
-          "visual": "Oyunda düşman oyuncuyu kovalıyor",
-          "text": "Now they hunt you"
+          "visual": "Oyunda hasar alınca çubuk küçülüyor",
+          "text": "Now I can see it drop"
         },
         {
           "t": "16-20 sn",
-          "visual": "Oyun ekranı, oyuncu kaçıyor",
-          "text": "Devlog #3. Follow for #4."
+          "visual": "Oyun ekranı, çubuk kırmızıya dönüyor",
+          "text": "Devlog #4. Follow for #5."
         }
       ],
-      "caption": "Devlog #3 of building Runeveil in public.\n\nMy enemies now chase the player instead of standing around. Small change, much scarier dungeon.\n\nWhat's the first thing you'd add to a dungeon crawler?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #4 of building Runeveil in public.\n\nThe hero finally has a health bar, so you can see the danger coming. Tiny UI change, big difference in how the game feels.\n\nWhat's the one UI element you can't play an RPG without?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #3: ENEMIES CHASE",
+      "cover": "DEVLOG #4: HEALTH BAR",
       "edit": "Sadece gerçekten yaptığın ve kaydettiğin özelliği göster; kayıt yoksa bu Reels'i çekme, başka güne kaydır. Önce-sonra aynı sahnede arka arkaya. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: the ?? operator",
+      "title": "C# in 15 seconds: string interpolation",
       "length": "15 sn",
-      "hook": "Stop writing null checks the long way in C#.",
+      "hook": "Stop gluing strings together with + in C#.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Uzun if (name == null) bloğu ekranda",
-          "text": "Stop writing null checks like this"
+          "visual": "Uzun + ile birleştirilmiş string satırı ekranda",
+          "text": "Stop gluing strings with +"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: string display; if (name == null) display = \"Guest\"; else display = name;",
-          "text": "Too long"
+          "visual": "Kod: var msg = \"Hi \" + name + \", you are \" + age + \" years old\";",
+          "text": "Hard to read"
         },
         {
           "t": "6-11 sn",
-          "visual": "Yeniden yazım: var display = name ?? \"Guest\";",
-          "text": "name ?? \"Guest\""
+          "visual": "Yeniden yazım: var msg = $\"Hi {name}, you are {age} years old\";",
+          "text": "$\"Hi {name}\""
         },
         {
           "t": "11-14 sn",
           "visual": "Kod çalışıyor, çıktı görünüyor",
-          "text": "Same result. One line."
+          "text": "Same result. Much cleaner."
         },
         {
           "t": "14-15 sn",
@@ -221,61 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "The null-coalescing operator in C#:\n\nvar display = name ?? \"Guest\";\n\nIf name is null, you get \"Guest\". Otherwise you get name. Did you know this one?",
+      "caption": "String interpolation in C#:\n\nvar msg = $\"Hi {name}, you are {age} years old\";\n\nPut the variables right inside the string with $ and {}. Way easier to read than + everywhere. Which one do you use?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# THE ?? OPERATOR",
-      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Ekran kaydını 1080x1920'ye kırp, önce uzun hali sonra kısa hali göster. Müzik: Instagram kütüphanesinden sakin lo-fi."
+      "cover": "C# STRING INTERPOLATION",
+      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Ekran kaydını 1080x1920'ye kırp, önce + ile yazılmış hali sonra $ ile yazılmış hali göster. Müzik: Instagram kütüphanesinden sakin lo-fi."
     },
     {
-      "title": "3 editing mistakes that make videos feel cheap",
+      "title": "The J-cut: make your edits feel smooth",
       "length": "18 sn",
-      "hook": "Three editing mistakes that make your video feel cheap.",
+      "hook": "This one edit makes your video feel professional.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Sen kameraya bakıyorsun, arkada kurgu programı",
-          "text": "3 edits that feel cheap"
+          "visual": "Sen kameraya bakıyorsun, arkada kurgu zaman çizelgesi",
+          "text": "The J-cut"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kendi klibinde çok uzun, sessiz giriş",
-          "text": "1. Slow start"
+          "visual": "Kendi klibinde sert kesim: ses ve görüntü aynı anda değişiyor",
+          "text": "Normal cut: sound and picture together"
         },
         {
-          "t": "6-10 sn",
-          "visual": "Kendi klibinde ses seviyesi dengesiz, müzik sesi bastırıyor",
-          "text": "2. Music louder than voice"
+          "t": "6-11 sn",
+          "visual": "Zaman çizelgesinde sesi bir saniye öne çekiyorsun",
+          "text": "Pull the audio earlier"
         },
         {
-          "t": "10-14 sn",
-          "visual": "Kendi klibinde ardı ardına aşırı geçiş efektleri",
-          "text": "3. Transition on every cut"
+          "t": "11-15 sn",
+          "visual": "Aynı klip, bu sefer ses önce geliyor, görüntü sonra",
+          "text": "Hear it first, then see it"
         },
         {
-          "t": "14-18 sn",
-          "visual": "Düzeltilmiş temiz versiyon",
-          "text": "Fix these three. Follow for more edits."
+          "t": "15-18 sn",
+          "visual": "Yan yana karşılaştırma",
+          "text": "Smoother. Follow for more edits."
         }
       ],
-      "caption": "Three editing mistakes I try to avoid:\n\n1. A slow start\n2. Music louder than the voice\n3. A fancy transition on every cut\n\nWhich one do you still do?",
+      "caption": "The J-cut: let the audio of the next clip start before the picture changes.\n\nIt makes cuts feel smooth instead of abrupt, and it costs nothing.\n\nDid you know this trick, or is it new to you?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "3 EDITS THAT FEEL CHEAP",
-      "edit": "Hatalı örnekleri kendi eski ya da bilerek bozduğun kliplerinle göster, başkasının videosunu kullanma. Son sahnede düzeltilmiş versiyon. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
+      "cover": "THE J-CUT TRICK",
+      "edit": "Kendi kliplerinle çalış, başkasının videosunu kullanma. Zaman çizelgesinde ses ve görüntü kanallarının nasıl ayrıldığını ekranda göster. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
     }
   ],
   "carousel": {
-    "title": "Build a snake game in C#: 5 core ideas",
+    "title": "Build a budget tracker in C#: 5 core ideas",
     "slides": [
-      "Build a snake game in C#: 5 core ideas",
-      "1 · The game loop is a while loop\nwhile (running)\n{\n    Update();\n    Draw();\n    Thread.Sleep(100);\n}",
-      "2 · Store the snake as a list of points\nvar body = new List<(int X, int Y)>();\nbody.Add((10, 5));",
-      "3 · Move = add a head, drop the tail\nbody.Insert(0, newHead);\nbody.RemoveAt(body.Count - 1);",
-      "4 · Read keys without blocking\nif (Console.KeyAvailable)\n{\n    var key = Console.ReadKey(true).Key;\n}",
-      "5 · Hide the blinking cursor\nConsole.CursorVisible = false;",
+      "Build a budget tracker in C#: 5 core ideas",
+      "1 · Model an expense with a record\nrecord Expense(string Category, decimal Amount);",
+      "2 · Keep them in a list\nvar expenses = new List<Expense>();\nexpenses.Add(new Expense(\"Food\", 12.5m));",
+      "3 · Total with LINQ\nusing System.Linq;\n\ndecimal total = expenses.Sum(e => e.Amount);",
+      "4 · Group by category\nvar byCategory = expenses\n    .GroupBy(e => e.Category)\n    .Select(g => new { g.Key, Sum = g.Sum(e => e.Amount) });",
+      "5 · Parse input safely\nif (decimal.TryParse(input, out var amount))\n{\n    expenses.Add(new Expense(\"Food\", amount));\n}",
       "Save this if you want to build your own.\nFollow for more junior-to-pro notes."
     ],
-    "caption": "The core ideas behind a terminal snake game in C#. Small project, lots of fundamentals.\n\nWhat should I build next in the console?",
-    "hashtags": "#csharp #dotnet #programming #coding #gamedev"
+    "caption": "The core ideas behind a terminal budget tracker in C#. Small project, lots of fundamentals: records, lists, LINQ and safe parsing.\n\nWhat should I build next in the console?",
+    "hashtags": "#csharp #dotnet #programming #coding #learntocode"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #3 kapağı arka planı",
-        "text": "Dark pixel art dungeon corridor with torchlight and a faint red glow at the far end, empty center area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #4 kapağı arka planı",
+        "text": "Dark pixel art dungeon room with a glowing red heart shape on the floor and soft torchlight, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "Snake game carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with a faint teal pixel grid and a subtle snake-shaped trail of dots, soft film grain, 1080x1350, no text"
+        "for": "Budget tracker carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal grid lines and small scattered coin-shaped dots, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Editing mistakes Reels kapağı",
-        "text": "Dark video editing timeline with colorful clip blocks out of focus, warm amber highlight, empty top area for text, vertical, no text, no people"
+        "for": "J-cut Reels kapağı",
+        "text": "Dark video editing timeline with two overlapping audio and video tracks, warm amber highlight on the overlap, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta Reels açıklamalarına anahtar kelimeler ekle (ör. C# switch, game dev devlog): açıklama artık arama için de okunuyor. Her gönderi sonrası 48 saat içinde ilk 3 saniye atlama oranını not et ve en iyi hook'u tekrar kullan."
+    "notes": "Bu hafta her Reels'in ilk karesine hook yazısını koy ve her gönderiden 48 saat sonra ilk 3 saniye atlama oranı ile kaydetme sayısını not et; kaydedilen konuyu (C# ipuçları gibi) bir sonraki hafta tekrar işle."
   },
   "community": {
     "checklist": [
@@ -419,6 +419,10 @@ window.OFIS = {
       {
         "when": "Oyun fikri önerisi",
         "text": "Love that idea! Adding it to my Runeveil list. What would you want it to do?"
+      },
+      {
+        "when": "Kod sorusu (C# ipucu altında)",
+        "text": "Great question! Both work, but I prefer the shorter one because it's easier to read. I'll cover the details in a future tip."
       }
     ]
   },
