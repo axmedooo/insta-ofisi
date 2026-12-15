@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,46 +11,51 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "15-21 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
-    "trend": "2 trend aramasıyla formatları tazeledi: yıl sonu 'Wrapped' özetleri ve gizli mesaj/yazı vurgulu Reels'ler öne çıktı; kaynaklar özgün olmayan içerik denetiminin sıkılaştığını söylüyor (resmi duyuru bulunamadı), 5 hashtag sınırı zaten kurallarda.",
-    "strateji": "Sütun paylarını korudu ve 15-21 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil sağlık çubuğu devlog'u, C# string interpolation ve J-cut kurgu hilesi; ayrıca C# ile bütçe takipçisi carousel'ı.",
+    "lider": "16-22 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
+    "trend": "2 trend aramasıyla formatları tazeledi: seri/bağlantılı Reels ve orijinal içerik + DM paylaşımı öne çıktı; Instagram'ın 'Your Algorithm' kontrolleri duyuruldu ama hashtag/süre kurallarında yeni resmi değişiklik bulunamadı.",
+    "strateji": "Sütun paylarını korudu ve 16-22 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil game over ekranı devlog'u, C# ?. operatörü ve speed ramp kurgu hilesi; ayrıca 5 LINQ metodu carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için ilk 3 saniye ve kaydetme sinyaline odaklanan bir ipucu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve kod sorusu için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'instagram' ve 'short form video' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için paylaşım (DM) ve kaydetme sinyaline odaklanan bir ipucu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve null/hata soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'hashtags' ve 'carousel' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "Bu hafta 15-21 Aralık planına sadık kal: 3 yeni Reels ve bütçe takipçisi carousel'ı hazır. Hesapta henüz gönderi yok, bu yüzden önce ilk Reels'i yayına al ve her gönderi sonrası yorumlara 30 dakika içinde cevap ver.",
+    "focus": "Bu hafta 16-22 Aralık planını uygula: 3 yeni Reels ve LINQ carousel'ı hazır. Hesapta henüz gönderi yok, bu yüzden önce ilk Reels'i yayına al ve her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "15 Ara Reels'i için Reels Senaristi'nin Devlog #4 planını kullan; gerçek sağlık çubuğu kaydı yoksa çekimi başka güne kaydır.",
-      "17 Ara carousel'ı için Reels Senaristi'nin bütçe takipçisi kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Hook'ları Trend Avcısı'nın 'sert ilk 3 saniye' notuna göre kontrol et; yıl sonu özeti carousel'ını 19 Ara'ya sakla.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in ilk 3 saniye ipucunu uygula."
+      "16 Ara Reels'i için Reels Senaristi'nin Devlog #5 planını kullan; gerçek ölüm ekranı kaydı yoksa çekimi başka güne kaydır.",
+      "18 Ara carousel'ı için Reels Senaristi'nin LINQ kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Trend Avcısı'nın seri ve paylaşım notuna göre her Reels'in sonuna bir sonraki bölüm teaser'ı ekle.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in paylaşım ipucunu uygula."
     ],
     "approvals": [
-      "15 Ara 19:30 · \"Devlog #4: Giving my RPG a health bar\" Reels'ini çek, kurgula ve paylaş.",
-      "16 Ara 19:30 · \"C# in 15 seconds: string interpolation\" Reels'ini çek, kurgula ve paylaş.",
-      "17 Ara 12:00 · \"Build a budget tracker in C#: 5 core ideas\" carousel'ını paylaş.",
+      "16 Ara 19:30 · \"Devlog #5: Adding a game over screen to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "17 Ara 19:30 · \"C# in 15 seconds: the ?. operator\" Reels'ini çek, kurgula ve paylaş.",
+      "18 Ara 12:00 · \"5 LINQ methods I use every week\" carousel'ını paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #4 için gerçek sağlık çubuğu kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
+      "Devlog #5 için gerçek ölüm ekranı kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
     {
-      "format": "Build in public devlog",
-      "why": "Seri yapısı izleyiciyi sonraki bölüm için geri getirir.",
-      "forUs": "Runeveil devlog serisi"
+      "format": "Seri / bağlantılı Reels (build in public)",
+      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek 2026 trend yazılarında öne çıkıyor; Instagram'ın bağlantılı Reels özelliği seriyi destekliyor.",
+      "forUs": "Runeveil devlog serisi, her bölümün sonunda bir sonraki bölümün teaser'ı"
+    },
+    {
+      "format": "Orijinal içerik + paylaşım (DM) sinyali",
+      "why": "Instagram orijinal içeriği öne çıkaracağını açıkladı; üçüncü taraf rehberler DM ile paylaşımın takipçi olmayanlara erişimde beğeniden önemli olduğunu söylüyor.",
+      "forUs": "Kendi kayıtların ve kodun; 'bunu bir arkadaşına gönder' tarzı doğal CTA"
     },
     {
       "format": "Before / After",
       "why": "Sonuç ilk 3 saniyede görünür, kaydetme ve paylaşma yüksek olur.",
-      "forUs": "Ham klip → kurgu, eski sprite → yeni sprite"
+      "forUs": "Ham klip → kurgu, kötü hata mesajı → düzeltilmiş kod"
     },
     {
       "format": "Ekranda yazı vurgusu / gizli mesaj",
@@ -58,18 +63,13 @@ window.OFIS = {
       "forUs": "Kodda önemli satırı vurgula, son karede küçük bir sürpriz yazı bırak"
     },
     {
-      "format": "Sert ilk 3 saniye + tek fikir",
-      "why": "Kaynaklar güçlü hook'lu kısa Reels'lerin erişimde öne çıktığını, izlenme süresi, kaydetme ve paylaşımın önemli olduğunu söylüyor.",
-      "forUs": "Her Reels'i tek bir fikir ve ilk karede hook yazısıyla aç"
-    },
-    {
       "format": "15 saniyede ipucu",
-      "why": "Kısa, kaydedilir, tekrar izlenir.",
+      "why": "Kısa, kaydedilir, tekrar izlenir; tek fikirle başlayan Reels yapı olarak trend sesten daha çok işe yarıyor.",
       "forUs": "Tek C# ipucu, ekranda kod"
     },
     {
       "format": "Yıl sonu 'Wrapped' özeti carousel'ı",
-      "why": "Aralıkta '2026 Wrapped' tarzı özet gönderileri öne çıkıyor (trend blogları).",
+      "why": "Aralıkta yıl sonu özet gönderileri öne çıkıyor (trend blogları).",
       "forUs": "2026'da yaptığım projeler (sadece gerçek proje ve olaylarla, uydurma rakam yok)"
     }
   ],
@@ -97,44 +97,36 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "15 Ara",
-      "day": "Salı",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #4: Giving my RPG a health bar",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "16 Ara",
       "day": "Çarşamba",
       "time": "19:30",
       "type": "Reels",
-      "title": "C# in 15 seconds: string interpolation",
-      "pillar": "C# ipuçları"
+      "title": "Devlog #5: Adding a game over screen to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "17 Ara",
       "day": "Perşembe",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "Build a budget tracker in C#: 5 core ideas",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: the ?. operator",
       "pillar": "C# ipuçları"
     },
     {
       "date": "18 Ara",
       "day": "Cuma",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "The J-cut: make your edits feel smooth",
-      "pillar": "Video kurgu"
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 LINQ methods I use every week",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "19 Ara",
       "day": "Cumartesi",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "My 2026 in code: projects I actually built",
-      "pillar": "Web işleri"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Speed ramp: slow down the moment that matters",
+      "pillar": "Video kurgu"
     },
     {
       "date": "20 Ara",
@@ -147,6 +139,14 @@ window.OFIS = {
     {
       "date": "21 Ara",
       "day": "Pazartesi",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "My 2026 in code: projects I actually built",
+      "pillar": "Web işleri"
+    },
+    {
+      "date": "22 Ara",
+      "day": "Salı",
       "time": "19:30",
       "type": "Reels",
       "title": "My AI office makes YouTube Shorts",
@@ -155,65 +155,65 @@ window.OFIS = {
   ],
   "reels": [
     {
-      "title": "Devlog #4: Giving my RPG a health bar",
+      "title": "Devlog #5: Adding a game over screen to my RPG",
       "length": "20 sn",
-      "hook": "My RPG hero could not tell how hurt he was. Now he can.",
+      "hook": "My RPG hero could die, but nothing happened. Fixed.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Oyuncu hasar alıyor ama ekranda hiçbir gösterge yok (gerçek ekran kaydı)",
-          "text": "I have no idea how hurt I am"
+          "visual": "Kahraman canı 0'a düşüyor ama oyun devam ediyor (gerçek ekran kaydı)",
+          "text": "He died. Nothing happened."
         },
         {
           "t": "2-6 sn",
-          "visual": "Sağlık çubuğunu çizen kod dosyası, hızlı kaydırma",
-          "text": "Time to add a health bar"
+          "visual": "Ölüm kontrolünü yazdığın kod dosyası, hızlı kaydırma",
+          "text": "Time for a game over screen"
         },
         {
           "t": "6-11 sn",
-          "visual": "Çubuğun genişliğini hesaplayan satır vurgulanıyor",
-          "text": "Width = health / max health"
+          "visual": "Canın sıfıra inip inmediğini kontrol eden satır vurgulanıyor",
+          "text": "If health <= 0, stop the game"
         },
         {
           "t": "11-16 sn",
-          "visual": "Oyunda hasar alınca çubuk küçülüyor",
-          "text": "Now I can see it drop"
+          "visual": "Oyunda ölünce ekran kararıyor ve yeniden başlat seçeneği çıkıyor",
+          "text": "Now dying actually means something"
         },
         {
           "t": "16-20 sn",
-          "visual": "Oyun ekranı, çubuk kırmızıya dönüyor",
-          "text": "Devlog #4. Follow for #5."
+          "visual": "Oyun ekranı, yeniden başla düğmesi",
+          "text": "Devlog #5. Follow for #6."
         }
       ],
-      "caption": "Devlog #4 of building Runeveil in public.\n\nThe hero finally has a health bar, so you can see the danger coming. Tiny UI change, big difference in how the game feels.\n\nWhat's the one UI element you can't play an RPG without?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #5 of building Runeveil in public.\n\nThe hero can finally die, and the game knows it. A game over screen is a small feature, but it makes every fight feel like it matters.\n\nWhat's the most annoying way a game has ever punished you for dying?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #4: HEALTH BAR",
-      "edit": "Sadece gerçekten yaptığın ve kaydettiğin özelliği göster; kayıt yoksa bu Reels'i çekme, başka güne kaydır. Önce-sonra aynı sahnede arka arkaya. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
+      "cover": "DEVLOG #5: GAME OVER",
+      "edit": "Sadece gerçekten yaptığın ve kaydettiğin özelliği göster; kayıt yoksa bu Reels'i çekme, başka güne kaydır. Ölüm anını ilk 2 saniyede göster. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: string interpolation",
+      "title": "C# in 15 seconds: the ?. operator",
       "length": "15 sn",
-      "hook": "Stop gluing strings together with + in C#.",
+      "hook": "This C# operator saves you from NullReferenceException.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Uzun + ile birleştirilmiş string satırı ekranda",
-          "text": "Stop gluing strings with +"
+          "visual": "Ekranda kırmızı NullReferenceException hata mesajı",
+          "text": "The crash every beginner knows"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: var msg = \"Hi \" + name + \", you are \" + age + \" years old\";",
-          "text": "Hard to read"
+          "visual": "Kod: string? name = null; int len = name.Length;",
+          "text": "name is null, so this crashes"
         },
         {
           "t": "6-11 sn",
-          "visual": "Yeniden yazım: var msg = $\"Hi {name}, you are {age} years old\";",
-          "text": "$\"Hi {name}\""
+          "visual": "Yeniden yazım: int? len = name?.Length;",
+          "text": "name?.Length"
         },
         {
           "t": "11-14 sn",
-          "visual": "Kod çalışıyor, çıktı görünüyor",
-          "text": "Same result. Much cleaner."
+          "visual": "Kod çalışıyor, çıktı: boş değer, çökme yok",
+          "text": "No crash. Just null."
         },
         {
           "t": "14-15 sn",
@@ -221,60 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "String interpolation in C#:\n\nvar msg = $\"Hi {name}, you are {age} years old\";\n\nPut the variables right inside the string with $ and {}. Way easier to read than + everywhere. Which one do you use?",
+      "caption": "The null-conditional operator in C#:\n\nstring? name = null;\nint? len = name?.Length;\n\nIf name is null, the whole expression is null instead of throwing an exception. Combine it with ?? to give a default value.\n\nHave you been bitten by a NullReferenceException yet?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# STRING INTERPOLATION",
-      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Ekran kaydını 1080x1920'ye kırp, önce + ile yazılmış hali sonra $ ile yazılmış hali göster. Müzik: Instagram kütüphanesinden sakin lo-fi."
+      "cover": "C# THE ?. OPERATOR",
+      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. Önce çöken hali, sonra ?. ile düzelen hali göster; hata mesajını kırmızı vurgula. Müzik: Instagram kütüphanesinden sakin lo-fi."
     },
     {
-      "title": "The J-cut: make your edits feel smooth",
+      "title": "Speed ramp: slow down the moment that matters",
       "length": "18 sn",
-      "hook": "This one edit makes your video feel professional.",
+      "hook": "Your best second deserves slow motion.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Sen kameraya bakıyorsun, arkada kurgu zaman çizelgesi",
-          "text": "The J-cut"
+          "visual": "Kendi klibin normal hızda, önemli an kaçıp gidiyor",
+          "text": "You blinked. You missed it."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kendi klibinde sert kesim: ses ve görüntü aynı anda değişiyor",
-          "text": "Normal cut: sound and picture together"
+          "visual": "Zaman çizelgesinde klibi bölüyorsun, ortadaki parçayı seçiyorsun",
+          "text": "Split the clip around the key moment"
         },
         {
           "t": "6-11 sn",
-          "visual": "Zaman çizelgesinde sesi bir saniye öne çekiyorsun",
-          "text": "Pull the audio earlier"
+          "visual": "Ortadaki parçanın hızını %30'a düşürüyorsun, kenarlar normal",
+          "text": "Slow only the middle"
         },
         {
           "t": "11-15 sn",
-          "visual": "Aynı klip, bu sefer ses önce geliyor, görüntü sonra",
-          "text": "Hear it first, then see it"
+          "visual": "Hız eğrisini yumuşatıyorsun, sonuç oynatılıyor",
+          "text": "Smooth the curve"
         },
         {
           "t": "15-18 sn",
-          "visual": "Yan yana karşılaştırma",
-          "text": "Smoother. Follow for more edits."
+          "visual": "Yan yana önce / sonra",
+          "text": "Same clip. Way better. Follow for more edits."
         }
       ],
-      "caption": "The J-cut: let the audio of the next clip start before the picture changes.\n\nIt makes cuts feel smooth instead of abrupt, and it costs nothing.\n\nDid you know this trick, or is it new to you?",
+      "caption": "Speed ramp: keep the clip fast, slow down only the one moment that matters, and smooth the curve so it feels natural.\n\nIt turns a flat clip into something that feels edited on purpose.\n\nWhich moment in your last video deserved slow motion?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "THE J-CUT TRICK",
-      "edit": "Kendi kliplerinle çalış, başkasının videosunu kullanma. Zaman çizelgesinde ses ve görüntü kanallarının nasıl ayrıldığını ekranda göster. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
+      "cover": "THE SPEED RAMP TRICK",
+      "edit": "Kendi çektiğin bir klip kullan, başkasının videosunu kullanma. CapCut'ta hız eğrisini ekranda göster. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
     }
   ],
   "carousel": {
-    "title": "Build a budget tracker in C#: 5 core ideas",
+    "title": "5 LINQ methods I use every week",
     "slides": [
-      "Build a budget tracker in C#: 5 core ideas",
-      "1 · Model an expense with a record\nrecord Expense(string Category, decimal Amount);",
-      "2 · Keep them in a list\nvar expenses = new List<Expense>();\nexpenses.Add(new Expense(\"Food\", 12.5m));",
-      "3 · Total with LINQ\nusing System.Linq;\n\ndecimal total = expenses.Sum(e => e.Amount);",
-      "4 · Group by category\nvar byCategory = expenses\n    .GroupBy(e => e.Category)\n    .Select(g => new { g.Key, Sum = g.Sum(e => e.Amount) });",
-      "5 · Parse input safely\nif (decimal.TryParse(input, out var amount))\n{\n    expenses.Add(new Expense(\"Food\", amount));\n}",
-      "Save this if you want to build your own.\nFollow for more junior-to-pro notes."
+      "5 LINQ methods I use every week",
+      "Setup\nusing System.Linq;\n\nrecord Person(string Name, int Age);\n\nvar people = new List<Person>\n{\n    new(\"Ali\", 25),\n    new(\"Leyla\", 12)\n};",
+      "1 · Where: filter\nvar adults = people.Where(p => p.Age >= 18);",
+      "2 · Select: transform\nvar names = people.Select(p => p.Name);",
+      "3 · OrderBy: sort\nvar sorted = people.OrderBy(p => p.Age);",
+      "4 · Any: check a condition\nbool hasKids = people.Any(p => p.Age < 13);",
+      "5 · FirstOrDefault: find one\nvar ali = people.FirstOrDefault(p => p.Name == \"Ali\");\n// null if nobody matches",
+      "Save this for your next project.\nFollow for more junior-to-pro notes."
     ],
-    "caption": "The core ideas behind a terminal budget tracker in C#. Small project, lots of fundamentals: records, lists, LINQ and safe parsing.\n\nWhat should I build next in the console?",
+    "caption": "Five LINQ methods that cover most of what I do with lists in C#: Where, Select, OrderBy, Any and FirstOrDefault. Learn these and your loops get a lot shorter.\n\nWhich LINQ method do you use the most?",
     "hashtags": "#csharp #dotnet #programming #coding #learntocode"
   },
   "design": {
@@ -309,16 +310,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #4 kapağı arka planı",
-        "text": "Dark pixel art dungeon room with a glowing red heart shape on the floor and soft torchlight, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #5 kapağı arka planı",
+        "text": "Dark pixel art dungeon with a cracked stone floor and a faint skull-shaped shadow, dim torchlight, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "Budget tracker carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal grid lines and small scattered coin-shaped dots, soft film grain, 1080x1350, no text"
+        "for": "LINQ carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal pipeline lines connecting small square nodes, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "J-cut Reels kapağı",
-        "text": "Dark video editing timeline with two overlapping audio and video tracks, warm amber highlight on the overlap, empty top area for text, vertical, no text, no people"
+        "for": "Speed ramp Reels kapağı",
+        "text": "Dark video editing speed curve graph glowing amber on a charcoal background, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +367,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta her Reels'in ilk karesine hook yazısını koy ve her gönderiden 48 saat sonra ilk 3 saniye atlama oranı ile kaydetme sayısını not et; kaydedilen konuyu (C# ipuçları gibi) bir sonraki hafta tekrar işle."
+    "notes": "Bu hafta her gönderinin sonuna kişisel bir paylaşım teşviki ekle ('bunu C# öğrenen bir arkadaşına gönder'); Instagram'ın orijinal içeriği ve DM paylaşımını öne çıkardığı söyleniyor. 48 saat sonra paylaşım ve kaydetme sayılarını not et."
   },
   "community": {
     "checklist": [
@@ -423,6 +424,10 @@ window.OFIS = {
       {
         "when": "Kod sorusu (C# ipucu altında)",
         "text": "Great question! Both work, but I prefer the shorter one because it's easier to read. I'll cover the details in a future tip."
+      },
+      {
+        "when": "Null / hata sorusu",
+        "text": "Good question! ?. returns null instead of crashing, and ?? lets you pick a default. Want a full tip on that?"
       }
     ]
   },
