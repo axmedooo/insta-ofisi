@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "17-23 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
-    "trend": "2 trend aramasıyla formatları tazeledi: yıl sonu 'Wrapped' özetleri ve 'uydurma çalışma' espri formatı öne çıktı; 3. taraf kaynaklar 5 hashtag sınırından söz ediyor (Metricool 3 diyor), resmi duyuru doğrulanamadı, o yüzden kurallar aynı kaldı.",
-    "strateji": "Sütun paylarını korudu ve 17-23 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil duraklatma menüsü devlog'u, IsNullOrWhiteSpace ipucu ve eylemde kesme kurgu hilesi; ayrıca List/Dictionary/HashSet carousel'ı.",
+    "lider": "18-24 Aralık için haftalık odağı, öncelikleri ve 4 onay maddesini yeniledi.",
+    "trend": "2 trend aramasıyla formatları tazeledi: yıl sonu 'Wrapped' özetleri ve 'gizli mesaj' Reels'leri öne çıktı; Instagram'dan yeni onaylı bir kural değişikliği bulunamadı, kurallar aynı kaldı.",
+    "strateji": "Sütun paylarını korudu ve 18-24 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil ses efektleri devlog'u, 'is' pattern ipucu ve match cut kurgu hilesi; ayrıca var/const/readonly carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için ilk 48 saatlik sonuçları not etmeye odaklanan bir ipucu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve kurgu sorusu için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'carousel', 'copywriting', 'instagram' ve 'short form video' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için kapakları profil ızgarasında önizleme ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve ses/müzik sorusu için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'personal brand' ve 'short form video' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "Bu hafta 17-23 Aralık planını uygula: 3 yeni Reels ve koleksiyonlar carousel'ı hazır. Hesapta henüz gönderi yok, önce ilk Reels'i yayına al ve her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "18-24 Aralık haftasında 3 yeni Reels ve var/const/readonly carousel'ı hazır; önce 18 Ara devlog'unu yayınla, sonra C# ve kurgu içeriklerine geç. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "17 Ara Reels'i için Reels Senaristi'nin Devlog #6 planını kullan; gerçek duraklatma menüsü kaydı yoksa çekimi başka güne kaydır.",
-      "18 Ara carousel'ı için Reels Senaristi'nin koleksiyon kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Trend Avcısı'nın yıl sonu 'Wrapped' notuna göre 22 Ara carousel'ını gerçek projelerinle hazırla.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in 48 saat notu ipucunu uygula."
+      "18 Ara Reels'i için Reels Senaristi'nin Devlog #7 planını kullan; gerçek ses efekti kaydın yoksa çekimi başka güne kaydır.",
+      "19 Ara carousel'ı için Reels Senaristi'nin var/const/readonly kodlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Trend Avcısı'nın yıl sonu 'Wrapped' notuna göre 23 Ara carousel'ını gerçek projelerinle hazırla.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kapak ızgarası ipucunu uygula."
     ],
     "approvals": [
-      "17 Ara 19:30 · \"Devlog #6: Adding a pause menu to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "18 Ara 12:00 · \"List vs Dictionary vs HashSet in C#\" carousel'ını paylaş.",
-      "19 Ara 19:30 · \"C# in 15 seconds: IsNullOrWhiteSpace\" Reels'ini çek, kurgula ve paylaş.",
+      "18 Ara 19:30 · \"Devlog #7: Giving my RPG sound effects\" Reels'ini çek, kurgula ve paylaş.",
+      "19 Ara 12:00 · \"var vs const vs readonly in C#\" carousel'ını paylaş.",
+      "20 Ara 19:30 · \"C# in 15 seconds: the is pattern\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #6 için gerçek duraklatma menüsü kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
+      "Devlog #7 için gerçek ses efekti kaydı gerekiyor; kayıt yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
@@ -58,9 +58,9 @@ window.OFIS = {
       "forUs": "Ham klip → kurgu, kötü hata mesajı → düzeltilmiş kod"
     },
     {
-      "format": "'Bir çalışmaya göre' espri formatı (ekranda yazı)",
-      "why": "Aralık trend özetlerinde 'People who ___ are ___ according to a study I just made up' tarzı kısa, ekran yazılı espriler öne çıkıyor (3. taraf blog özetleri).",
-      "forUs": "Geliştirici esprisi: 'People who name variables x... according to a study I just made up'; açıkça espri olarak, rakam uydurmadan"
+      "format": "Gizli mesaj / tekrar izletme Reels",
+      "why": "Aralık trend özetlerinde (mean.ceo) kısa, merak uyandıran ve tekrar izlenmeye değer Reels'ler öne çıkıyor.",
+      "forUs": "Kod ekranında küçük bir sürpriz ya da gizli detay; 'ikinci bakışta fark ettin mi?' tarzı kapanış"
     },
     {
       "format": "Güçlü hook'lu kısa Reels / 15 saniyede ipucu",
@@ -69,7 +69,7 @@ window.OFIS = {
     },
     {
       "format": "Yıl sonu 'Wrapped' / özet gönderileri",
-      "why": "Aralıkta 'Wrapped' tarzı yıl sonu özetleri ve tatil esprileri akışta öne çıkıyor (napoleoncat, newengen özetleri).",
+      "why": "Aralıkta yıl sonu özetleri ve 'ChatGPT Wrapped' tarzı recap formatları akışta öne çıkıyor (Later, mean.ceo, newengen özetleri).",
       "forUs": "2026'da yaptığım projeler (sadece gerçek proje ve olaylarla, uydurma rakam yok)"
     }
   ],
@@ -97,56 +97,56 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "17 Ara",
-      "day": "Perşembe",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #6: Adding a pause menu to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "18 Ara",
       "day": "Cuma",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "List vs Dictionary vs HashSet in C#",
-      "pillar": "C# ipuçları"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #7: Giving my RPG sound effects",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "19 Ara",
       "day": "Cumartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: IsNullOrWhiteSpace",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "var vs const vs readonly in C#",
       "pillar": "C# ipuçları"
     },
     {
       "date": "20 Ara",
       "day": "Pazar",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: the is pattern",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "21 Ara",
+      "day": "Pazartesi",
       "time": "20:00",
       "type": "Story",
       "title": "Poll: C# tips or Runeveil devlog next week?",
       "pillar": "Runeveil devlog"
     },
     {
-      "date": "21 Ara",
-      "day": "Pazartesi",
+      "date": "22 Ara",
+      "day": "Salı",
       "time": "19:30",
       "type": "Reels",
-      "title": "Cut on action: hide your cuts",
+      "title": "The match cut: connect two scenes",
       "pillar": "Video kurgu"
     },
     {
-      "date": "22 Ara",
-      "day": "Salı",
+      "date": "23 Ara",
+      "day": "Çarşamba",
       "time": "12:00",
       "type": "Carousel",
       "title": "My 2026 in code: projects I actually built",
       "pillar": "Web işleri"
     },
     {
-      "date": "23 Ara",
-      "day": "Çarşamba",
+      "date": "24 Ara",
+      "day": "Perşembe",
       "time": "19:30",
       "type": "Reels",
       "title": "My AI office makes YouTube Shorts",
@@ -155,65 +155,65 @@ window.OFIS = {
   ],
   "reels": [
     {
-      "title": "Devlog #6: Adding a pause menu to my RPG",
+      "title": "Devlog #7: Giving my RPG sound effects",
       "length": "20 sn",
-      "hook": "My RPG had no way to pause. Until now.",
+      "hook": "My RPG was completely silent. That felt wrong.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Oyun sürerken telefon çalıyor gibi: oyunu durduramıyorsun (gerçek ekran kaydı)",
-          "text": "I couldn't pause my own game"
+          "visual": "Sessiz oyun kaydı: karakter vuruyor ama hiç ses yok (gerçek ekran kaydı)",
+          "text": "My RPG was completely silent"
         },
         {
           "t": "2-6 sn",
-          "visual": "Klavyede Esc tuşuna basış, kod dosyası açılıyor",
-          "text": "Time for a pause menu"
+          "visual": "Ses dosyalarının klasörü ve koddaki ses çalma satırı",
+          "text": "Time for sound effects"
         },
         {
           "t": "6-11 sn",
-          "visual": "Oyun döngüsünde 'paused ise güncelleme yapma' satırı vurgulanıyor",
-          "text": "If paused, skip the update"
+          "visual": "Kılıç vuruşu anında sesin çaldığı satır vurgulanıyor",
+          "text": "One sound per action"
         },
         {
           "t": "11-16 sn",
-          "visual": "Esc ile menü açılıyor, oyun donuyor, tekrar basınca devam ediyor",
-          "text": "Esc. Game freezes. Esc. It continues."
+          "visual": "Aynı sahne bu kez sesli: vuruş, adım, menü tıklaması",
+          "text": "Same scene. Now it feels alive."
         },
         {
           "t": "16-20 sn",
-          "visual": "Oyun ekranı, menü",
-          "text": "Devlog #6. Follow for #7."
+          "visual": "Oyun ekranı",
+          "text": "Devlog #7. Follow for #8."
         }
       ],
-      "caption": "Devlog #6 of building Runeveil in public.\n\nI added a pause menu: press Esc and the game freezes, press it again and it continues. Tiny feature, but now I can actually take a break from my own dungeon.\n\nWhat's one small feature that makes a game feel finished?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #7 of building Runeveil in public.\n\nMy dungeon RPG was completely silent, so I added sound effects for hits, steps and menu clicks. Same game, but it feels way more alive.\n\nWhat's the first sound you'd add to a game?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #6: PAUSE MENU",
-      "edit": "Sadece gerçekten yaptığın ve kaydettiğin özelliği göster; kayıt yoksa bu Reels'i başka güne kaydır. Donma anını ilk 2 saniyede göster. Müzik: Instagram kütüphanesinden chiptune, düşük ses."
+      "cover": "DEVLOG #7: SOUND",
+      "edit": "Sessiz kısım ile sesli kısım arasındaki farkı net hissettir: ilk 5 saniyede ses yok, sonra oyunun kendi sesi gelsin. Sadece gerçekten eklediysen çek; yoksa bu Reels'i başka güne kaydır. Müzik ekleme, oyunun kendi sesi yeterli."
     },
     {
-      "title": "C# in 15 seconds: IsNullOrWhiteSpace",
+      "title": "C# in 15 seconds: the is pattern",
       "length": "15 sn",
-      "hook": "Is an empty string the same as spaces? Not in C#.",
+      "hook": "Stop casting objects. Check and cast in one line.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Ekranda kullanıcı girişi: sadece boşluklardan oluşan bir isim",
-          "text": "The name is just spaces"
+          "visual": "Ekranda 'object value = \"hello\";' satırı",
+          "text": "An object. Is it a string?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: string.IsNullOrEmpty(\"   \") → False",
-          "text": "IsNullOrEmpty says: valid"
+          "visual": "Kod: if (value is string text)",
+          "text": "Check and cast at once"
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: string.IsNullOrWhiteSpace(\"   \") → True",
-          "text": "IsNullOrWhiteSpace says: empty"
+          "visual": "Kod: Console.WriteLine(text.Length); // 5",
+          "text": "text is ready to use"
         },
         {
           "t": "11-14 sn",
-          "visual": "If bloğu: if (string.IsNullOrWhiteSpace(name)) return;",
-          "text": "One check covers null, empty and spaces"
+          "visual": "Değer int olunca blok çalışmıyor, yeşil/kırmızı vurgu",
+          "text": "Not a string? The block is skipped"
         },
         {
           "t": "14-15 sn",
@@ -221,61 +221,60 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "string.IsNullOrWhiteSpace(name) returns true for null, an empty string and a string with only spaces.\n\nstring.IsNullOrEmpty(\"   \") is false, because the string has characters. For user input, IsNullOrWhiteSpace is usually the check you want.\n\nWhich string check do you reach for first?",
+      "caption": "if (value is string text) checks the type and gives you a ready-to-use variable in one line.\n\nIf value is not a string, the block is simply skipped. No cast, no exception.\n\nHave you used pattern matching in C# yet?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# BLANK STRING CHECK",
-      "edit": "Kodu büyük ve okunur göster, JetBrains Mono. False ve True sonuçlarını renkle vurgula (False kırmızı, True yeşil). Müzik: Instagram kütüphanesinden sakin lo-fi."
+      "cover": "C# IS PATTERN",
+      "edit": "Kodu büyük göster, JetBrains Mono. Sonuç satırlarını renkle vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "Cut on action: hide your cuts",
+      "title": "The match cut: connect two scenes",
       "length": "18 sn",
-      "hook": "Cut in the middle of a movement and nobody sees the cut.",
+      "hook": "One shape. Two scenes. Zero effort transition.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi klibinde sert, fark edilen bir kesme",
-          "text": "This cut feels jumpy"
+          "visual": "İlk klip: elinde yuvarlak bir nesne (kendi çekimin)",
+          "text": "Scene one: a round shape"
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde kesme noktasını bir hareketin ortasına kaydırıyorsun",
-          "text": "Move the cut into the motion"
+          "visual": "İkinci klip: aynı yuvarlak şekil başka mekânda, zaman çizelgesi",
+          "text": "Scene two: same shape"
         },
         {
           "t": "6-11 sn",
-          "visual": "İki klipte de aynı hareket (el sallama, kapı açma) devam ediyor",
-          "text": "Match the movement on both clips"
+          "visual": "İki klibi şeklin aynı yerde ve aynı boyutta olacak şekilde hizalıyorsun",
+          "text": "Align the shape in both clips"
         },
         {
           "t": "11-15 sn",
-          "visual": "Birkaç kareyi kırpıp ince ayar yapıyorsun, oynatılıyor",
-          "text": "Trim 2-3 frames until it flows"
+          "visual": "Kesme noktasında oynatma, geçiş akıcı görünüyor",
+          "text": "Cut. The eye never notices."
         },
         {
           "t": "15-18 sn",
-          "visual": "Yan yana önce / sonra",
-          "text": "Same footage. Smoother. Follow for more edits."
+          "visual": "Önce / sonra yan yana",
+          "text": "Follow for more edits"
         }
       ],
-      "caption": "Cut on action: put the cut in the middle of a movement and match that movement in the next clip. The viewer's eye follows the motion and misses the cut.\n\nIt's one of the easiest ways to make an edit feel smooth.\n\nWhat's the editing trick you only learned recently?",
+      "caption": "A match cut links two scenes by a shared shape, color or movement. Line the shape up in both clips and the cut feels like magic.\n\nYou only need two clips with something in common.\n\nWhat's your favorite transition to use?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "CUT ON ACTION",
-      "edit": "Kendi çektiğin iki kısa klip kullan, başkasının videosunu kullanma. CapCut'ta kesme noktasını ve kare kırpmayı ekran kaydıyla göster. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
+      "cover": "THE MATCH CUT",
+      "edit": "Kendi çektiğin iki kısa klip kullan, başkasının videosunu kullanma. Şekli kılavuz çizgiyle hizaladığın anı ekran kaydıyla göster. Müzik: Instagram kütüphanesinden hafif tempolu, düşük ses."
     }
   ],
   "carousel": {
-    "title": "List vs Dictionary vs HashSet in C#",
+    "title": "var vs const vs readonly in C#",
     "slides": [
-      "List vs Dictionary vs HashSet in C#",
-      "List<T>: ordered items\nvar names = new List<string> { \"Ali\", \"Leyla\" };\nnames.Add(\"Can\");\nConsole.WriteLine(names[0]); // Ali",
-      "Use List when order and index matter.",
-      "Dictionary<K,V>: look up by key\nvar ages = new Dictionary<string, int>\n{\n    [\"Ali\"] = 25,\n    [\"Leyla\"] = 12\n};\nConsole.WriteLine(ages[\"Ali\"]); // 25",
-      "Use Dictionary when you find things by a key.",
-      "HashSet<T>: unique items only\nvar tags = new HashSet<string>();\ntags.Add(\"csharp\");\nbool added = tags.Add(\"csharp\");\nConsole.WriteLine(added); // False",
-      "Use HashSet when duplicates are not allowed.",
+      "var vs const vs readonly in C#",
+      "var: the compiler picks the type\nvar score = 10;      // int\nvar name = \"Ali\";    // string",
+      "const: fixed at compile time\nconst int MaxHealth = 100;\n// MaxHealth = 90;  // error",
+      "readonly: set once, then locked\nclass Player\n{\n    public readonly string Name;\n    public Player(string name)\n    {\n        Name = name;\n    }\n}",
+      "const needs a value known at compile time.\nreadonly can be set at runtime, in the constructor.",
+      "Rule of thumb:\nvar = less typing\nconst = a fixed number\nreadonly = set once per object",
       "Save this for your next project.\nFollow for more junior-to-pro notes."
     ],
-    "caption": "Three C# collections and when I pick each one: List for ordered items, Dictionary for lookups by key, HashSet for unique values.\n\nPicking the right one makes your code shorter and easier to read.\n\nWhich collection do you use the most?",
+    "caption": "Three C# keywords that look similar but do different jobs: var lets the compiler infer the type, const is fixed at compile time, readonly is set once per object.\n\nKnowing the difference saves you from confusing errors.\n\nWhich one did you mix up the most when you started?",
     "hashtags": "#csharp #dotnet #programming #coding #learntocode"
   },
   "design": {
@@ -310,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #6 kapağı arka planı",
-        "text": "Dark pixel art dungeon room with two glowing amber torches and a faint pause-symbol shaped light on the stone floor, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #7 kapağı arka planı",
+        "text": "Dark pixel art dungeon corridor with glowing amber sound-wave rings radiating from a lone torch, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "Collections carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal outlines of three simple container shapes: a row of squares, a grid of keys and a cluster of dots, soft film grain, 1080x1350, no text"
+        "for": "var/const/readonly carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal outlines of a padlock, an open box and a sealed box, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Cut on action Reels kapağı",
-        "text": "Dark video editing timeline with two clips meeting at an amber glowing cut point on a charcoal background, empty top area for text, vertical, no text, no people"
+        "for": "Match cut Reels kapağı",
+        "text": "Two dark frames overlapping at an amber glowing circle on a charcoal background, a smooth bridge of light between them, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -367,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta her gönderiden 48 saat sonra erişim, kaydetme ve paylaşım sayılarını bir not defterine yaz; hangi pillar'ın (devlog, C# ipucu, kurgu) daha çok kaydedildiğini görünce gelecek haftanın planını ona göre ayarla."
+    "notes": "Bu hafta her Reels'in kapağını yayınlamadan önce profil ızgarasında yan yana önizle: renkler ve yazı boyutu tutarlı mı? Tutarlı bir ızgara, profile gelen kişinin takip etme kararını kolaylaştırır."
   },
   "community": {
     "checklist": [
@@ -432,6 +431,10 @@ window.OFIS = {
       {
         "when": "Kurgu sorusu",
         "text": "Good question! I use CapCut on desktop. Want me to show the full edit step by step in a future Reel?"
+      },
+      {
+        "when": "Ses / müzik sorusu",
+        "text": "Good question! The sound effects are from my own game files, and for music I use Instagram's in-app library. Want a full breakdown in a future devlog?"
       }
     ]
   },
