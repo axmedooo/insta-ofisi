@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "21-27 Aralık haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 trend aramasıyla (Aralık Reels trendleri, algoritma/kural değişiklikleri) formatları tazeledi: yıl sonu scrapbook recap, özgün içerik önceliği ve aranabilir caption öne çıktı; 5 hashtag sınırı kurallarda zaten vardı, yeni bir kural değişikliği doğrulanamadı.",
-    "strateji": "Sütun paylarını korudu ve 21-27 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil ana menü devlog'u, string.Join C# ipucu ve jump cut kurgu dersi; ayrıca 2026 projeleri carousel'ı.",
+    "lider": "22-28 Aralık haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 trend aramasıyla (Aralık Reels trendleri, algoritma/kural değişiklikleri) formatları tazeledi: yıl sonu recap, 'geride bıraktıklarım' listeleri ve izlenme tamamlama/atlama sinyali öne çıktı; 5 hashtag sınırı kurallarda zaten vardı, yeni doğrulanmış bir kural değişikliği yok.",
+    "strateji": "Sütun paylarını korudu ve 22-28 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil ses ayarı devlog'u, int.TryParse C# ipucu ve altyazı güvenli alanı kurgu dersi; ayrıca 5 temel C# tipi carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için hook'a göre izlenme süresi takibi ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve menü sorusu için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'instagram' ve 'reels' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için kaydetme/paylaşım takibi ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve TryParse sorusu için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'reels' ve 'content calendar' aramalarını çalıştırdı: sonuç çıkmadı, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "21-27 Aralık haftasında 3 yeni Reels ve 2026 projeleri carousel'ı hazır; yıl sonu recap trendini gerçek projelerinle kullan. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "22-28 Aralık haftasında 3 yeni Reels ve 5 temel C# tipi carousel'ı hazır; yıl sonu recap trendini gerçek projelerinle kullan. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "21 Ara Reels'i için Reels Senaristi'nin Devlog #10 planını kullan; ana menü gerçekten yoksa çekimi başka güne kaydır.",
-      "22 Ara carousel'ı için Reels Senaristi'nin 2026 projeleri slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Trend Avcısı'nın yıl sonu recap ve özgün içerik notuna göre sadece kendi çektiğin ekranları kullan.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in hook takibi ipucunu uygula."
+      "22 Ara Reels'i için Reels Senaristi'nin Devlog #11 planını kullan; ses ayarı gerçekten yoksa çekimi başka güne kaydır.",
+      "23 Ara carousel'ı için Reels Senaristi'nin C# tipleri slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Trend Avcısı'nın yıl sonu recap ve izlenme tamamlama notuna göre videoları kısa ve ilk 3 saniyesi güçlü tut.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme/paylaşım takibi ipucunu uygula."
     ],
     "approvals": [
-      "21 Ara 19:30 · \"Devlog #10: Adding a main menu to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "22 Ara 12:00 · \"My 2026 in code: projects I actually built\" carousel'ını paylaş.",
-      "23 Ara 19:30 · \"C# in 15 seconds: string.Join\" Reels'ini çek, kurgula ve paylaş.",
+      "22 Ara 19:30 · \"Devlog #11: Adding a volume slider to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "23 Ara 12:00 · \"5 C# types I use in every project\" carousel'ını paylaş.",
+      "24 Ara 19:30 · \"C# in 15 seconds: int.TryParse\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #10 için ana menünün gerçekten çalışıyor olması gerekiyor; yoksa Reels başka güne kayar."
+      "Devlog #11 için ses ayarının gerçekten çalışıyor olması gerekiyor; yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
@@ -59,13 +59,13 @@ window.OFIS = {
     },
     {
       "format": "Yıl sonu scrapbook recap / 'Things I'm leaving behind'",
-      "why": "Later, Buffer ve NapoleonCat özetleri yıl sonu recap, scrapbook tarzı geri bakış ve 'geride bırakıyorum' listelerini öne çıkarıyor.",
+      "why": "Later, Buffer ve NapoleonCat özetleri yıl sonu recap, scrapbook tarzı geri bakış ve 'geride bırakıyorum' listelerini hâlâ öne çıkarıyor.",
       "forUs": "2026'da yaptığım gerçek projeler ve bırakacağım alışkanlıklar (uydurma rakam yok)"
     },
     {
-      "format": "Özgün içerik önceliği",
-      "why": "Başkalarının içeriğini çoğunlukla yeniden paylaşan hesapların önerilmediği bildiriliyor (metrik.social, resmî doğrulama yok); özgün çekim güvenli yol.",
-      "forUs": "Sadece kendi ekran kayıtların ve kendi klipler; başkasının içeriği yok"
+      "format": "Özgün içerik + izlenme tamamlama",
+      "why": "İkinci el kaynaklar özgünlük kurallarının carousel'lara da uzandığını, atlama oranı ve izlenme tamamlamanın sinyal olduğunu söylüyor (resmî doğrulama yok); kısa ve kendi çekimin güvenli yol.",
+      "forUs": "Sadece kendi ekran kayıtların; videoları 15-20 sn tut ki sonuna kadar izlensin"
     },
     {
       "format": "Trial Reels ile deneme",
@@ -97,52 +97,44 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "21 Ara",
-      "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #10: Adding a main menu to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "22 Ara",
       "day": "Salı",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "My 2026 in code: projects I actually built",
-      "pillar": "Web işleri"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #11: Adding a volume slider to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "23 Ara",
       "day": "Çarşamba",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: string.Join",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 C# types I use in every project",
       "pillar": "C# ipuçları"
     },
     {
       "date": "24 Ara",
       "day": "Perşembe",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: int.TryParse",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "25 Ara",
+      "day": "Cuma",
       "time": "20:00",
       "type": "Story",
       "title": "Poll: Runeveil devlog or editing tips next?",
       "pillar": "Runeveil devlog"
     },
     {
-      "date": "25 Ara",
-      "day": "Cuma",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "The jump cut: remove the dead air",
-      "pillar": "Video kurgu"
-    },
-    {
       "date": "26 Ara",
       "day": "Cumartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "My AI office makes YouTube Shorts",
-      "pillar": "Web işleri"
+      "title": "Subtitles: keep them in the safe zone",
+      "pillar": "Video kurgu"
     },
     {
       "date": "27 Ara",
@@ -151,69 +143,77 @@ window.OFIS = {
       "type": "Carousel",
       "title": "Two C# console projects I built and what they taught me",
       "pillar": "C# ipuçları"
+    },
+    {
+      "date": "28 Ara",
+      "day": "Pazartesi",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "My AI office makes YouTube Shorts",
+      "pillar": "Web işleri"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #10: Adding a main menu to my RPG",
+      "title": "Devlog #11: Adding a volume slider to my RPG",
       "length": "20 sn",
-      "hook": "My game dropped you straight into the dungeon. No menu, no warning.",
+      "hook": "My game's sound was either loud or nothing. So I added a volume slider.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Oyunu açıyorsun: direkt zindan, menü yok (gerçek kayıt)",
-          "text": "I opened my game. No menu at all."
+          "visual": "Oyunu açıyorsun: ses çok yüksek, kulaklığı çekiyorsun (gerçek kayıt)",
+          "text": "My game was way too loud."
         },
         {
           "t": "2-6 sn",
-          "visual": "Menü ekranının kodunun ekranı: Start, Continue, Quit düğmeleri",
-          "text": "Step 1: build a simple menu"
+          "visual": "Ayarlar ekranının kodu: bir range slider ve volume değeri",
+          "text": "Step 1: add a slider"
         },
         {
           "t": "6-11 sn",
-          "visual": "Düğmelere tıklanınca oyunun başlaması (ekran kaydı)",
-          "text": "Step 2: Start loads the game"
+          "visual": "Slider'ı kaydırıyorsun, ses yükselip alçalıyor (ekran kaydı)",
+          "text": "Step 2: slider sets the volume"
         },
         {
           "t": "11-16 sn",
-          "visual": "Oyunu aç: menü, tıkla, oyun başlıyor",
-          "text": "Now it feels like a real game"
+          "visual": "Oyunu aç: ayarlar, slider, ses artık dengeli",
+          "text": "Now I control the sound"
         },
         {
           "t": "16-20 sn",
           "visual": "Oyun ekranı",
-          "text": "Devlog #10. Follow for #11."
+          "text": "Devlog #11. Follow for #12."
         }
       ],
-      "caption": "Devlog #10 of building Runeveil in public.\n\nMy browser RPG used to throw you straight into the dungeon. Now it opens with a main menu, so it finally feels like a real game.\n\nWhat's the first thing you look for on a game's title screen?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #11 of building Runeveil in public.\n\nMy browser RPG had sound effects, but no way to change how loud they were. Now there's a volume slider in the settings.\n\nDo you always check the volume settings in a new game?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #10: MAIN MENU",
-      "edit": "Sadece ana menüyü gerçekten eklediysen çek; yoksa başka güne kaydır. İlk 3 saniyede 'menü yok' anını göster, sonra çözümü. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "DEVLOG #11: VOLUME",
+      "edit": "Sadece ses ayarını gerçekten eklediysen çek; yoksa başka güne kaydır. İlk 3 saniyede 'çok yüksek ses' anını göster, sonra çözümü. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: string.Join",
+      "title": "C# in 15 seconds: int.TryParse",
       "length": "15 sn",
-      "hook": "Stop building comma lists with a loop. C# has one line for it.",
+      "hook": "int.Parse crashes when the user types a letter. Use TryParse instead.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Ekranda: bir foreach döngüsü ile virgüllü metin biriktirme kodu",
-          "text": "The long way"
+          "visual": "Ekranda: int.Parse(\"abc\") satırı ve kırmızı hata mesajı (FormatException)",
+          "text": "The crash"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: string[] names = { \"Ada\", \"Linus\", \"Grace\" };",
-          "text": "Start with a list of names"
+          "visual": "Kod: string input = Console.ReadLine();",
+          "text": "Read what the user types"
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: Console.WriteLine(string.Join(\", \", names)); ve çıktı: Ada, Linus, Grace",
-          "text": "One line. Any separator."
+          "visual": "Kod: if (int.TryParse(input, out int age)) Console.WriteLine(age + 1); else Console.WriteLine(\"Not a number\");",
+          "text": "TryParse never crashes"
         },
         {
           "t": "11-14 sn",
-          "visual": "Kod: List<int> scores = [10, 20, 30]; Console.WriteLine(string.Join(\" | \", scores)); çıktı: 10 | 20 | 30",
-          "text": "Works with numbers too"
+          "visual": "Çıktı: 'abc' yazınca Not a number, '20' yazınca 21",
+          "text": "It returns true or false"
         },
         {
           "t": "14-15 sn",
@@ -221,35 +221,35 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "string.Join(\", \", names) turns any collection into one string with the separator you choose. No loop, no trailing comma to clean up.\n\nIt works with lists of numbers too: string.Join(\" | \", scores).\n\nDo you still build strings with a loop?",
+      "caption": "int.Parse throws an exception when the text is not a number. int.TryParse returns true or false and gives you the number in an out variable, so your program keeps running.\n\nUse it any time you read input from the user.\n\nHave you ever crashed a program with bad input?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# STRING.JOIN",
-      "edit": "Kodu büyük göster, JetBrains Mono. Eski döngüyü gri, string.Join satırını yeşil vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# INT.TRYPARSE",
+      "edit": "Kodu büyük göster, JetBrains Mono. Çöken int.Parse satırını kırmızı, TryParse satırını yeşil vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "The jump cut: remove the dead air",
+      "title": "Subtitles: keep them in the safe zone",
       "length": "16 sn",
-      "hook": "Every pause in your video is a reason to scroll away.",
+      "hook": "Your subtitles are hidden behind Instagram's buttons. Here's the fix.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi çektiğin ham klip: konuşma arasında uzun boşluklar",
-          "text": "Raw clip. So many pauses."
+          "visual": "Kendi videonda altyazı en altta, Instagram arayüzünün altında kalıyor",
+          "text": "Where did my subtitles go?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde konuşmanın başı ve sonundaki boşlukları işaretliyorsun",
-          "text": "Find every pause"
+          "visual": "Zaman çizelgesinde güvenli alan kılavuzunu açıyorsun",
+          "text": "Find the safe zone"
         },
         {
           "t": "6-11 sn",
-          "visual": "Boşlukları kesip klipleri birleştiriyorsun",
-          "text": "Cut it. Close the gap."
+          "visual": "Altyazıyı yukarı, güvenli alana taşıyorsun",
+          "text": "Move text above the bottom 20%"
         },
         {
           "t": "11-14 sn",
-          "visual": "Sonuç: aynı klip, tempolu ve akıcı",
-          "text": "Same clip. Way faster."
+          "visual": "Sonuç: altyazı artık net okunuyor",
+          "text": "Now every word is readable"
         },
         {
           "t": "14-16 sn",
@@ -257,26 +257,25 @@ window.OFIS = {
           "text": "Follow for more edits"
         }
       ],
-      "caption": "A jump cut removes the dead air between sentences: find each pause, cut it out, and close the gap. Same clip, much better pacing.\n\nDon't cut every breath. Leave a tiny pause where the viewer needs to think.\n\nHow long is your longest pause before you cut it?",
+      "caption": "Instagram covers the bottom of your Reel with the caption and buttons. Keep your subtitles above the bottom 20% and away from the right edge so every word stays readable.\n\nSmall fix, big difference.\n\nWhere do you put your subtitles?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "THE JUMP CUT",
-      "edit": "Sadece kendi çektiğin klipleri kullan. Önce / sonra için aynı klibin ham halini ve kesilmiş halini yan yana koy. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle). Kesilen boşlukları zaman çizelgesinde parlak renkle vurgula."
+      "cover": "SUBTITLE SAFE ZONE",
+      "edit": "Sadece kendi çektiğin klipleri kullan. Önce / sonra için aynı klibin altyazısı altta ve güvenli alanda olan halini yan yana koy. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle). Güvenli alanı yarı saydam bir çerçeveyle göster."
     }
   ],
   "carousel": {
-    "title": "My 2026 in code: projects I actually built",
+    "title": "5 C# types I use in every project",
     "slides": [
-      "My 2026 in code: projects I actually built",
-      "Runeveil\nA pixel-art dungeon RPG that runs in the browser. I'm building it in public, one devlog at a time.",
-      "Konsol Yilan\nA snake game for the C# terminal. My first game loop.",
-      "Cuzdan\nA budget tracker for the C# terminal. It taught me to work with files and data.",
-      "My personal site\naxmedooo.github.io: my own website, built and published by me.",
-      "My AI office\nAn AI team that helps me plan YouTube Shorts content.",
-      "What 2026 taught me\nSmall projects you actually finish teach more than big ones you abandon.",
-      "Save this if you're building your own projects.\nWhat did you build this year?"
+      "5 C# types I use in every project",
+      "int\nWhole numbers: lives, score, level.\nint lives = 3;",
+      "double\nNumbers with decimals: speed, prices.\ndouble speed = 1.5;",
+      "bool\nTrue or false: is the player alive?\nbool isAlive = true;",
+      "string\nText: names, messages, file paths.\nstring name = \"Ada\";",
+      "List<string>\nA list that can grow.\nvar items = new List<string>();\nitems.Add(\"sword\");",
+      "Save this if you're learning C#.\nWhich type do you use the most?"
     ],
-    "caption": "My 2026 in code: Runeveil, Konsol Yilan, Cuzdan, my personal site and my AI office. Not huge projects, but all of them real and finished enough to show.\n\nSmall projects you actually ship teach more than big ones you abandon.\n\nWhat's the best thing you built this year?",
-    "hashtags": "#coding #programming #webdevelopment #buildinpublic #csharp"
+    "caption": "Five C# types I reach for in almost every project: int, double, bool, string and List<string>. Learn these and you can already build small console games and tools.\n\nWhich type do you use the most?",
+    "hashtags": "#csharp #programming #dotnet #coding #learntocode"
   },
   "design": {
     "palette": [
@@ -310,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #10 kapağı arka planı",
-        "text": "Dark pixel art stone doorway with glowing amber torches on both sides and an empty carved panel in the middle, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #11 kapağı arka planı",
+        "text": "Dark pixel art control panel with a glowing amber slider and small speaker icon on a stone wall, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "2026 projeleri carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint amber outlines of small project cards and a code bracket pattern, soft film grain, 1080x1350, no text"
+        "for": "C# tipleri carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal code brackets and small geometric type symbols, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Jump cut Reels kapağı",
-        "text": "Dark charcoal frame with a teal timeline strip cut cleanly in two with a small gap, empty top area for text, vertical, no text, no people"
+        "for": "Altyazı güvenli alan Reels kapağı",
+        "text": "Dark charcoal vertical frame with a faint amber rectangle outline marking a safe area, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -367,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta her Reels için ilk 3 saniyedeki hook cümlesini not et ve yayından 48 saat sonra ortalama izlenme süresiyle yan yana yaz; böylece hangi hook tipinin (soru, sorun, sonuç) sende işe yaradığını gerçek veriyle görürsün."
+    "notes": "Bu hafta her gönderi için kaydetme ve paylaşım sayısını yayından 48 saat sonra not et ve hangi konunun (devlog, C# ipucu, kurgu) daha çok kaydedildiğini karşılaştır; Instagram için en güçlü iki sinyal bunlar, böylece sonraki haftanın planını gerçek veriye göre ayarlarsın."
   },
   "community": {
     "checklist": [
@@ -448,6 +447,10 @@ window.OFIS = {
       {
         "when": "Menü / arayüz sorusu",
         "text": "Good question! The menu is just a few buttons that start or load the game. Want a full breakdown in a future devlog?"
+      },
+      {
+        "when": "TryParse / hata yönetimi sorusu",
+        "text": "Good question! TryParse returns true or false instead of crashing, so you can handle bad input yourself. Want a full tip on that?"
       }
     ]
   },
