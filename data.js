@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "24-30 Aralık haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 trend araması yaptı: yıl sonu recap ve 'geride bırakıyorum' formatları sürüyor, 5 hashtag sınırı zaten kurallarda; yeni ve doğrulanmış bir kural değişikliği bulunamadı, kaynaklar çoğunlukla ikinci el blog.",
-    "strateji": "Sütun paylarını korudu ve 24-30 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil mute tuşu devlog'u, üçlü operatör C# ipucu ve zaman atlamalı (time-lapse) kurgu dersi; ayrıca CSS carousel'ı.",
+    "lider": "25-31 Aralık haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 trend araması yaptı: yıl sonu recap, güçlü ilk 3 saniye ve seri içerik sürüyor; 5 hashtag sınırı zaten kurallarda, resmî doğrulanmış yeni bir kural değişikliği bulunamadı (kaynaklar ikinci el bloglar).",
+    "strateji": "Sütun paylarını korudu ve 25-31 Aralık için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil ölüm sayacı devlog'u, Math.Clamp C# ipucu ve freeze frame kurgu dersi; ayrıca web planlama carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için en iyi ve en zayıf videoyu karşılaştırma ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve CSS/web soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'personal brand' ve 'hashtags' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için en iyi iki videonun hook'unu karşılaştırma ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve web planlama soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'short form video' ve 'copywriting' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "24-30 Aralık haftasında 3 yeni Reels ve CSS carousel'ı hazır; kısa, kendi ekran kaydına dayalı içerikle seriyi sürdür. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "25-31 Aralık haftasında 3 yeni Reels ve web planlama carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "24 Ara Reels'i için Reels Senaristi'nin Devlog #13 planını kullan; mute tuşu gerçekten çalışıyorsa çek, yoksa başka güne kaydır.",
-      "25 Ara carousel'ı için Reels Senaristi'nin CSS slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Video Editörü'nün kurgu notlarına göre 28 Ara time-lapse Reels'ini kendi ekran kaydınla çek.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in en iyi/en zayıf video karşılaştırma ipucunu uygula."
+      "25 Ara Reels'i için Reels Senaristi'nin Devlog #14 planını kullan; ölüm sayacı gerçekten çalışıyorsa çek, yoksa başka güne kaydır.",
+      "26 Ara carousel'ı için Reels Senaristi'nin web planlama slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Video Editörü'nün kurgu notlarına göre 29 Ara freeze frame Reels'ini kendi ekran kaydınla çek.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in hook karşılaştırma ipucunu uygula."
     ],
     "approvals": [
-      "24 Ara 19:30 · \"Devlog #13: Adding a mute button to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "25 Ara 12:00 · \"5 CSS lines I use on every website\" carousel'ını paylaş.",
-      "26 Ara 19:30 · \"C# in 15 seconds: the ternary operator\" Reels'ini çek, kurgula ve paylaş.",
+      "25 Ara 19:30 · \"Devlog #14: Adding a death counter to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "26 Ara 12:00 · \"How I plan a small website in 5 steps\" carousel'ını paylaş.",
+      "27 Ara 19:30 · \"C# in 15 seconds: Math.Clamp\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #13 için mute tuşunun gerçekten çalışıyor olması gerekiyor; yoksa Reels başka güne kayar."
+      "Devlog #14 için ölüm sayacının gerçekten çalışıyor olması gerekiyor; yoksa Reels başka güne kayar."
     ]
   },
   "trends": [
@@ -58,14 +58,14 @@ window.OFIS = {
       "forUs": "Caption'ın ilk cümlesinde konu kelimesi (C#, RPG, video editing) + 5 hashtag"
     },
     {
-      "format": "Yıl sonu scrapbook recap / 'Things I'm leaving behind'",
-      "why": "Later, New Engen ve mean.ceo Aralık özetleri yıl sonu recap, scrapbook tarzı geri bakış ve 'Things I'm leaving behind in 2026' listelerini hâlâ öne çıkarıyor; kısa ve dürüst listeler iyi gidiyor.",
-      "forUs": "2026'da bıraktığın gerçek kodlama alışkanlıkları ve yaptığın projeler (uydurma rakam yok)"
+      "format": "Yıl sonu recap / 'Things I'm leaving behind in 2026'",
+      "why": "Later, New Engen ve mean.ceo Aralık özetleri yıl sonu recap ve 'bıraktıklarım' listelerini öne çıkarıyor; kısa ve dürüst listeler iyi gidiyor.",
+      "forUs": "2026'da bıraktığın gerçek kodlama alışkanlıkları (uydurma rakam yok)"
     },
     {
-      "format": "Özgün içerik + izlenme tamamlama",
-      "why": "İkinci el kaynaklara göre özgünlük kuralları carousel'lara da uzandı ve etiketsiz gerçekçi yapay zekâ içerik öneri dışı kalıyor (resmî doğrulama yok); kendi ekran kaydın en güvenli yol. İzlenme tamamlama ve paylaşım sinyalleri öne çıkıyor.",
-      "forUs": "Sadece kendi ekran kayıtların; videoları 15-20 sn tut ki sonuna kadar izlensin"
+      "format": "Paylaşım ve izlenme tamamlama odaklı içerik",
+      "why": "Üçüncü taraf blogları (socialxpresso, fastlane) Instagram'ın beğeniden çok paylaşım ve izlenme süresini ödüllendirdiğini söylüyor; resmî doğrulama yok. Etiketsiz gerçekçi yapay zekâ içeriğin önerilerden düşebileceği iddiası da tek kaynaklı.",
+      "forUs": "Sadece kendi ekran kayıtların; videoları 15-20 sn tut, sonunda 'Save this' ya da soru ile paylaşımı teşvik et"
     },
     {
       "format": "Trial Reels ile deneme",
@@ -97,123 +97,123 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "24 Ara",
-      "day": "Perşembe",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #13: Adding a mute button to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "25 Ara",
       "day": "Cuma",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "5 CSS lines I use on every website",
-      "pillar": "Web işleri"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #14: Adding a death counter to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "26 Ara",
       "day": "Cumartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: the ternary operator",
-      "pillar": "C# ipuçları"
-    },
-    {
-      "date": "27 Ara",
-      "day": "Pazar",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: ternary or if/else?",
-      "pillar": "C# ipuçları"
-    },
-    {
-      "date": "28 Ara",
-      "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Time-lapse: skip the boring part",
-      "pillar": "Video kurgu"
-    },
-    {
-      "date": "29 Ara",
-      "day": "Salı",
       "time": "12:00",
       "type": "Carousel",
       "title": "How I plan a small website in 5 steps",
       "pillar": "Web işleri"
     },
     {
-      "date": "30 Ara",
-      "day": "Çarşamba",
+      "date": "27 Ara",
+      "day": "Pazar",
       "time": "19:30",
       "type": "Reels",
-      "title": "Devlog #14: Adding a settings menu to my RPG",
+      "title": "C# in 15 seconds: Math.Clamp",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "28 Ara",
+      "day": "Pazartesi",
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: Math.Clamp or if statements?",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "29 Ara",
+      "day": "Salı",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "The freeze frame: stop on the moment",
+      "pillar": "Video kurgu"
+    },
+    {
+      "date": "30 Ara",
+      "day": "Çarşamba",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "3 coding habits I'm leaving behind in 2026",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "31 Ara",
+      "day": "Perşembe",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #15: My Runeveil to-do list for the new year",
       "pillar": "Runeveil devlog"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #13: Adding a mute button to my RPG",
+      "title": "Devlog #14: Adding a death counter to my RPG",
       "length": "18 sn",
-      "hook": "My game had a volume slider. But no quick way to mute it.",
+      "hook": "My RPG never told me how many times I died. Now it does.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Oyun müziği çalıyor, fareyle küçük slider'a uzanmaya çalışıyorsun (gerçek kayıt)",
-          "text": "Too slow to mute"
+          "visual": "Oyunda karakterin ölüp game over ekranı geliyor (gerçek kayıt)",
+          "text": "How many times did I die?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda M tuşuna basılınca sesi kapatan satır",
-          "text": "Step 1: listen for the M key"
+          "visual": "Kodda ölüm anında sayacı artıran satır",
+          "text": "Step 1: count every death"
         },
         {
           "t": "6-11 sn",
-          "visual": "Sesi açıp kapatan bayrak (true/false) ve sesin kapanması",
-          "text": "Step 2: flip a mute flag"
+          "visual": "Sayacın oyun ekranının köşesinde yazıya dönüşmesi",
+          "text": "Step 2: draw it on screen"
         },
         {
           "t": "11-15 sn",
-          "visual": "Oyunda M'ye basıyorsun, ses anında kesiliyor, tekrar basınca geri geliyor (ekran kaydı)",
-          "text": "Press M. Silence."
+          "visual": "Birkaç kez ölüyorsun, sayaç 1, 2, 3 diye artıyor (ekran kaydı)",
+          "text": "Deaths: 3. Ouch."
         },
         {
           "t": "15-18 sn",
           "visual": "Oyun ekranı",
-          "text": "Devlog #13. Follow for #14."
+          "text": "Devlog #14. Follow for #15."
         }
       ],
-      "caption": "Devlog #13 of building Runeveil in public.\n\nThe volume slider was there, but I wanted a faster way to mute. Now one key press turns the sound off and on.\n\nDo you mute games right away or never?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #14 of building Runeveil in public.\n\nI wanted the game to keep track of my failures, so I added a simple death counter. It goes up every time the hero dies and shows on screen.\n\nWhat would you track in a game: deaths, time played or something else?\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #13: MUTE KEY",
-      "edit": "Sadece mute tuşu gerçekten çalışıyorsa çek; yoksa başka güne kaydır. İlk 3 saniyede sorunu (yavaş mute), sonra çözümü göster. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "DEVLOG #14: DEATH COUNTER",
+      "edit": "Sadece sayaç gerçekten çalışıyorsa çek; yoksa başka güne kaydır. İlk 3 saniyede ölüm anını, sonra çözümü göster. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: the ternary operator",
+      "title": "C# in 15 seconds: Math.Clamp",
       "length": "15 sn",
-      "hook": "Stop writing 4 lines for a simple if/else. Use the ternary operator.",
+      "hook": "Your HP should never go below 0. Here is a one-line fix.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: if (hp > 0) { label = \"Alive\"; } else { label = \"Dead\"; } (5 satır)",
-          "text": "Too long for a simple choice"
+          "visual": "Kod: hp -= damage; ekranda hp = -12 görünüyor",
+          "text": "HP: -12?!"
         },
         {
           "t": "2-6 sn",
-          "visual": "Aynı kod tek satıra sıkışıyor, satırlar kayboluyor",
-          "text": "Same logic, one line"
+          "visual": "Kod: if (hp < 0) { hp = 0; } satırı ekleniyor",
+          "text": "The long way: an extra if"
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: string label = hp > 0 ? \"Alive\" : \"Dead\";  Parçalar renkle ayrılıyor: koşul ? doğruysa : yanlışsa",
-          "text": "condition ? yes : no"
+          "visual": "Kod: hp = Math.Clamp(hp - damage, 0, maxHp); parçalar renkle ayrılıyor: değer, en az, en çok",
+          "text": "Math.Clamp(value, min, max)"
         },
         {
           "t": "11-14 sn",
-          "visual": "hp değişince çıktı Alive / Dead olarak değişiyor",
-          "text": "Change hp, the label follows"
+          "visual": "Hasar alınca hp 0'da duruyor, iyileşince maxHp'yi geçmiyor",
+          "text": "Stays between 0 and max"
         },
         {
           "t": "14-15 sn",
@@ -221,35 +221,35 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "The ternary operator picks one of two values in a single line: condition ? valueIfTrue : valueIfFalse.\n\nGreat for short choices. If the logic gets long, a normal if/else is easier to read.\n\nDo you use the ternary or always write if/else?",
+      "caption": "Math.Clamp keeps a value between a minimum and a maximum in one line: Math.Clamp(value, min, max).\n\nPerfect for health, volume or anything with limits. In my game, hp never drops below 0 or goes above the max.\n\nDo you clamp your values or use if statements?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# TERNARY OPERATOR",
-      "edit": "Kodu büyük göster, JetBrains Mono. Uzun if/else'i kırmızı, tek satırlık halini yeşil vurgula; ? ve : işaretlerini vurgu rengiyle (#E0A96D) işaretle. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# MATH.CLAMP",
+      "edit": "Kodu büyük göster, JetBrains Mono. Uzun if'i kırmızı, tek satırlık Math.Clamp'i yeşil vurgula; min ve max değerlerini vurgu rengiyle (#E0A96D) işaretle. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "Time-lapse: skip the boring part",
+      "title": "The freeze frame: stop on the moment",
       "length": "16 sn",
-      "hook": "Nobody wants to watch 10 minutes of typing. Speed it up.",
+      "hook": "Want people to notice one moment? Freeze it.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi kodlama ekran kaydın normal hızda, yavaş ilerliyor",
-          "text": "Boring. Skip it."
+          "visual": "Kendi oyun ekran kaydın normal hızda akıyor",
+          "text": "Watch closely"
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde klibi seçiyorsun",
-          "text": "Select the slow part"
+          "visual": "Zaman çizelgesinde önemli kareye playhead'i getiriyorsun",
+          "text": "Find the key frame"
         },
         {
           "t": "6-11 sn",
-          "visual": "Hız ayarını artırıyorsun (örneğin 6x), klip hızlanıyor",
-          "text": "Raise the speed"
+          "visual": "Freeze (dondur) seçeneğini seçiyorsun, kare 1 saniye duruyor",
+          "text": "Hit freeze"
         },
         {
           "t": "11-14 sn",
-          "visual": "Önemli anda hızı normale döndürüyorsun, sonuç görünüyor",
-          "text": "Slow down for the result"
+          "visual": "Donmuş karenin üstüne küçük bir yazı ve hafif zoom ekliyorsun",
+          "text": "Add text + a tiny zoom"
         },
         {
           "t": "14-16 sn",
@@ -257,25 +257,25 @@ window.OFIS = {
           "text": "Follow for more edits"
         }
       ],
-      "caption": "Time-lapse the boring part, then go back to normal speed for the moment that matters. Your video stays short and people watch it to the end.\n\nWhich part of your videos do you always skip?",
+      "caption": "A freeze frame stops the video on the moment that matters. Add a short label and a tiny zoom and viewers know exactly where to look.\n\nWhere would you freeze your last video?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "SKIP THE BORING PART",
-      "edit": "Sadece kendi ekran kaydını kullan. Hızlanan kısımda küçük bir '6x' etiketi göster. Normal hıza dönüş anında kısa bir zoom ekle. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "FREEZE THE MOMENT",
+      "edit": "Sadece kendi ekran kaydını kullan. Dondurma süresi en fazla 1 saniye olsun. Donma anında kısa bir ses efekti ekle (Instagram kütüphanesinden). Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "5 CSS lines I use on every website",
+    "title": "How I plan a small website in 5 steps",
     "slides": [
-      "5 CSS lines I use on every website",
-      "box-sizing\nPadding stops making boxes bigger.\n*, *::before, *::after { box-sizing: border-box; }",
-      "Center anything\nFlexbox centers in two lines.\ndisplay: flex;\njustify-content: center;\nalign-items: center;",
-      "Fluid text\nFont size that scales with the screen.\nfont-size: clamp(1rem, 2.5vw, 2rem);",
-      "Card grid\nAs many columns as fit, no media query.\ndisplay: grid;\ngrid-template-columns: repeat(auto-fit, minmax(240px, 1fr));\ngap: 1rem;",
-      "Focus ring\nKeep keyboard users oriented.\n:focus-visible { outline: 2px solid #E0A96D; }",
-      "Save this for your next site.\nWhich one do you use the most?"
+      "How I plan a small website in 5 steps",
+      "1. Goal\nWrite one sentence: what should a visitor do here? Call, message or read?",
+      "2. Pages\nList only the pages you need. Home, About, Contact is often enough.",
+      "3. Content first\nWrite the real text before the design. Layouts break when the words arrive late.",
+      "4. Mobile layout\nSketch the phone screen first, then stretch it for desktop.",
+      "5. Test and publish\nClick every link, check it on your phone, then go live.",
+      "Save this for your next site.\nWhich step do you skip most often?"
     ],
-    "caption": "Five CSS lines I use on almost every website: border-box sizing, flexbox centering, clamp() for fluid text, an auto-fit grid and a visible focus ring. Small lines, big difference.\n\nWhich one do you use the most?",
-    "hashtags": "#webdevelopment #css #frontend #coding #webdesign"
+    "caption": "My simple way to plan a small website: set one goal, list the pages, write the content first, sketch mobile, then test everything before going live. Planning for ten minutes saves hours later.\n\nWhich step do you skip most often?",
+    "hashtags": "#webdevelopment #webdesign #frontend #coding #websitetips"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #13 kapağı arka planı",
-        "text": "Dark pixel art stone wall with a small glowing amber speaker crystal and faint sound wave rings, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #14 kapağı arka planı",
+        "text": "Dark pixel art dungeon floor with a small glowing amber skull rune and faint cracks, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "CSS carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal grid lines and small rounded rectangle outlines, soft film grain, 1080x1350, no text"
+        "for": "Web planlama carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal wireframe boxes and thin sketch lines, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Time-lapse Reels kapağı",
-        "text": "Dark charcoal vertical frame with faint amber motion trails and a small fast-forward symbol, empty top area for text, vertical, no text, no people"
+        "for": "Freeze frame Reels kapağı",
+        "text": "Dark charcoal vertical frame with a faint amber frosted-glass pause symbol and light streaks fading out, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta yayınladığın videolar arasında en yüksek ve en düşük ortalama izlenme süreli olanı yan yana koy: ilk 3 saniyedeki hook'ları karşılaştır ve kazananın hook tarzını sonraki videoda tekrar dene. Uydurma rakam yazma, sadece Instagram Insights'taki gerçek değerleri gir."
+    "notes": "Bu hafta ilk gönderilerini yayınladıktan sonra her videonun ilk 3 saniyedeki izlenme oranına ve kaydetme sayısına bak: en iyi iki videonun hook'unu yan yana yaz ve bir sonrakinde aynı kalıbı dene. Uydurma rakam yazma, sadece Instagram Insights'taki gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -459,6 +459,10 @@ window.OFIS = {
       {
         "when": "CSS / web sorusu",
         "text": "Good question! Flexbox is great for one row or column, and grid is better for full layouts. Want a full breakdown in a future carousel?"
+      },
+      {
+        "when": "Web planlama sorusu",
+        "text": "Good question! I always start with one goal for the site and write the real text before the design. Want a full breakdown in a future carousel?"
       }
     ]
   },
