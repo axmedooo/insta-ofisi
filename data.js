@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,40 +11,40 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "26 Aralık - 1 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 trend araması yaptı: yıl sonu recap, 'bıraktıklarım' listeleri, ham anlatım ve güçlü hook sürüyor; 5 hashtag sınırı (Aralık 2025) zaten kurallarda, bir blogun 3 hashtag iddiası diğer kaynaklarla çelişiyor, resmî doğrulanmış yeni kural bulunamadı.",
-    "strateji": "Sütun paylarını korudu ve 26 Aralık - 1 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil ekran sarsıntısı devlog'u, C# using var ipucu ve L-cut kurgu dersi; ayrıca 2027 için 6 kodlama alışkanlığı carousel'ı.",
+    "lider": "27 Aralık - 2 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı: Aralık sonu özetleri seri içeriği, ham anlatımı ve yıl sonu recap'i öne çıkarıyor; Instagram'ın 5 hashtag sınırı geçerli, 'Reels artık sıralı gösteriliyor' iddiası sadece tek kaynakta (Zoya) olduğu için kurala eklenmedi.",
+    "strateji": "Sütun paylarını korudu ve 27 Aralık - 2 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil yeni yıl to-do devlog'u, C# tuple ipucu ve cutaway kurgu dersi; ayrıca 5 adımda C# hata ayıklama carousel'ı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için kaydetme ve paylaşım odaklı bir CTA denemesi ipucu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve using / dosya okuma soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'personal brand' ve 'short form video' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için yeni yıl öncesi hangi içeriğin kaydedildiğini not etme ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve tuple / hata ayıklama soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'carousel' ve 'copywriting' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "26 Aralık - 1 Ocak haftasında 3 yeni Reels ve 2027 alışkanlıkları carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "27 Aralık - 2 Ocak haftasında 3 yeni Reels ve C# hata ayıklama carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "26 Ara Reels'i için Reels Senaristi'nin Devlog #15 planını kullan; ekran sarsıntısı gerçekten çalışıyorsa çek, yoksa başka güne kaydır.",
-      "27 Ara carousel'ı için Reels Senaristi'nin 6 alışkanlık slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Video Editörü'nün kurgu notlarına göre 30 Ara L-cut Reels'ini kendi ekran kaydınla çek.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme/CTA ipucunu uygula."
+      "27 Ara Reels'i için Reels Senaristi'nin Devlog #16 planını kullan; to-do maddelerini kendi gerçek listenle doldur.",
+      "28 Ara carousel'ı için Reels Senaristi'nin 5 adımlık hata ayıklama slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Video Editörü'nün kurgu notlarına göre 31 Ara cutaway Reels'ini kendi kayıtlarınla çek.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme takibi ipucunu uygula."
     ],
     "approvals": [
-      "26 Ara 19:30 · \"Devlog #15: Adding screen shake to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "27 Ara 12:00 · \"6 coding habits I want to keep in 2027\" carousel'ını paylaş.",
-      "28 Ara 19:30 · \"C# in 15 seconds: using var\" Reels'ini çek, kurgula ve paylaş.",
+      "27 Ara 19:30 · \"Devlog #16: My Runeveil to-do list for the new year\" Reels'ini çek, kurgula ve paylaş.",
+      "28 Ara 12:00 · \"How I debug a small C# bug in 5 steps\" carousel'ını paylaş.",
+      "29 Ara 19:30 · \"C# in 15 seconds: tuples\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #15 için ekran sarsıntısının gerçekten çalışıyor olması gerekiyor; yoksa Reels başka güne kayar."
+      "Devlog #16'daki to-do maddeleri gerçek olmalı; listeyi çekmeden önce kendi notlarınla güncelle."
     ]
   },
   "trends": [
     {
       "format": "Seri / bağlantılı Reels (build in public)",
-      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek Aralık özetlerinde (mean.ceo, New Engen) öne çıkıyor; seri içerik hâlâ güçlü.",
+      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek Aralık 2026 özetlerinde (Manychat, New Engen) öne çıkıyor; bölümlü seri içerik tek seferlik trend takibinden daha güçlü.",
       "forUs": "Runeveil devlog serisi, her bölümün sonunda bir sonraki bölümün teaser'ı"
     },
     {
@@ -59,12 +59,12 @@ window.OFIS = {
     },
     {
       "format": "Yıl sonu recap / 'Things I'm leaving behind in 2026'",
-      "why": "Aralık sonu özetleri (SocialPilot, Chatfuel, mean.ceo) yıl sonu recap, 'bıraktıklarım' listeleri ve gizli mesaj/merak Reels'lerini öne çıkarıyor; kısa ve dürüst listeler iyi gidiyor.",
+      "why": "Aralık sonu özetleri (SocialPilot, New Engen) yıl sonu recap ve 'bıraktıklarım' listelerini öne çıkarıyor; ChatGPT ile yapılan 'Wrapped' tarzı yıl özetleri de paylaşılıyor. Kısa ve dürüst listeler iyi gidiyor.",
       "forUs": "2026'ya dair gerçek projelerinden kısa bir liste; yeni yıl için to-do'yu Runeveil ile bağla (uydurma rakam yok)"
     },
     {
       "format": "Paylaşım ve izlenme tamamlama odaklı içerik",
-      "why": "Üçüncü taraf blogları (socialxpresso, fastlane) Instagram'ın beğeniden çok paylaşım ve izlenme süresini ödüllendirdiğini söylüyor; resmî doğrulama yok. Etiketsiz gerçekçi yapay zekâ içeriğin önerilerden düşebileceği iddiası tek kaynaklı ve doğrulanmadı.",
+      "why": "Üçüncü taraf blogları paylaşım ve izlenme süresinin beğeniden daha önemli olduğunu söylüyor; resmî doğrulama yok. Nisan 2026'dan beri başkasının içeriğini yeniden paylaşan hesaplar önerilerde gösterilmiyor (tek kaynak, Instagram'ın yaratıcı sayfasına atıfla), bu yüzden sadece kendi kayıtlarını kullan.",
       "forUs": "Sadece kendi ekran kayıtların; videoları 15-20 sn tut, sonunda 'Save this' ya da soru ile paylaşımı teşvik et"
     },
     {
@@ -97,52 +97,44 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "26 Ara",
-      "day": "Cumartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #15: Adding screen shake to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "27 Ara",
       "day": "Pazar",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "6 coding habits I want to keep in 2027",
-      "pillar": "C# ipuçları"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #16: My Runeveil to-do list for the new year",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "28 Ara",
       "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: using var",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "How I debug a small C# bug in 5 steps",
       "pillar": "C# ipuçları"
     },
     {
       "date": "29 Ara",
       "day": "Salı",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: using var or try/finally?",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: tuples",
       "pillar": "C# ipuçları"
     },
     {
       "date": "30 Ara",
       "day": "Çarşamba",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "The L-cut: let the sound lead the scene",
-      "pillar": "Video kurgu"
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: tuple or out parameter?",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "31 Ara",
       "day": "Perşembe",
       "time": "19:30",
       "type": "Reels",
-      "title": "Devlog #16: My Runeveil to-do list for the new year",
-      "pillar": "Runeveil devlog"
+      "title": "The cutaway: cover a bad cut with B-roll",
+      "pillar": "Video kurgu"
     },
     {
       "date": "1 Oca",
@@ -151,69 +143,77 @@ window.OFIS = {
       "type": "Carousel",
       "title": "Websites I want to build better in 2027",
       "pillar": "Web işleri"
+    },
+    {
+      "date": "2 Oca",
+      "day": "Cumartesi",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Hero section: before / after",
+      "pillar": "Web işleri"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #15: Adding screen shake to my RPG",
-      "length": "17 sn",
-      "hook": "My RPG felt flat when I got hit. Ten lines fixed it.",
+      "title": "Devlog #16: My Runeveil to-do list for the new year",
+      "length": "16 sn",
+      "hook": "Here is what I want to add to Runeveil next.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Karakter hasar alıyor ama ekran hiç tepki vermiyor (gerçek kayıt)",
-          "text": "Getting hit feels like nothing"
+          "visual": "Runeveil oyun ekranı, üstte kendi yazdığın to-do listesi (gerçek notların)",
+          "text": "My Runeveil to-do list"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda hasar anında kısa bir sarsıntı süresini başlatan satır",
-          "text": "Step 1: start a shake timer"
+          "visual": "Listenin 1. maddesi okunuyor ve oyunda ilgili yer gösteriliyor",
+          "text": "1. [your first real item]"
         },
         {
-          "t": "6-11 sn",
-          "visual": "Çizim sırasında kameraya küçük rastgele kayma ekleniyor",
-          "text": "Step 2: nudge the camera randomly"
+          "t": "6-10 sn",
+          "visual": "2. madde: oyun veya kodda ilgili ekran",
+          "text": "2. [your second real item]"
         },
         {
-          "t": "11-14 sn",
-          "visual": "Aynı vuruş, bu kez ekran sarsılıyor (önce / sonra)",
-          "text": "Now every hit lands"
+          "t": "10-13 sn",
+          "visual": "3. madde ve bir madde işaretlenip çiziliyor",
+          "text": "3. [your third real item]"
         },
         {
-          "t": "14-17 sn",
+          "t": "13-16 sn",
           "visual": "Oyun ekranı",
-          "text": "Devlog #15. Follow for #16."
+          "text": "Which one should I build first?"
         }
       ],
-      "caption": "Devlog #15 of building Runeveil in public.\n\nI added a tiny screen shake that plays when the hero gets hit. A short timer and a small random offset on the camera make every hit feel much heavier.\n\nWhat small effect makes a game feel good to you?\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #16 of building Runeveil in public.\n\nThis is my honest to-do list for the new year: three things I want to add to my browser pixel-art RPG next.\n\nWhich one should I build first? Tell me in the comments.\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DEVLOG #15: SCREEN SHAKE",
-      "edit": "Sadece sarsıntı gerçekten çalışıyorsa çek; yoksa başka güne kaydır. Önce / sonra karşılaştırmasını arka arkaya göster. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "RUNEVEIL TO-DO 2027",
+      "edit": "Köşeli parantezli maddeleri kendi gerçek listenle değiştir; olmayan özelliği ekleme. Her madde için kısa bir gerçek oyun ekranı kaydı kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: using var",
+      "title": "C# in 15 seconds: tuples",
       "length": "15 sn",
-      "hook": "Forgot to close a file in C#? Let the compiler do it.",
+      "hook": "Need to return two values from a C# method? Use a tuple.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: StreamReader açılıyor, Close() unutulmuş; kırmızı uyarı işareti",
-          "text": "Did you close the file?"
+          "visual": "Kod: bir metot sadece tek değer döndürüyor, ikinci değer için kafa karışıklığı",
+          "text": "One method, two values?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: reader.Close(); satırı ekleniyor ama araya hata girerse çalışmayabilir",
-          "text": "The manual way is easy to forget"
+          "visual": "Kod: static (int Hp, int Mana) GetStats() => (100, 50);",
+          "text": "Return a tuple"
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: using var reader = new StreamReader(\"save.json\"); parçalar renkle ayrılıyor",
-          "text": "using var closes it for you"
+          "visual": "Kod: var (hp, mana) = GetStats(); parçalar renkle ayrılıyor",
+          "text": "Unpack it in one line"
         },
         {
           "t": "11-14 sn",
-          "visual": "Kodun sonunda blok bitince reader'ın otomatik kapandığı okla gösteriliyor",
-          "text": "Disposed at the end of the scope"
+          "visual": "Konsol çıktısı: HP: 100, Mana: 50",
+          "text": "No extra class needed"
         },
         {
           "t": "14-15 sn",
@@ -221,62 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "using var makes C# dispose a resource, like a file reader, automatically when the scope ends: using var reader = new StreamReader(\"save.json\");\n\nNo forgotten Close() calls, and it still works if an error happens. I like it for reading my game's save file.\n\nDo you use using var or the old using block?",
+      "caption": "A tuple lets a C# method return more than one value without making a new class: static (int Hp, int Mana) GetStats() => (100, 50);\n\nThen unpack it with var (hp, mana) = GetStats(); and use both values right away.\n\nDo you use tuples or out parameters?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# USING VAR",
-      "edit": "Kodu büyük göster, JetBrains Mono. Unutulan Close()'u kırmızı, using var satırını yeşil vurgula; scope sonunu vurgu rengiyle (#E0A96D) işaretle. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# TUPLES",
+      "edit": "Kodu büyük göster, JetBrains Mono. Dönüş tipini vurgu rengiyle (#E0A96D), var (hp, mana) satırını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "The L-cut: let the sound lead the scene",
-      "length": "16 sn",
-      "hook": "Your video feels choppy? Let the audio play over the next shot.",
+      "title": "The cutaway: cover a bad cut with B-roll",
+      "length": "17 sn",
+      "hook": "Bad cut in your video? Hide it with one extra shot.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi ekran kaydın: iki klip sert kesmeyle birleşiyor",
-          "text": "Hard cut. Feels choppy."
+          "visual": "Kendi ekran kaydın: konuşma kesilirken görüntü sıçrıyor",
+          "text": "This cut jumps."
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde birinci klibin sesi ikinci klibin üstüne uzatılıyor",
-          "text": "Step 1: extend the first audio"
+          "visual": "Zaman çizelgesinde kendi ekstra kaydın (oyun ekranı) bulunuyor",
+          "text": "Step 1: find a related shot"
         },
         {
           "t": "6-11 sn",
-          "visual": "Görüntü ikinci klibe geçiyor, ses hâlâ birinci klipten devam ediyor",
-          "text": "Step 2: cut only the video"
+          "visual": "Ekstra klip, kesim noktasının üstüne ikinci video katmanı olarak yerleştiriliyor",
+          "text": "Step 2: put it over the cut"
         },
         {
           "t": "11-14 sn",
           "visual": "Önce / sonra yan yana",
-          "text": "Smooth. Like one scene."
+          "text": "The jump is gone."
         },
         {
-          "t": "14-16 sn",
+          "t": "14-17 sn",
           "visual": "Zaman çizelgesi",
           "text": "Follow for more edits"
         }
       ],
-      "caption": "An L-cut lets the audio of the first clip keep playing while the picture already shows the next one. It hides the cut and makes the edit flow.\n\nI used it on a screen recording of my own game. Try it on your next video.\n\nDo you use J-cuts or L-cuts more?",
+      "caption": "A cutaway is a short extra shot placed over a bad cut. The audio keeps playing, so the viewer never sees the jump.\n\nI used a clip from my own game as the extra shot. Any related footage works.\n\nDo you use cutaways or jump cuts more?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "THE L-CUT",
-      "edit": "Sadece kendi ekran kaydını kullan. Sesi görüntüden ayır (CapCut'ta ses katmanını ayır) ve ses geçişini 1 saniye uzat. Zaman çizelgesi ekranını gösterirken anlat. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "THE CUTAWAY",
+      "edit": "Sadece kendi kayıtlarını kullan. Ekstra klibi ikinci video katmanına koy, sesi ana klipten bırak. Ekstra klip 2-3 saniye sürsün. Zaman çizelgesi ekranını gösterirken anlat. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "6 coding habits I want to keep in 2027",
+    "title": "How I debug a small C# bug in 5 steps",
     "slides": [
-      "6 coding habits I want to keep in 2027",
-      "1. Name things clearly\nint hp is better than int h. Future you will thank you.",
-      "2. No magic numbers\nconst int MaxHp = 100;\nOne named value, changed in one place.",
-      "3. Print useful messages\nConsole.WriteLine($\"HP: {hp}/{MaxHp}\");\nInterpolation beats string joining.",
-      "4. Small methods\nIf a method does three things, split it into three methods.",
-      "5. Commit small and often\nSmall commits are easy to read and easy to undo.",
-      "6. Read the error first\nThe message usually names the line. Read it before you search.",
-      "Save this for the new year.\nWhich habit do you want to keep?"
+      "How I debug a small C# bug in 5 steps",
+      "1. Read the error first\nThe message usually names the file and the line. Start there.",
+      "2. Make it happen again\nFind the smallest input that causes the bug. A bug you can repeat is half fixed.",
+      "3. Print the values\nConsole.WriteLine($\"hp = {hp}\");\nSee what the variable really holds.",
+      "4. Use a breakpoint\nPress F9 on a line, run the program, then step with F10. Watch the values change.",
+      "5. Fix one thing, run again\nChange one thing at a time. If it works, commit the fix.",
+      "Save this for your next bug.\nWhat is your first debugging step?"
     ],
-    "caption": "Six simple habits I want to keep going into 2027: clear names, named constants, useful messages, small methods, small commits and reading the error message first.\n\nWhich habit do you want to keep?",
-    "hashtags": "#coding #programming #csharp #softwaredeveloper #cleancode"
+    "caption": "My simple routine for a small C# bug: read the error, repeat the bug, print the values, use a breakpoint, and fix one thing at a time.\n\nWhat is your first debugging step?",
+    "hashtags": "#coding #programming #csharp #softwaredeveloper #debugging"
   },
   "design": {
     "palette": [
@@ -310,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #15 kapağı arka planı",
-        "text": "Dark pixel art dungeon room with a small crack of amber light and faint motion lines on the walls, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #16 kapağı arka planı",
+        "text": "Dark pixel art dungeon corridor with a glowing amber doorway at the far end and a small parchment scroll floating in the air, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "2027 alışkanlıkları carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal code-bracket outlines and tiny glowing dots, soft film grain, 1080x1350, no text"
+        "for": "C# hata ayıklama carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal magnifying-glass outline and tiny glowing dots, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "L-cut Reels kapağı",
-        "text": "Dark charcoal vertical frame with two overlapping amber and teal sound-wave ribbons crossing a split line, empty top area for text, vertical, no text, no people"
+        "for": "Cutaway Reels kapağı",
+        "text": "Dark charcoal vertical frame with two overlapping film strips in amber and teal, one layered over the other, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -367,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta her videonun sonunda aynı kalıbı dene: 'Save this' (kaydet) ya da tek bir net soru. Hangisinin daha çok kaydetme ve paylaşım getirdiğini Instagram Insights'tan not al. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Bu hafta yıl sonu geçişinde hangi gönderinin en çok kaydedildiğini ve paylaşıldığını Insights'tan not al; kaydetme sayısı yüksek olan konuyu (C# ipucu mu, devlog mu) Ocak planına tekrar koy. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -468,6 +467,10 @@ window.OFIS = {
       {
         "when": "Dosya okuma / using sorusu",
         "text": "Good question! using var closes the file for you when the scope ends, so you can't forget Close(). Want a full tip on that?"
+      },
+      {
+        "when": "Tuple / çoklu değer sorusu",
+        "text": "Good question! A tuple returns a few values together without a new class. For bigger data I'd make a small class. Want a full tip on that?"
       }
     ]
   },
