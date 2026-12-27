@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "27 Aralık - 2 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 arama yaptı: Aralık sonu özetleri seri içeriği, ham anlatımı ve yıl sonu recap'i öne çıkarıyor; Instagram'ın 5 hashtag sınırı geçerli, 'Reels artık sıralı gösteriliyor' iddiası sadece tek kaynakta (Zoya) olduğu için kurala eklenmedi.",
-    "strateji": "Sütun paylarını korudu ve 27 Aralık - 2 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil yeni yıl to-do devlog'u, C# tuple ipucu ve cutaway kurgu dersi; ayrıca 5 adımda C# hata ayıklama carousel'ı.",
+    "lider": "28 Aralık - 3 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı (Chatfuel, SocialPilot, NewEngen, Lightreel, Virlo sonuçları): yıl sonu recap formatları ve 'Things I'm leaving behind in 2026' öne çıkıyor; 5 hashtag sınırı geçerli, Ocak 2027 için kaynaklı yeni bir kural değişikliği bulunamadı.",
+    "strateji": "Sütun paylarını korudu ve 28 Aralık - 3 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #17, C# record ipucu ve split screen kurgu dersi; ayrıca C# isimlendirme carousel'ı hazırladı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için yeni yıl öncesi hangi içeriğin kaydedildiğini not etme ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve tuple / hata ayıklama soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'carousel' ve 'copywriting' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; bu hafta için yeni yıl öncesi paylaşım ve kaydetme sayılarını karşılaştırma ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve record / isimlendirme soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'personal brand' ve 'short form video' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "27 Aralık - 2 Ocak haftasında 3 yeni Reels ve C# hata ayıklama carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "28 Aralık - 3 Ocak haftasında 3 yeni Reels ve C# isimlendirme carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "27 Ara Reels'i için Reels Senaristi'nin Devlog #16 planını kullan; to-do maddelerini kendi gerçek listenle doldur.",
-      "28 Ara carousel'ı için Reels Senaristi'nin 5 adımlık hata ayıklama slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Video Editörü'nün kurgu notlarına göre 31 Ara cutaway Reels'ini kendi kayıtlarınla çek.",
+      "28 Ara Reels'i için Reels Senaristi'nin Devlog #17 planını kullan; özelliği gerçekten oyuna eklemeden çekme.",
+      "29 Ara carousel'ı için Reels Senaristi'nin isimlendirme slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Video Editörü'nün kurgu notlarına göre 1 Oca split screen Reels'ini kendi kayıtlarınla çek.",
       "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme takibi ipucunu uygula."
     ],
     "approvals": [
-      "27 Ara 19:30 · \"Devlog #16: My Runeveil to-do list for the new year\" Reels'ini çek, kurgula ve paylaş.",
-      "28 Ara 12:00 · \"How I debug a small C# bug in 5 steps\" carousel'ını paylaş.",
-      "29 Ara 19:30 · \"C# in 15 seconds: tuples\" Reels'ini çek, kurgula ve paylaş.",
+      "28 Ara 19:30 · \"Devlog #17: Adding floating damage numbers to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "29 Ara 12:00 · \"How I name things in C#: 5 simple rules\" carousel'ını paylaş.",
+      "30 Ara 19:30 · \"C# in 15 seconds: records\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #16'daki to-do maddeleri gerçek olmalı; listeyi çekmeden önce kendi notlarınla güncelle."
+      "Devlog #17'de gösterdiğin özellik gerçekten oyunda olmalı; çekmeden önce kontrol et."
     ]
   },
   "trends": [
@@ -59,7 +59,7 @@ window.OFIS = {
     },
     {
       "format": "Yıl sonu recap / 'Things I'm leaving behind in 2026'",
-      "why": "Aralık sonu özetleri (SocialPilot, New Engen) yıl sonu recap ve 'bıraktıklarım' listelerini öne çıkarıyor; ChatGPT ile yapılan 'Wrapped' tarzı yıl özetleri de paylaşılıyor. Kısa ve dürüst listeler iyi gidiyor.",
+      "why": "Aralık sonu özetleri (NewEngen, Lightreel) yıl sonu recap, 'Photo Inside a Photo' kurgu hilesi ve 'bıraktıklarım' listelerini öne çıkarıyor; mevsimsel formatlar tek bir ses trendinden daha baskın. Kısa ve dürüst listeler iyi gidiyor.",
       "forUs": "2026'ya dair gerçek projelerinden kısa bir liste; yeni yıl için to-do'yu Runeveil ile bağla (uydurma rakam yok)"
     },
     {
@@ -97,56 +97,56 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "27 Ara",
-      "day": "Pazar",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #16: My Runeveil to-do list for the new year",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "28 Ara",
       "day": "Pazartesi",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "How I debug a small C# bug in 5 steps",
-      "pillar": "C# ipuçları"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #17: Adding floating damage numbers to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "29 Ara",
       "day": "Salı",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: tuples",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "How I name things in C#: 5 simple rules",
       "pillar": "C# ipuçları"
     },
     {
       "date": "30 Ara",
       "day": "Çarşamba",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: tuple or out parameter?",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: records",
       "pillar": "C# ipuçları"
     },
     {
       "date": "31 Ara",
       "day": "Perşembe",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "The cutaway: cover a bad cut with B-roll",
-      "pillar": "Video kurgu"
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: record or class?",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "1 Oca",
       "day": "Cuma",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "Websites I want to build better in 2027",
-      "pillar": "Web işleri"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "The split screen: show before and after in one frame",
+      "pillar": "Video kurgu"
     },
     {
       "date": "2 Oca",
       "day": "Cumartesi",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "My Runeveil plan for 2027 in 6 slides",
+      "pillar": "Runeveil devlog"
+    },
+    {
+      "date": "3 Oca",
+      "day": "Pazar",
       "time": "19:30",
       "type": "Reels",
       "title": "Hero section: before / after",
@@ -155,65 +155,65 @@ window.OFIS = {
   ],
   "reels": [
     {
-      "title": "Devlog #16: My Runeveil to-do list for the new year",
+      "title": "Devlog #17: Adding floating damage numbers to my RPG",
       "length": "16 sn",
-      "hook": "Here is what I want to add to Runeveil next.",
+      "hook": "My RPG hits felt flat, so I added floating damage numbers.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Runeveil oyun ekranı, üstte kendi yazdığın to-do listesi (gerçek notların)",
-          "text": "My Runeveil to-do list"
+          "visual": "Runeveil'de bir düşmana vuruyorsun, hiçbir geri bildirim yok",
+          "text": "Hits feel flat."
         },
         {
           "t": "2-6 sn",
-          "visual": "Listenin 1. maddesi okunuyor ve oyunda ilgili yer gösteriliyor",
-          "text": "1. [your first real item]"
+          "visual": "Kodda hasar yazısını oluşturan kısım (kendi gerçek kodun)",
+          "text": "Step 1: spawn a number"
         },
         {
           "t": "6-10 sn",
-          "visual": "2. madde: oyun veya kodda ilgili ekran",
-          "text": "2. [your second real item]"
+          "visual": "Yazı yukarı süzülüyor ve yavaşça kayboluyor",
+          "text": "Step 2: float up and fade"
         },
         {
           "t": "10-13 sn",
-          "visual": "3. madde ve bir madde işaretlenip çiziliyor",
-          "text": "3. [your third real item]"
+          "visual": "Önce / sonra yan yana oyun kaydı",
+          "text": "Now every hit counts."
         },
         {
           "t": "13-16 sn",
           "visual": "Oyun ekranı",
-          "text": "Which one should I build first?"
+          "text": "What should I add next?"
         }
       ],
-      "caption": "Devlog #16 of building Runeveil in public.\n\nThis is my honest to-do list for the new year: three things I want to add to my browser pixel-art RPG next.\n\nWhich one should I build first? Tell me in the comments.\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #17 of building Runeveil in public.\n\nMy browser pixel-art RPG now shows a small number every time something gets hit. It makes the fights feel much better.\n\nWhat should I add next? Tell me in the comments.\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "RUNEVEIL TO-DO 2027",
-      "edit": "Köşeli parantezli maddeleri kendi gerçek listenle değiştir; olmayan özelliği ekleme. Her madde için kısa bir gerçek oyun ekranı kaydı kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "DAMAGE NUMBERS",
+      "edit": "Sadece gerçekten yaptığın özelliği göster; henüz yapmadıysan önce oyuna ekle, sonra çek. Önce / sonra için aynı sahneyi iki kez kaydet. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: tuples",
+      "title": "C# in 15 seconds: records",
       "length": "15 sn",
-      "hook": "Need to return two values from a C# method? Use a tuple.",
+      "hook": "Need a small C# class that just holds data? Use a record.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: bir metot sadece tek değer döndürüyor, ikinci değer için kafa karışıklığı",
-          "text": "One method, two values?"
+          "visual": "Kod: uzun bir class, sadece iki özellik için çok satır",
+          "text": "Too much code for two values?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: static (int Hp, int Mana) GetStats() => (100, 50);",
-          "text": "Return a tuple"
+          "visual": "Kod: record Item(string Name, int Price);",
+          "text": "One line. That's a record."
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: var (hp, mana) = GetStats(); parçalar renkle ayrılıyor",
-          "text": "Unpack it in one line"
+          "visual": "Kod: var potion = new Item(\"Potion\", 5); var sale = potion with { Price = 3 };",
+          "text": "Copy it with 'with'"
         },
         {
           "t": "11-14 sn",
-          "visual": "Konsol çıktısı: HP: 100, Mana: 50",
-          "text": "No extra class needed"
+          "visual": "Konsol çıktısı: Item { Name = Potion, Price = 3 }",
+          "text": "Printing works out of the box"
         },
         {
           "t": "14-15 sn",
@@ -221,61 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "A tuple lets a C# method return more than one value without making a new class: static (int Hp, int Mana) GetStats() => (100, 50);\n\nThen unpack it with var (hp, mana) = GetStats(); and use both values right away.\n\nDo you use tuples or out parameters?",
+      "caption": "A record is a short way to write a C# type that holds data: record Item(string Name, int Price);\n\nCreate one with new Item(\"Potion\", 5), then copy it with a change: potion with { Price = 3 }.\n\nDo you use records or classes for simple data?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# TUPLES",
-      "edit": "Kodu büyük göster, JetBrains Mono. Dönüş tipini vurgu rengiyle (#E0A96D), var (hp, mana) satırını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# RECORDS",
+      "edit": "Kodu büyük göster, JetBrains Mono. record satırını vurgu rengiyle (#E0A96D), with ifadesini yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "The cutaway: cover a bad cut with B-roll",
-      "length": "17 sn",
-      "hook": "Bad cut in your video? Hide it with one extra shot.",
+      "title": "The split screen: show before and after in one frame",
+      "length": "16 sn",
+      "hook": "Show your edit's before and after in one frame.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi ekran kaydın: konuşma kesilirken görüntü sıçrıyor",
-          "text": "This cut jumps."
+          "visual": "Kendi ham kaydın tam ekran",
+          "text": "Before and after, one frame."
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde kendi ekstra kaydın (oyun ekranı) bulunuyor",
-          "text": "Step 1: find a related shot"
+          "visual": "Zaman çizelgesinde aynı klip iki video katmanında",
+          "text": "Step 1: stack two copies"
         },
         {
           "t": "6-11 sn",
-          "visual": "Ekstra klip, kesim noktasının üstüne ikinci video katmanı olarak yerleştiriliyor",
-          "text": "Step 2: put it over the cut"
+          "visual": "Üstteki klibi kırp: ekranın yarısı ham, yarısı düzenlenmiş",
+          "text": "Step 2: crop one half"
         },
         {
           "t": "11-14 sn",
-          "visual": "Önce / sonra yan yana",
-          "text": "The jump is gone."
+          "visual": "Ayırıcı çizgi soldan sağa kayıyor",
+          "text": "Step 3: slide the line"
         },
         {
-          "t": "14-17 sn",
+          "t": "14-16 sn",
           "visual": "Zaman çizelgesi",
           "text": "Follow for more edits"
         }
       ],
-      "caption": "A cutaway is a short extra shot placed over a bad cut. The audio keeps playing, so the viewer never sees the jump.\n\nI used a clip from my own game as the extra shot. Any related footage works.\n\nDo you use cutaways or jump cuts more?",
+      "caption": "A split screen shows the raw clip and the edited clip in the same frame, so people see the difference right away.\n\nI stacked two copies of my own game footage, cropped one half and animated the dividing line.\n\nDo you prefer split screens or before/after cuts?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "THE CUTAWAY",
-      "edit": "Sadece kendi kayıtlarını kullan. Ekstra klibi ikinci video katmanına koy, sesi ana klipten bırak. Ekstra klip 2-3 saniye sürsün. Zaman çizelgesi ekranını gösterirken anlat. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "SPLIT SCREEN EDIT",
+      "edit": "Sadece kendi kayıtlarını kullan. Aynı klibi iki katmana koy, üsttekini kırp ve ayırıcı çizgiyi anahtar karelerle kaydır. Ekranı gösterirken anlat. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "How I debug a small C# bug in 5 steps",
+    "title": "How I name things in C#: 5 simple rules",
     "slides": [
-      "How I debug a small C# bug in 5 steps",
-      "1. Read the error first\nThe message usually names the file and the line. Start there.",
-      "2. Make it happen again\nFind the smallest input that causes the bug. A bug you can repeat is half fixed.",
-      "3. Print the values\nConsole.WriteLine($\"hp = {hp}\");\nSee what the variable really holds.",
-      "4. Use a breakpoint\nPress F9 on a line, run the program, then step with F10. Watch the values change.",
-      "5. Fix one thing, run again\nChange one thing at a time. If it works, commit the fix.",
-      "Save this for your next bug.\nWhat is your first debugging step?"
+      "How I name things in C#: 5 simple rules",
+      "1. Classes and methods: PascalCase\npublic class PlayerStats\npublic void TakeDamage(int amount)",
+      "2. Local variables and parameters: camelCase\nint maxHp = 100;\nstring playerName = \"Ahmad\";",
+      "3. Private fields: _camelCase\nprivate int _hp;\nA leading underscore shows it belongs to the class.",
+      "4. Interfaces start with I\npublic interface IDamageable\n{\n    void TakeDamage(int amount);\n}",
+      "5. Booleans sound like questions\nbool isDead = hp <= 0;\nbool hasKey = true;",
+      "Save this for your next project.\nWhat naming rule do you follow?"
     ],
-    "caption": "My simple routine for a small C# bug: read the error, repeat the bug, print the values, use a breakpoint, and fix one thing at a time.\n\nWhat is your first debugging step?",
-    "hashtags": "#coding #programming #csharp #softwaredeveloper #debugging"
+    "caption": "Five simple naming rules I follow in C#: PascalCase for classes and methods, camelCase for locals, _camelCase for private fields, an I prefix for interfaces, and boolean names that sound like questions.\n\nWhat naming rule do you follow?",
+    "hashtags": "#coding #programming #csharp #softwaredeveloper #cleancode"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #16 kapağı arka planı",
-        "text": "Dark pixel art dungeon corridor with a glowing amber doorway at the far end and a small parchment scroll floating in the air, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #17 kapağı arka planı",
+        "text": "Dark pixel art dungeon arena with a glowing amber spark burst in the center and tiny floating pixel particles, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "C# hata ayıklama carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal magnifying-glass outline and tiny glowing dots, soft film grain, 1080x1350, no text"
+        "for": "C# isimlendirme carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal curly-brace outlines and tiny glowing dots, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Cutaway Reels kapağı",
-        "text": "Dark charcoal vertical frame with two overlapping film strips in amber and teal, one layered over the other, empty top area for text, vertical, no text, no people"
+        "for": "Split screen Reels kapağı",
+        "text": "Dark charcoal vertical frame split down the middle, left half desaturated and grainy, right half vivid amber and teal, thin glowing divider line, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta yıl sonu geçişinde hangi gönderinin en çok kaydedildiğini ve paylaşıldığını Insights'tan not al; kaydetme sayısı yüksek olan konuyu (C# ipucu mu, devlog mu) Ocak planına tekrar koy. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Bu hafta yılın son günlerinde paylaştığın içeriklerin kaydetme ve paylaşım sayılarını Insights'tan not al ve ocak planı için hangisinin (C# ipucu mu, devlog mu) önde olduğuna bak. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -471,6 +471,10 @@ window.OFIS = {
       {
         "when": "Tuple / çoklu değer sorusu",
         "text": "Good question! A tuple returns a few values together without a new class. For bigger data I'd make a small class. Want a full tip on that?"
+      },
+      {
+        "when": "Record / sınıf sorusu",
+        "text": "Good question! A record is great for simple data and gives you 'with' copies for free. For anything with behavior I'd still use a class. Want a full tip on that?"
       }
     ]
   },
