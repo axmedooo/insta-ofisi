@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,46 +11,46 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "28 Aralık - 3 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 arama yaptı (Chatfuel, SocialPilot, NewEngen, Lightreel, Virlo sonuçları): yıl sonu recap formatları ve 'Things I'm leaving behind in 2026' öne çıkıyor; 5 hashtag sınırı geçerli, Ocak 2027 için kaynaklı yeni bir kural değişikliği bulunamadı.",
-    "strateji": "Sütun paylarını korudu ve 28 Aralık - 3 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #17, C# record ipucu ve split screen kurgu dersi; ayrıca C# isimlendirme carousel'ı hazırladı.",
+    "lider": "29 Aralık - 4 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı (SocialPilot, Later, Buffer, Manychat, BusinessToday): bağlantılı Reels serisi aracı ve hook-first kurgu öne çıkıyor; 5 hashtag sınırı (Aralık 2025'ten beri) geçerli, yeni bir kural değişikliği bulunamadı.",
+    "strateji": "Sütun paylarını korudu ve 29 Aralık - 4 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #18 (hit flash), C# enum ipucu ve ease curve kurgu dersi; ayrıca 5 Git komutu carousel'ını hazırladı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; bu hafta için yeni yıl öncesi paylaşım ve kaydetme sayılarını karşılaştırma ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve record / isimlendirme soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'personal brand' ve 'short form video' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; ocak planı için içerik türlerini karşılaştırma ve ilk 3 saniye ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve enum soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'hashtags' ve 'instagram' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "28 Aralık - 3 Ocak haftasında 3 yeni Reels ve C# isimlendirme carousel'ı hazır; yıl sonu recap trendini kendi gerçek projelerinle yakala. Her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
+    "focus": "29 Aralık - 4 Ocak haftasında 3 yeni Reels ve Git carousel'ı hazır; yıl sonu haftasında düzenli kal ve her gönderiden sonra yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "28 Ara Reels'i için Reels Senaristi'nin Devlog #17 planını kullan; özelliği gerçekten oyuna eklemeden çekme.",
-      "29 Ara carousel'ı için Reels Senaristi'nin isimlendirme slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Video Editörü'nün kurgu notlarına göre 1 Oca split screen Reels'ini kendi kayıtlarınla çek.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme takibi ipucunu uygula."
+      "29 Ara Reels'i için Reels Senaristi'nin Devlog #18 planını kullan; özelliği gerçekten oyuna eklemeden çekme.",
+      "30 Ara carousel'ı için Reels Senaristi'nin Git slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Video Editörü'nün kurgu notlarına göre 2 Oca ease curve Reels'ini kendi kayıtlarınla çek.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in ilk 3 saniye ipucunu uygula."
     ],
     "approvals": [
-      "28 Ara 19:30 · \"Devlog #17: Adding floating damage numbers to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "29 Ara 12:00 · \"How I name things in C#: 5 simple rules\" carousel'ını paylaş.",
-      "30 Ara 19:30 · \"C# in 15 seconds: records\" Reels'ini çek, kurgula ve paylaş.",
+      "29 Ara 19:30 · \"Devlog #18: Adding a hit flash to my RPG enemies\" Reels'ini çek, kurgula ve paylaş.",
+      "30 Ara 12:00 · \"5 Git commands I use on every project\" carousel'ını paylaş.",
+      "31 Ara 19:30 · \"C# in 15 seconds: enums\" Reels'ini çek, kurgula ve paylaş.",
       "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #17'de gösterdiğin özellik gerçekten oyunda olmalı; çekmeden önce kontrol et."
+      "Devlog #18'de gösterdiğin özellik gerçekten oyunda olmalı; çekmeden önce kontrol et."
     ]
   },
   "trends": [
     {
       "format": "Seri / bağlantılı Reels (build in public)",
-      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek Aralık 2026 özetlerinde (Manychat, New Engen) öne çıkıyor; bölümlü seri içerik tek seferlik trend takibinden daha güçlü.",
+      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek öne çıkıyor; Instagram'ın bağlantılı Reels (seri) aracı da halka açık hesaplarda var (SocialPilot, Later özetleri).",
       "forUs": "Runeveil devlog serisi, her bölümün sonunda bir sonraki bölümün teaser'ı"
     },
     {
-      "format": "Ham hikâye anlatımı + ilk 3 saniye hook'u",
-      "why": "Aralık trend özetleri (mean.ceo, New Engen) ham, cilasız anlatımın ve ilk 3 saniyede güçlü hook'un erişimi taşıdığını söylüyor.",
-      "forUs": "Ekran kaydı + kısa anlatım; ilk karede hook yazısı"
+      "format": "Hook-first hızlı kurgu",
+      "why": "2026 trend özetleri ilk 2 saniyede güçlü hook ve hızlı kesimli kurguyu öne çıkarıyor; vendor blogları olduğu için yönlendirici, kesin ölçüm değil.",
+      "forUs": "İlk karede hook yazısı, ekran kaydı + kısa anlatım"
     },
     {
       "format": "Aramaya uygun caption (hashtag yığma yok)",
@@ -69,7 +69,7 @@ window.OFIS = {
     },
     {
       "format": "Trial Reels ile deneme",
-      "why": "Trial Reels takipçi olmayanlara önce denemeye izin veriyor; yeni hook'u risksiz test etmek için uygun.",
+      "why": "Trial Reels takipçi olmayanlara önce denemeye izin veriyor ve artık zamanlanabiliyor (SocialPilot/Later özetleri); yeni hook'u risksiz test etmek için uygun.",
       "forUs": "Yeni bir hook'u önce Trial Reels ile dene, işe yararsa seriye bağla (yayını sen elle yaparsın)"
     }
   ],
@@ -97,87 +97,87 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "28 Ara",
-      "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #17: Adding floating damage numbers to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "29 Ara",
       "day": "Salı",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "How I name things in C#: 5 simple rules",
-      "pillar": "C# ipuçları"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #18: Adding a hit flash to my RPG enemies",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "30 Ara",
       "day": "Çarşamba",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: records",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 Git commands I use on every project",
       "pillar": "C# ipuçları"
     },
     {
       "date": "31 Ara",
       "day": "Perşembe",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: record or class?",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: enums",
       "pillar": "C# ipuçları"
     },
     {
       "date": "1 Oca",
       "day": "Cuma",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "The split screen: show before and after in one frame",
-      "pillar": "Video kurgu"
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: what should Runeveil get first in 2027?",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "2 Oca",
       "day": "Cumartesi",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "My Runeveil plan for 2027 in 6 slides",
-      "pillar": "Runeveil devlog"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "The ease curve: make motion feel natural",
+      "pillar": "Video kurgu"
     },
     {
       "date": "3 Oca",
       "day": "Pazar",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 layout habits for cleaner websites",
+      "pillar": "Web işleri"
+    },
+    {
+      "date": "4 Oca",
+      "day": "Pazartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "Hero section: before / after",
+      "title": "Dark mode toggle in a few lines of CSS",
       "pillar": "Web işleri"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #17: Adding floating damage numbers to my RPG",
+      "title": "Devlog #18: Adding a hit flash to my RPG enemies",
       "length": "16 sn",
-      "hook": "My RPG hits felt flat, so I added floating damage numbers.",
+      "hook": "My RPG enemies didn't react when hit, so I added a hit flash.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Runeveil'de bir düşmana vuruyorsun, hiçbir geri bildirim yok",
-          "text": "Hits feel flat."
+          "visual": "Runeveil'de düşmana vuruyorsun, düşman hiç tepki vermiyor",
+          "text": "Enemies just stand there."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda hasar yazısını oluşturan kısım (kendi gerçek kodun)",
-          "text": "Step 1: spawn a number"
+          "visual": "Kodda düşman hasar alınca kısa süre beyaz renge dönen kısım (kendi gerçek kodun)",
+          "text": "Step 1: turn white on hit"
         },
         {
           "t": "6-10 sn",
-          "visual": "Yazı yukarı süzülüyor ve yavaşça kayboluyor",
-          "text": "Step 2: float up and fade"
+          "visual": "Beyaz parlama yaklaşık 0.1 saniye sonra normale dönüyor",
+          "text": "Step 2: back to normal fast"
         },
         {
           "t": "10-13 sn",
           "visual": "Önce / sonra yan yana oyun kaydı",
-          "text": "Now every hit counts."
+          "text": "Now every hit lands."
         },
         {
           "t": "13-16 sn",
@@ -185,35 +185,35 @@ window.OFIS = {
           "text": "What should I add next?"
         }
       ],
-      "caption": "Devlog #17 of building Runeveil in public.\n\nMy browser pixel-art RPG now shows a small number every time something gets hit. It makes the fights feel much better.\n\nWhat should I add next? Tell me in the comments.\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #18 of building Runeveil in public.\n\nMy browser pixel-art RPG enemies now flash white for a split second when they get hit. A tiny change, but fights feel much more responsive.\n\nWhat should I add next? Tell me in the comments.\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "DAMAGE NUMBERS",
-      "edit": "Sadece gerçekten yaptığın özelliği göster; henüz yapmadıysan önce oyuna ekle, sonra çek. Önce / sonra için aynı sahneyi iki kez kaydet. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "HIT FLASH",
+      "edit": "Sadece gerçekten yaptığın özelliği göster; henüz yapmadıysan önce oyuna ekle, sonra çek. Önce / sonra için aynı sahneyi iki kez kaydet, parlamayı yakalamak için kaydı yavaşlat. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: records",
+      "title": "C# in 15 seconds: enums",
       "length": "15 sn",
-      "hook": "Need a small C# class that just holds data? Use a record.",
+      "hook": "Stop using magic numbers for game states. Use an enum.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: uzun bir class, sadece iki özellik için çok satır",
-          "text": "Too much code for two values?"
+          "visual": "Kod: if (state == 2) ... ne demek olduğu belli değil",
+          "text": "What does 2 even mean?"
         },
         {
           "t": "2-6 sn",
-          "visual": "Kod: record Item(string Name, int Price);",
-          "text": "One line. That's a record."
+          "visual": "Kod: enum Direction { Up, Down, Left, Right }",
+          "text": "Name your values with an enum"
         },
         {
           "t": "6-11 sn",
-          "visual": "Kod: var potion = new Item(\"Potion\", 5); var sale = potion with { Price = 3 };",
-          "text": "Copy it with 'with'"
+          "visual": "Kod: Direction dir = Direction.Left; if (dir == Direction.Left) Console.WriteLine(\"Go left\");",
+          "text": "Now the code reads like English"
         },
         {
           "t": "11-14 sn",
-          "visual": "Konsol çıktısı: Item { Name = Potion, Price = 3 }",
-          "text": "Printing works out of the box"
+          "visual": "Konsol çıktısı: Go left, sonra Left",
+          "text": "Printing shows the name"
         },
         {
           "t": "14-15 sn",
@@ -221,61 +221,61 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "A record is a short way to write a C# type that holds data: record Item(string Name, int Price);\n\nCreate one with new Item(\"Potion\", 5), then copy it with a change: potion with { Price = 3 }.\n\nDo you use records or classes for simple data?",
+      "caption": "An enum gives names to a fixed set of values: enum Direction { Up, Down, Left, Right }.\n\nThen you write Direction dir = Direction.Left; and if (dir == Direction.Left) instead of guessing what a number means.\n\nDo you use enums or plain numbers for game states?",
       "hashtags": "#csharp #programming #dotnet #coding #learntocode",
-      "cover": "C# RECORDS",
-      "edit": "Kodu büyük göster, JetBrains Mono. record satırını vurgu rengiyle (#E0A96D), with ifadesini yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# ENUMS",
+      "edit": "Kodu büyük göster, JetBrains Mono. enum satırını vurgu rengiyle (#E0A96D), Direction.Left ifadesini yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "The split screen: show before and after in one frame",
-      "length": "16 sn",
-      "hook": "Show your edit's before and after in one frame.",
+      "title": "The ease curve: make motion feel natural",
+      "length": "17 sn",
+      "hook": "Your animation feels robotic because it moves at one speed.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kendi ham kaydın tam ekran",
-          "text": "Before and after, one frame."
+          "visual": "Bir yazı sabit hızda (lineer) kayıyor, robotik görünüyor",
+          "text": "Linear motion feels robotic."
         },
         {
           "t": "2-6 sn",
-          "visual": "Zaman çizelgesinde aynı klip iki video katmanında",
-          "text": "Step 1: stack two copies"
+          "visual": "Zaman çizelgesinde iki anahtar kare gösteriliyor",
+          "text": "Step 1: add two keyframes"
         },
         {
           "t": "6-11 sn",
-          "visual": "Üstteki klibi kırp: ekranın yarısı ham, yarısı düzenlenmiş",
-          "text": "Step 2: crop one half"
+          "visual": "Anahtar kareye sağ tık, yumuşatma (ease in / ease out) seç",
+          "text": "Step 2: add ease in and out"
         },
         {
           "t": "11-14 sn",
-          "visual": "Ayırıcı çizgi soldan sağa kayıyor",
-          "text": "Step 3: slide the line"
+          "visual": "Aynı hareket bu kez yumuşak başlıyor ve yumuşak duruyor, yan yana kıyas",
+          "text": "Same move, smoother."
         },
         {
-          "t": "14-16 sn",
+          "t": "14-17 sn",
           "visual": "Zaman çizelgesi",
           "text": "Follow for more edits"
         }
       ],
-      "caption": "A split screen shows the raw clip and the edited clip in the same frame, so people see the difference right away.\n\nI stacked two copies of my own game footage, cropped one half and animated the dividing line.\n\nDo you prefer split screens or before/after cuts?",
+      "caption": "Motion that starts and stops gently feels more natural than motion at one constant speed.\n\nI added two keyframes to the same title on my own footage, then turned on ease in and ease out. Same move, much smoother.\n\nDo you use easing in your edits?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "SPLIT SCREEN EDIT",
-      "edit": "Sadece kendi kayıtlarını kullan. Aynı klibi iki katmana koy, üsttekini kırp ve ayırıcı çizgiyi anahtar karelerle kaydır. Ekranı gösterirken anlat. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "EASE YOUR MOTION",
+      "edit": "Sadece kendi kayıtlarını ve kendi yazı katmanını kullan. Yumuşatma seçeneğinin adı programa göre değişir (CapCut'ta anahtar kare eğrisi); kendi kullandığın araçta gerçekten olanı göster. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "How I name things in C#: 5 simple rules",
+    "title": "5 Git commands I use on every project",
     "slides": [
-      "How I name things in C#: 5 simple rules",
-      "1. Classes and methods: PascalCase\npublic class PlayerStats\npublic void TakeDamage(int amount)",
-      "2. Local variables and parameters: camelCase\nint maxHp = 100;\nstring playerName = \"Ahmad\";",
-      "3. Private fields: _camelCase\nprivate int _hp;\nA leading underscore shows it belongs to the class.",
-      "4. Interfaces start with I\npublic interface IDamageable\n{\n    void TakeDamage(int amount);\n}",
-      "5. Booleans sound like questions\nbool isDead = hp <= 0;\nbool hasKey = true;",
-      "Save this for your next project.\nWhat naming rule do you follow?"
+      "5 Git commands I use on every project",
+      "1. See what changed\ngit status\nRun it often. It shows which files you changed.",
+      "2. Stage your changes\ngit add .\nThis picks the files for your next save point.",
+      "3. Save a commit\ngit commit -m \"Add hit flash\"\nWrite a short message that says what you did.",
+      "4. Upload your work\ngit push origin main\nThis sends your commits to GitHub.",
+      "5. Get the latest\ngit pull\nDo this before you start working on another computer.",
+      "Save this for your next project.\nWhich Git command do you use most?"
     ],
-    "caption": "Five simple naming rules I follow in C#: PascalCase for classes and methods, camelCase for locals, _camelCase for private fields, an I prefix for interfaces, and boolean names that sound like questions.\n\nWhat naming rule do you follow?",
-    "hashtags": "#coding #programming #csharp #softwaredeveloper #cleancode"
+    "caption": "Five Git commands I use on my projects: git status, git add ., git commit -m, git push and git pull. Simple, but they cover most of my daily work.\n\nWhich Git command do you use most?",
+    "hashtags": "#coding #programming #git #github #softwaredeveloper"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #17 kapağı arka planı",
-        "text": "Dark pixel art dungeon arena with a glowing amber spark burst in the center and tiny floating pixel particles, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #18 kapağı arka planı",
+        "text": "Dark pixel art dungeon corridor with a bright white flash burst on a small silhouette enemy, tiny pixel sparks, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "C# isimlendirme carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal curly-brace outlines and tiny glowing dots, soft film grain, 1080x1350, no text"
+        "for": "Git komutları carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal branching lines like a git graph and tiny glowing nodes, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Split screen Reels kapağı",
-        "text": "Dark charcoal vertical frame split down the middle, left half desaturated and grainy, right half vivid amber and teal, thin glowing divider line, empty top area for text, vertical, no text, no people"
+        "for": "Ease curve Reels kapağı",
+        "text": "Dark charcoal vertical frame with a glowing amber smooth S-shaped curve line and small teal keyframe dots, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta yılın son günlerinde paylaştığın içeriklerin kaydetme ve paylaşım sayılarını Insights'tan not al ve ocak planı için hangisinin (C# ipucu mu, devlog mu) önde olduğuna bak. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Bu hafta ilk 3 saniyeyi geçen izleyici oranına odaklan: yayınladığın her Reels'in Insights'ındaki bu değeri not al ve ocak planı için hangi hook tarzının (soru mu, 'stop doing X' mi) önde olduğuna bak. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -475,6 +475,10 @@ window.OFIS = {
       {
         "when": "Record / sınıf sorusu",
         "text": "Good question! A record is great for simple data and gives you 'with' copies for free. For anything with behavior I'd still use a class. Want a full tip on that?"
+      },
+      {
+        "when": "Enum / durum sorusu",
+        "text": "Good question! An enum gives names to a fixed set of values, so Direction.Left is clearer than a plain number. Want a full tip on that?"
       }
     ]
   },
