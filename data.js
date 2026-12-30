@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,46 +11,46 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "30 Aralık - 5 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 arama yaptı (SocialPilot, SocialBee, Later, Buffer, Keywords Everywhere): 'Your Algorithm' konu kontrolleri ana Feed'e genişlemiş; yeni bir Instagram kural değişikliği bulunamadı, 5 hashtag sınırı geçerli.",
-    "strateji": "Sütun paylarını korudu ve 30 Aralık - 5 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #19 (altın sayacı), C# Random.Shared ipucu ve whip pan kurgu dersi; ayrıca DevTools carousel'ını hazırladı.",
+    "lider": "31 Aralık - 6 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı (Later, SocialPilot, Fliki, Instagram Creators blogu): tek konulu Reels ve Reels dizilerinin sıralanması öne çıkıyor; yeni bir kural değişikliği bulunamadı, 5 hashtag sınırı geçerli.",
+    "strateji": "Sütun paylarını korudu ve 31 Aralık - 6 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #20 (düşük can uyarısı), C# Console.KeyAvailable ipucu ve Reels dışa aktarma ayarları; ayrıca semantik HTML carousel'ını hazırladı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; yıl sonu haftası için kaydetme ve paylaşım takibi ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve Random.Shared soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'short form video' ve 'hashtags' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; ocak başı için içerik türlerini karşılaştırma ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve Console.KeyAvailable soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'personal brand' ve 'copywriting' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "30 Aralık - 5 Ocak haftasında 3 yeni Reels ve DevTools carousel'ı hazır; yıl sonu ve yeni yıl haftasında düzenli kal, ilk paylaşımı ertelemeden yap ve yorumlara 30 dakika içinde cevap ver.",
+    "focus": "31 Aralık - 6 Ocak haftasında 3 yeni Reels ve semantik HTML carousel'ı hazır; yeni yıl haftasında seriyi sürdür, ilk paylaşımı ertelemeden yap ve yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "30 Ara Reels'i için Reels Senaristi'nin Devlog #19 planını kullan; sayacı gerçekten oyuna eklemeden çekme.",
-      "31 Ara carousel'ı için Reels Senaristi'nin DevTools slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Video Editörü'nün kurgu notlarına göre 4 Oca whip pan Reels'ini kendi çekimlerinle hazırla.",
+      "31 Ara carousel'ı için Reels Senaristi'nin semantik HTML slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "2 Oca Devlog #20 için Reels Senaristi'nin planını kullan; uyarıyı gerçekten oyuna eklemeden çekme.",
+      "3 ve 4 Oca Reels'lerini Video Editörü'nün kurgu notlarına göre kendi çekimlerinle hazırla.",
       "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme / paylaşım notunu uygula."
     ],
     "approvals": [
-      "30 Ara 19:30 · \"Devlog #19: Adding a gold counter to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "31 Ara 12:00 · \"5 browser DevTools tricks I use when building sites\" carousel'ını paylaş.",
-      "2 Oca 19:30 · \"C# in 15 seconds: Random.Shared\" Reels'ini çek, kurgula ve paylaş.",
-      "Checklist'te açık: bağlantıları tıklanabilir yap, isim alanı, Öne çıkanlar, sabitleme ve kategori maddeleri."
+      "31 Ara 12:00 · \"5 semantic HTML tags I use on every site\" carousel'ını paylaş.",
+      "2 Oca 19:30 · \"Devlog #20: Adding a low health warning to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "3 Oca 19:30 · \"C# in 15 seconds: Console.KeyAvailable\" Reels'ini çek, kurgula ve paylaş.",
+      "4 Oca 19:30 · \"Export your edit right: Reels settings that work\" Reels'ini çek, kurgula ve paylaş. Checklist'te açık: bağlantılar, isim alanı, Öne çıkanlar, sabitleme, kategori."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #19'da gösterdiğin altın sayacı gerçekten oyunda olmalı; çekmeden önce kontrol et."
+      "Devlog #20'de gösterdiğin düşük can uyarısı gerçekten oyunda olmalı; çekmeden önce kontrol et."
     ]
   },
   "trends": [
     {
       "format": "Seri / bağlantılı Reels (build in public)",
-      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek öne çıkıyor; Instagram'ın bağlantılı Reels (seri) aracı da halka açık hesaplarda var (SocialPilot, Later özetleri).",
+      "why": "Fikri parçalara bölüp izleyiciyi sonraki bölüm için geri getirmek öne çıkıyor; Instagram'ın Reels'i konuya göre gruplayan 'Series' aracı bildirildiğine göre geliştiriliyor, tarihi yok (Fliki özeti). Şimdilik seri hissini başlıklardaki numarayla ver.",
       "forUs": "Runeveil devlog serisi, her bölümün sonunda bir sonraki bölümün teaser'ı"
     },
     {
-      "format": "Hook-first hızlı kurgu",
-      "why": "2026 trend özetleri ilk 2 saniyede güçlü hook ve hızlı kesimli kurguyu öne çıkarıyor; vendor blogları olduğu için yönlendirici, kesin ölçüm değil.",
-      "forUs": "İlk karede hook yazısı, ekran kaydı + kısa anlatım"
+      "format": "Tek konulu Reels (caption + ekran yazısı aynı konu)",
+      "why": "Fliki ve SocialPilot özetleri, tek bir konuyu net anlatan, caption ve ekran yazısı o konuyu söyleyen Reels'in doğru kitleyle eşleşmesinin kolay olduğunu söylüyor; üçüncü taraf yorum, resmî garanti değil.",
+      "forUs": "Her Reels tek fikir: ekran yazısı ve caption'ın ilk cümlesi aynı konu kelimesini içersin (C#, RPG devlog, video export)"
     },
     {
       "format": "Aramaya uygun caption (hashtag yığma yok)",
@@ -97,19 +97,11 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "30 Ara",
-      "day": "Çarşamba",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #19: Adding a gold counter to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "31 Ara",
       "day": "Perşembe",
       "time": "12:00",
       "type": "Carousel",
-      "title": "5 browser DevTools tricks I use when building sites",
+      "title": "5 semantic HTML tags I use on every site",
       "pillar": "Web işleri"
     },
     {
@@ -117,23 +109,23 @@ window.OFIS = {
       "day": "Cuma",
       "time": "20:00",
       "type": "Story",
-      "title": "Poll: C# console game or tool next?",
-      "pillar": "C# ipuçları"
+      "title": "Poll: which HTML tag do you forget most?",
+      "pillar": "Web işleri"
     },
     {
       "date": "2 Oca",
       "day": "Cumartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "C# in 15 seconds: Random.Shared",
-      "pillar": "C# ipuçları"
+      "title": "Devlog #20: Adding a low health warning to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "3 Oca",
       "day": "Pazar",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "5 C# console tricks for your first project",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: Console.KeyAvailable",
       "pillar": "C# ipuçları"
     },
     {
@@ -141,141 +133,149 @@ window.OFIS = {
       "day": "Pazartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "The whip pan: a transition with no plugins",
+      "title": "Export your edit right: Reels settings that work",
       "pillar": "Video kurgu"
     },
     {
       "date": "5 Oca",
       "day": "Salı",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "How I organize a small C# console project",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "6 Oca",
+      "day": "Çarşamba",
       "time": "19:30",
       "type": "Reels",
-      "title": "Color matching: make two clips look like one scene",
-      "pillar": "Video kurgu"
+      "title": "Devlog #21: Adding enemy health bars to my RPG",
+      "pillar": "Runeveil devlog"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #19: Adding a gold counter to my RPG",
+      "title": "Devlog #20: Adding a low health warning to my RPG",
       "length": "16 sn",
-      "hook": "My RPG enemies drop loot, but I had no idea how much I had. So I added a gold counter.",
+      "hook": "I kept dying in my RPG without noticing my health was low. So I added a warning.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Runeveil'de düşmanı yeniyorsun, ekranda toplanan bir şey görünmüyor",
-          "text": "I killed it. So what did I get?"
+          "visual": "Runeveil'de oyuncu can azken ölüyor, ekranda uyarı yok",
+          "text": "I died and never saw it coming."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda altın değişkenini artıran satır (kendi gerçek kodun)",
-          "text": "Step 1: store the gold in a number"
+          "visual": "Kodda canın belirli bir değerin altına düştüğünü kontrol eden if satırı (kendi gerçek kodun)",
+          "text": "Step 1: check if health is low"
         },
         {
           "t": "6-10 sn",
-          "visual": "Ekranın köşesinde altın sayısını gösteren küçük yazı",
-          "text": "Step 2: draw it in the corner"
+          "visual": "Can düşükken ekran kenarı kırmızı yanıp sönüyor",
+          "text": "Step 2: flash the screen edge red"
         },
         {
           "t": "10-13 sn",
-          "visual": "Düşman öldürülür, sayaç artar, önce / sonra yan yana oyun kaydı",
-          "text": "Now every kill counts."
+          "visual": "Önce / sonra yan yana oyun kaydı",
+          "text": "Now I know when to heal."
         },
         {
           "t": "13-16 sn",
           "visual": "Oyun ekranı",
-          "text": "What should gold buy?"
+          "text": "What warning would you add?"
         }
       ],
-      "caption": "Devlog #19 of building Runeveil in public.\n\nMy browser pixel-art RPG now has a gold counter in the corner that goes up every time I beat an enemy. Small change, but now the fights feel like they give something back.\n\nWhat should gold buy in the game? Tell me in the comments.\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #20 of building Runeveil in public.\n\nMy browser pixel-art RPG now flashes the edge of the screen red when my health gets low. Small change, but I stopped dying without seeing it coming.\n\nWhat warning would you add to a game like this? Tell me in the comments.\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "GOLD COUNTER",
-      "edit": "Sadece oyunda gerçekten olan özelliği göster; henüz eklemediysen önce ekle, sonra çek. Sayacın arttığı anı yavaşlatıp vurgu rengiyle (#E0A96D) parlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "LOW HEALTH WARNING",
+      "edit": "Sadece oyunda gerçekten olan özelliği göster; uyarıyı henüz eklemediysen önce ekle, sonra çek. Kırmızı yanıp sönme anını yavaşlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: Random.Shared",
+      "title": "C# in 15 seconds: Console.KeyAvailable",
       "length": "15 sn",
-      "hook": "Stop creating a new Random every time you need a dice roll.",
+      "hook": "Your C# game freezes while waiting for a key. Here is the fix.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: new Random().Next(1, 7) her çağrıda yeniden oluşturuluyor",
-          "text": "Why create a new Random every time?"
+          "visual": "Kod: Console.ReadKey() çağrısı oyun döngüsünü bekletiyor, yılan duruyor",
+          "text": "ReadKey stops your whole game."
         },
         {
-          "t": "2-6 sn",
-          "visual": "Kod: int roll = Random.Shared.Next(1, 7);",
-          "text": "Use Random.Shared instead"
+          "t": "2-7 sn",
+          "visual": "Kod: if (Console.KeyAvailable) { ... } bloğu",
+          "text": "Check KeyAvailable first"
         },
         {
-          "t": "6-11 sn",
-          "visual": "Açıklama: ikinci sayı dahil değil, yani 1-6 arası",
-          "text": "The max is excluded: 1 to 6"
+          "t": "7-11 sn",
+          "visual": "Kod: ConsoleKey key = Console.ReadKey(true).Key;",
+          "text": "true hides the key on screen"
         },
         {
           "t": "11-14 sn",
-          "visual": "Konsol çıktısı: Roll: 4",
-          "text": "One shared Random, any dice roll"
+          "visual": "Konsolda yılan durmadan hareket ediyor",
+          "text": "The game keeps running."
         },
         {
           "t": "14-15 sn",
           "visual": "Kod ekranı",
-          "text": "Save this for later"
+          "text": "Save this for your game"
         }
       ],
-      "caption": "Random.Shared gives you one ready-to-use Random, so you don't have to create a new one every time: int roll = Random.Shared.Next(1, 7);\n\nThe second number is not included, so this rolls 1 to 6. I think it's great for dice, loot drops and spawn points in small games.\n\nDo you use Random.Shared or create your own Random?",
+      "caption": "Console.ReadKey() waits until you press a key, so your game loop freezes. Check Console.KeyAvailable first and only read a key when one is waiting:\n\nif (Console.KeyAvailable)\n{\n    ConsoleKey key = Console.ReadKey(true).Key;\n}\n\nThe true hides the typed key on the screen. I use this idea in my C# snake game.\n\nHave you built a game loop in the console?",
       "hashtags": "#csharp #programming #dotnet #coding #learncsharp",
-      "cover": "RANDOM.SHARED",
-      "edit": "Kodu büyük göster, JetBrains Mono. Random.Shared ifadesini vurgu rengiyle (#E0A96D), Next(1, 7) kısmını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "KEYAVAILABLE",
+      "edit": "Kodu büyük göster, JetBrains Mono. Console.KeyAvailable ifadesini vurgu rengiyle (#E0A96D), true kısmını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan; yılan oyunu kaydı için Konsol Yılan projeni çalıştır. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "The whip pan: a transition with no plugins",
-      "length": "17 sn",
-      "hook": "You don't need a transition pack to make a smooth cut.",
+      "title": "Export your edit right: Reels settings that work",
+      "length": "16 sn",
+      "hook": "Your edit looks sharp in the editor, then blurry on Instagram. Check these settings.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "İki klip arasında sıkıcı, düz bir kesme",
-          "text": "A plain cut feels flat."
+          "visual": "Aynı klibin editörde net, telefonda bulanık görünmesi",
+          "text": "Sharp here. Blurry there."
         },
         {
           "t": "2-6 sn",
-          "visual": "Birinci klibin sonuna hızlı kamera savurma hareketi (kendi çekimin)",
-          "text": "Step 1: end the clip with a fast pan"
+          "visual": "Dışa aktarma ekranı: çözünürlük 1080x1920",
+          "text": "Size: 1080x1920 vertical"
         },
         {
-          "t": "6-11 sn",
-          "visual": "İkinci klip savurmayla başlıyor, kesme tam bulanık karede",
-          "text": "Step 2: cut in the blur"
+          "t": "6-10 sn",
+          "visual": "Dışa aktarma ekranı: kare hızı 30 fps",
+          "text": "Frame rate: 30 fps"
         },
         {
-          "t": "11-14 sn",
-          "visual": "Aynı iki klip bu kez akıcı geçiyor, yan yana kıyas",
-          "text": "Same clips, smoother."
+          "t": "10-13 sn",
+          "visual": "İki klip yan yana: düşük ve yüksek kalite",
+          "text": "Export at the highest quality"
         },
         {
-          "t": "14-17 sn",
+          "t": "13-16 sn",
           "visual": "Zaman çizelgesi",
-          "text": "Follow for more edits"
+          "text": "What do you edit in?"
         }
       ],
-      "caption": "A whip pan is a fast camera swing. If you end one clip with it and start the next clip with another one, you can cut right in the blur and the change looks smooth. No plugin needed.\n\nI tried it on my own footage and the cut felt much more natural.\n\nHave you tried whip pans in your edits?",
-      "hashtags": "#videoediting #editingtips #contentcreator #capcut #transitions",
-      "cover": "WHIP PAN CUT",
-      "edit": "Sadece kendi çekimlerini kullan; savurma çekimi yoksa önce telefonla iki kısa klip çek. Kesmeyi en bulanık karede yap, istersen hafif hız artışı ekle. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "caption": "The export settings I use for my Reels: 1080x1920 vertical, 30 fps, and the highest quality my editor offers. Exporting small or low quality is the easiest way to make a good edit look soft after upload.\n\nI edit on CapCut desktop with my own footage.\n\nWhat do you edit in?",
+      "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
+      "cover": "EXPORT IT RIGHT",
+      "edit": "Kendi dışa aktarma ekranını kaydet; ayarların gerçekten bunlar olduğundan emin ol (1080x1920, 30 fps, en yüksek kalite). Önce / sonra için aynı klibi düşük kaliteyle de dışa aktar. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "5 browser DevTools tricks I use when building sites",
+    "title": "5 semantic HTML tags I use on every site",
     "slides": [
-      "5 browser DevTools tricks I use when building sites",
-      "1. Open DevTools\nPress F12 (or Ctrl+Shift+I).\nIt works in Chrome and Edge.",
-      "2. Inspect an element\nRight-click a part of the page, then pick Inspect.\nYou see its HTML and CSS right away.",
-      "3. Edit CSS live\nChange a color or a margin in the Styles panel.\nThe page updates, and a refresh resets it.",
-      "4. Check the mobile view\nPress Ctrl+Shift+M for device mode.\nTest your layout on small screens.",
-      "5. Read the Console\nErrors show up in red with the file and line.\nStart there when something breaks.",
-      "Save this for your next site.\nWhich DevTools trick do you use most?"
+      "5 semantic HTML tags I use on every site",
+      "1. <header>\nThe top of the page or a section.\nUsually holds the logo and the title.",
+      "2. <nav>\nYour main menu links go here.\nScreen readers can jump straight to it.",
+      "3. <main>\nThe main content of the page.\nUse it once per page.",
+      "4. <section>\nA group of related content.\nGive each one a heading.",
+      "5. <footer>\nThe bottom of the page.\nContact info, links and copyright.",
+      "Save this for your next site.\nWhich HTML tag do you forget most?"
     ],
-    "caption": "Five browser DevTools tricks I use when building websites: opening DevTools, inspecting an element, editing CSS live, checking the mobile view and reading the Console.\n\nThey cover most of what I need when something looks wrong on a page.\n\nWhich DevTools trick do you use most?",
-    "hashtags": "#webdevelopment #coding #devtools #webdesign #frontend"
+    "caption": "Five semantic HTML tags I use on every website: header, nav, main, section and footer. They make the page easier to read for people, screen readers and search engines, and the code is easier to follow too.\n\nWhich HTML tag do you forget most?",
+    "hashtags": "#webdevelopment #coding #html #webdesign #frontend"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #19 kapağı arka planı",
-        "text": "Dark pixel art dungeon with a small pile of glowing gold coins on the floor and tiny golden sparkles, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #20 kapağı arka planı",
+        "text": "Dark pixel art dungeon with a soft red glow along the screen edges and a tiny heart icon, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "DevTools carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal browser window outlines and tiny code bracket shapes, soft film grain, 1080x1350, no text"
+        "for": "Semantic HTML carousel arka planı",
+        "text": "Minimal dark charcoal background #0F1113 with faint teal angle bracket outlines and thin page layout wireframe lines, soft film grain, 1080x1350, no text"
       },
       {
-        "for": "Whip pan Reels kapağı",
-        "text": "Dark charcoal vertical frame with amber motion blur streaks sweeping sideways and a small teal dot, empty top area for text, vertical, no text, no people"
+        "for": "Export ayarları Reels kapağı",
+        "text": "Dark charcoal vertical frame with a faint teal progress bar and small amber dots, empty top area for text, vertical, no text, no people"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta yıl sonu tatiline denk geliyor: yayınladığın her gönderinin Insights'ında kaydetme ve paylaşım sayısını not et, hangi içerik türünün (devlog, C# ipucu, kurgu) bu değerlerde önde olduğuna bak ve ocak planını ona göre ayarla. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Yeni yılın ilk haftasında yayınladığın her gönderinin Insights'ında kaydetme ve paylaşım sayısını yaz; devlog, C# ipucu ve kurgu içeriklerini bu iki değere göre karşılaştır ve ocak planını kazanan türe göre ayarla. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -483,6 +483,10 @@ window.OFIS = {
       {
         "when": "Rastgelelik / Random sorusu",
         "text": "Good question! Random.Shared gives you one shared Random you can call anywhere, so you don't create a new one each time. Want a full tip on that?"
+      },
+      {
+        "when": "Oyun döngüsü / klavye sorusu",
+        "text": "Good question! KeyAvailable tells you if a key is waiting, so ReadKey only runs when there is one and the game doesn't freeze. Want a full tip on that?"
       }
     ]
   },
