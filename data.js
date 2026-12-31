@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "31 Aralık - 6 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 arama yaptı (Later, SocialPilot, Fliki, Instagram Creators blogu): tek konulu Reels ve Reels dizilerinin sıralanması öne çıkıyor; yeni bir kural değişikliği bulunamadı, 5 hashtag sınırı geçerli.",
-    "strateji": "Sütun paylarını korudu ve 31 Aralık - 6 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #20 (düşük can uyarısı), C# Console.KeyAvailable ipucu ve Reels dışa aktarma ayarları; ayrıca semantik HTML carousel'ını hazırladı.",
+    "lider": "1-7 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı (Virlo, Newengen, Chatfuel, Metricool özetleri): yıl sonu ve yeni yıl serisi formatları öne çıkıyor; yeni bir kural değişikliği bulunamadı, 5 hashtag sınırı geçerli.",
+    "strateji": "Sütun paylarını korudu ve 1-7 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #21 (düşman can çubukları), C# params ipucu ve altyazıda kelime vurgulama; ayrıca List<T> metotları carousel'ını hazırladı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; ocak başı için içerik türlerini karşılaştırma ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve Console.KeyAvailable soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'personal brand' ve 'copywriting' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; devlog ve C# ipucunu kaydetme / paylaşım sayısına göre karşılaştırma ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve params soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'short form video' ve 'hashtags' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "31 Aralık - 6 Ocak haftasında 3 yeni Reels ve semantik HTML carousel'ı hazır; yeni yıl haftasında seriyi sürdür, ilk paylaşımı ertelemeden yap ve yorumlara 30 dakika içinde cevap ver.",
+    "focus": "1-7 Ocak haftasında 3 yeni Reels ve List<T> carousel'ı hazır; yeni yılı Devlog #21 ile aç, ilk paylaşımı ertelemeden yap ve yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "31 Ara carousel'ı için Reels Senaristi'nin semantik HTML slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "2 Oca Devlog #20 için Reels Senaristi'nin planını kullan; uyarıyı gerçekten oyuna eklemeden çekme.",
-      "3 ve 4 Oca Reels'lerini Video Editörü'nün kurgu notlarına göre kendi çekimlerinle hazırla.",
+      "1 Oca Devlog #21 için Reels Senaristi'nin planını kullan; can çubuklarını gerçekten oyuna eklemeden çekme.",
+      "2 ve 3 Oca Reels'lerini Video Editörü'nün kurgu notlarına göre kendi çekimlerinle hazırla.",
+      "4 Oca carousel'ı için Reels Senaristi'nin List<T> slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
       "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in kaydetme / paylaşım notunu uygula."
     ],
     "approvals": [
-      "31 Ara 12:00 · \"5 semantic HTML tags I use on every site\" carousel'ını paylaş.",
-      "2 Oca 19:30 · \"Devlog #20: Adding a low health warning to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "3 Oca 19:30 · \"C# in 15 seconds: Console.KeyAvailable\" Reels'ini çek, kurgula ve paylaş.",
-      "4 Oca 19:30 · \"Export your edit right: Reels settings that work\" Reels'ini çek, kurgula ve paylaş. Checklist'te açık: bağlantılar, isim alanı, Öne çıkanlar, sabitleme, kategori."
+      "1 Oca 19:30 · \"Devlog #21: Adding enemy health bars to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "2 Oca 19:30 · \"C# in 15 seconds: params\" Reels'ini çek, kurgula ve paylaş.",
+      "3 Oca 19:30 · \"Caption pop: highlight the key word\" Reels'ini çek, kurgula ve paylaş.",
+      "4 Oca 12:00 · \"5 List<T> methods I use all the time\" carousel'ını paylaş. Checklist'te açık: bağlantılar, isim alanı, Öne çıkanlar, sabitleme, kategori."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #20'de gösterdiğin düşük can uyarısı gerçekten oyunda olmalı; çekmeden önce kontrol et."
+      "Devlog #21'de gösterdiğin düşman can çubukları gerçekten oyunda olmalı; çekmeden önce kontrol et."
     ]
   },
   "trends": [
@@ -63,9 +63,9 @@ window.OFIS = {
       "forUs": "Her içeriğin ilk cümlesinde net konu kelimesi (C#, RPG devlog, video editing); niş dışına çıkma"
     },
     {
-      "format": "Paylaşım ve izlenme tamamlama odaklı içerik",
-      "why": "Üçüncü taraf blogları paylaşım ve izlenme süresinin beğeniden daha önemli olduğunu söylüyor; resmî doğrulama yok. Nisan 2026'dan beri başkasının içeriğini yeniden paylaşan hesaplar önerilerde gösterilmiyor (tek kaynak, Instagram'ın yaratıcı sayfasına atıfla), bu yüzden sadece kendi kayıtlarını kullan.",
-      "forUs": "Sadece kendi ekran kayıtların; videoları 15-20 sn tut, sonunda 'Save this' ya da soru ile paylaşımı teşvik et"
+      "format": "Yeni yıl 'seri başlangıcı' içeriği",
+      "why": "Yıl sonu özet ve 'geride bıraktıklarım' Reels'leri bu hafta çok paylaşılıyor (Newengen, Virlo özetleri; üçüncü taraf, resmî değil). Aynı akışta yeni yıl hedefi / yeni seri başlatmak izleyiciye takip etme nedeni verir.",
+      "forUs": "1 Oca'da Devlog #21 ile yeni yılın ilk bölümünü başlat; sonunda bir sonraki bölümün teaser'ı"
     },
     {
       "format": "Trial Reels ile deneme",
@@ -97,51 +97,43 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "31 Ara",
-      "day": "Perşembe",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "5 semantic HTML tags I use on every site",
-      "pillar": "Web işleri"
-    },
-    {
       "date": "1 Oca",
       "day": "Cuma",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: which HTML tag do you forget most?",
-      "pillar": "Web işleri"
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #21: Adding enemy health bars to my RPG",
+      "pillar": "Runeveil devlog"
     },
     {
       "date": "2 Oca",
       "day": "Cumartesi",
       "time": "19:30",
       "type": "Reels",
-      "title": "Devlog #20: Adding a low health warning to my RPG",
-      "pillar": "Runeveil devlog"
+      "title": "C# in 15 seconds: params",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "3 Oca",
       "day": "Pazar",
       "time": "19:30",
       "type": "Reels",
-      "title": "C# in 15 seconds: Console.KeyAvailable",
-      "pillar": "C# ipuçları"
+      "title": "Caption pop: highlight the key word",
+      "pillar": "Video kurgu"
     },
     {
       "date": "4 Oca",
       "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Export your edit right: Reels settings that work",
-      "pillar": "Video kurgu"
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 List<T> methods I use all the time",
+      "pillar": "C# ipuçları"
     },
     {
       "date": "5 Oca",
       "day": "Salı",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "How I organize a small C# console project",
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: for or foreach?",
       "pillar": "C# ipuçları"
     },
     {
@@ -149,133 +141,141 @@ window.OFIS = {
       "day": "Çarşamba",
       "time": "19:30",
       "type": "Reels",
-      "title": "Devlog #21: Adding enemy health bars to my RPG",
+      "title": "Devlog #22: Adding a kill counter to my RPG",
+      "pillar": "Runeveil devlog"
+    },
+    {
+      "date": "7 Oca",
+      "day": "Perşembe",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "How I plan a new game feature in 5 steps",
       "pillar": "Runeveil devlog"
     }
   ],
   "reels": [
     {
-      "title": "Devlog #20: Adding a low health warning to my RPG",
-      "length": "16 sn",
-      "hook": "I kept dying in my RPG without noticing my health was low. So I added a warning.",
+      "title": "Devlog #21: Adding enemy health bars to my RPG",
+      "length": "17 sn",
+      "hook": "I could not tell how close I was to killing an enemy in my RPG. So I added health bars.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Runeveil'de oyuncu can azken ölüyor, ekranda uyarı yok",
-          "text": "I died and never saw it coming."
+          "visual": "Runeveil'de oyuncu bir düşmana vuruyor, düşmanın canı belli değil",
+          "text": "How many hits left? No idea."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda canın belirli bir değerin altına düştüğünü kontrol eden if satırı (kendi gerçek kodun)",
-          "text": "Step 1: check if health is low"
+          "visual": "Kodda düşmanın canını ve en yüksek canını tutan alanlar (kendi gerçek kodun)",
+          "text": "Step 1: store max health"
         },
         {
-          "t": "6-10 sn",
-          "visual": "Can düşükken ekran kenarı kırmızı yanıp sönüyor",
-          "text": "Step 2: flash the screen edge red"
-        },
-        {
-          "t": "10-13 sn",
-          "visual": "Önce / sonra yan yana oyun kaydı",
-          "text": "Now I know when to heal."
-        },
-        {
-          "t": "13-16 sn",
-          "visual": "Oyun ekranı",
-          "text": "What warning would you add?"
-        }
-      ],
-      "caption": "Devlog #20 of building Runeveil in public.\n\nMy browser pixel-art RPG now flashes the edge of the screen red when my health gets low. Small change, but I stopped dying without seeing it coming.\n\nWhat warning would you add to a game like this? Tell me in the comments.\n\nCode: github.com/axmedooo",
-      "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "LOW HEALTH WARNING",
-      "edit": "Sadece oyunda gerçekten olan özelliği göster; uyarıyı henüz eklemediysen önce ekle, sonra çek. Kırmızı yanıp sönme anını yavaşlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
-    },
-    {
-      "title": "C# in 15 seconds: Console.KeyAvailable",
-      "length": "15 sn",
-      "hook": "Your C# game freezes while waiting for a key. Here is the fix.",
-      "shots": [
-        {
-          "t": "0-2 sn",
-          "visual": "Kod: Console.ReadKey() çağrısı oyun döngüsünü bekletiyor, yılan duruyor",
-          "text": "ReadKey stops your whole game."
-        },
-        {
-          "t": "2-7 sn",
-          "visual": "Kod: if (Console.KeyAvailable) { ... } bloğu",
-          "text": "Check KeyAvailable first"
-        },
-        {
-          "t": "7-11 sn",
-          "visual": "Kod: ConsoleKey key = Console.ReadKey(true).Key;",
-          "text": "true hides the key on screen"
+          "t": "6-11 sn",
+          "visual": "Düşmanın üstünde küçük bir can çubuğu, vurdukça kısalıyor",
+          "text": "Step 2: draw a bar above it"
         },
         {
           "t": "11-14 sn",
-          "visual": "Konsolda yılan durmadan hareket ediyor",
-          "text": "The game keeps running."
+          "visual": "Önce / sonra yan yana oyun kaydı",
+          "text": "Now I know when to attack."
+        },
+        {
+          "t": "14-17 sn",
+          "visual": "Oyun ekranı",
+          "text": "Next: a kill counter. Follow along!"
+        }
+      ],
+      "caption": "Devlog #21 of building Runeveil in public.\n\nMy browser pixel-art RPG now shows a health bar above each enemy, so I can see how close I am to winning a fight.\n\nWhat would you add to an RPG enemy to make fights clearer? Tell me in the comments.\n\nCode: github.com/axmedooo",
+      "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
+      "cover": "ENEMY HEALTH BARS",
+      "edit": "Sadece oyunda gerçekten olan özelliği göster; can çubuklarını henüz eklemediysen önce ekle, sonra çek. Çubuğun kısaldığı anı yavaşlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+    },
+    {
+      "title": "C# in 15 seconds: params",
+      "length": "15 sn",
+      "hook": "Stop writing five overloads. One C# keyword takes any number of arguments.",
+      "shots": [
+        {
+          "t": "0-2 sn",
+          "visual": "Kod: Sum(int a, int b) ve Sum(int a, int b, int c) gibi tekrarlanan metotlar",
+          "text": "Too many overloads?"
+        },
+        {
+          "t": "2-7 sn",
+          "visual": "Kod: static int Sum(params int[] numbers)",
+          "text": "Add params before the array"
+        },
+        {
+          "t": "7-11 sn",
+          "visual": "Kod: Sum(1, 2, 3) ve Sum(5, 10) çağrıları",
+          "text": "Pass as many values as you want"
+        },
+        {
+          "t": "11-14 sn",
+          "visual": "Konsol çıktısı: 6 ve 15",
+          "text": "One method. Any count."
         },
         {
           "t": "14-15 sn",
           "visual": "Kod ekranı",
-          "text": "Save this for your game"
+          "text": "Save this for later"
         }
       ],
-      "caption": "Console.ReadKey() waits until you press a key, so your game loop freezes. Check Console.KeyAvailable first and only read a key when one is waiting:\n\nif (Console.KeyAvailable)\n{\n    ConsoleKey key = Console.ReadKey(true).Key;\n}\n\nThe true hides the typed key on the screen. I use this idea in my C# snake game.\n\nHave you built a game loop in the console?",
+      "caption": "Instead of writing a new overload for every number of arguments, use the params keyword. It lets one method take any number of values:\n\nstatic int Sum(params int[] numbers)\n{\n    int total = 0;\n    foreach (int n in numbers)\n    {\n        total += n;\n    }\n    return total;\n}\n\nConsole.WriteLine(Sum(1, 2, 3)); // 6\n\nparams must be the last parameter in the method.\n\nHave you used params before?",
       "hashtags": "#csharp #programming #dotnet #coding #learncsharp",
-      "cover": "KEYAVAILABLE",
-      "edit": "Kodu büyük göster, JetBrains Mono. Console.KeyAvailable ifadesini vurgu rengiyle (#E0A96D), true kısmını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan; yılan oyunu kaydı için Konsol Yılan projeni çalıştır. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# PARAMS",
+      "edit": "Kodu büyük göster, JetBrains Mono. params kelimesini vurgu rengiyle (#E0A96D), çıktıyı yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "Export your edit right: Reels settings that work",
+      "title": "Caption pop: highlight the key word",
       "length": "16 sn",
-      "hook": "Your edit looks sharp in the editor, then blurry on Instagram. Check these settings.",
+      "hook": "Your captions are all one color. Change one word and people keep watching.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Aynı klibin editörde net, telefonda bulanık görünmesi",
-          "text": "Sharp here. Blurry there."
+          "visual": "Düz beyaz altyazılı sıkıcı bir klip",
+          "text": "Same color. Easy to skip."
         },
         {
           "t": "2-6 sn",
-          "visual": "Dışa aktarma ekranı: çözünürlük 1080x1920",
-          "text": "Size: 1080x1920 vertical"
+          "visual": "Kurgu programında altyazı penceresi, tek kelime seçili",
+          "text": "Pick the key word"
         },
         {
           "t": "6-10 sn",
-          "visual": "Dışa aktarma ekranı: kare hızı 30 fps",
-          "text": "Frame rate: 30 fps"
+          "visual": "O kelimenin rengini amber (#E0A96D) yapma",
+          "text": "Change its color"
         },
         {
-          "t": "10-13 sn",
-          "visual": "İki klip yan yana: düşük ve yüksek kalite",
-          "text": "Export at the highest quality"
+          "t": "10-14 sn",
+          "visual": "Önce / sonra yan yana: düz altyazı ve vurgulu altyazı",
+          "text": "Now the eye knows where to look."
         },
         {
-          "t": "13-16 sn",
+          "t": "14-16 sn",
           "visual": "Zaman çizelgesi",
-          "text": "What do you edit in?"
+          "text": "Do you highlight words?"
         }
       ],
-      "caption": "The export settings I use for my Reels: 1080x1920 vertical, 30 fps, and the highest quality my editor offers. Exporting small or low quality is the easiest way to make a good edit look soft after upload.\n\nI edit on CapCut desktop with my own footage.\n\nWhat do you edit in?",
+      "caption": "A simple caption trick: pick the one word that matters in each line and change its color. It guides the eye and makes the video easier to follow, especially with the sound off.\n\nI do this in CapCut desktop on my own footage.\n\nDo you highlight words in your captions?",
       "hashtags": "#videoediting #editingtips #contentcreator #capcut #reelstips",
-      "cover": "EXPORT IT RIGHT",
-      "edit": "Kendi dışa aktarma ekranını kaydet; ayarların gerçekten bunlar olduğundan emin ol (1080x1920, 30 fps, en yüksek kalite). Önce / sonra için aynı klibi düşük kaliteyle de dışa aktar. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "CAPTION POP",
+      "edit": "Kendi ekran kaydını kullan; vurguladığın kelimeyi gerçekten editörde değiştir. Güvenli alanı koru: yazı alttaki %20'den uzak dursun. Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "5 semantic HTML tags I use on every site",
+    "title": "5 List<T> methods I use all the time",
     "slides": [
-      "5 semantic HTML tags I use on every site",
-      "1. <header>\nThe top of the page or a section.\nUsually holds the logo and the title.",
-      "2. <nav>\nYour main menu links go here.\nScreen readers can jump straight to it.",
-      "3. <main>\nThe main content of the page.\nUse it once per page.",
-      "4. <section>\nA group of related content.\nGive each one a heading.",
-      "5. <footer>\nThe bottom of the page.\nContact info, links and copyright.",
-      "Save this for your next site.\nWhich HTML tag do you forget most?"
+      "5 List<T> methods I use all the time",
+      "1. Add\nvar items = new List<string>();\nitems.Add(\"sword\");\nAdds an item to the end.",
+      "2. Remove\nitems.Remove(\"sword\");\nRemoves the first match.\nReturns true if it found one.",
+      "3. Contains\nbool has = items.Contains(\"potion\");\nChecks if an item is in the list.",
+      "4. Sort\nvar nums = new List<int> { 3, 1, 2 };\nnums.Sort();\nNow the list is 1, 2, 3.",
+      "5. Clear\nitems.Clear();\nRemoves everything at once.",
+      "Save this for your next project.\nWhich List method do you use most?"
     ],
-    "caption": "Five semantic HTML tags I use on every website: header, nav, main, section and footer. They make the page easier to read for people, screen readers and search engines, and the code is easier to follow too.\n\nWhich HTML tag do you forget most?",
-    "hashtags": "#webdevelopment #coding #html #webdesign #frontend"
+    "caption": "Five List<T> methods I use all the time in my C# projects: Add, Remove, Contains, Sort and Clear. They cover most of what I need when I keep a collection of items, like an inventory in a game.\n\nWhich List method do you use most?",
+    "hashtags": "#csharp #coding #dotnet #programming #learncsharp"
   },
   "design": {
     "palette": [
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #20 kapağı arka planı",
-        "text": "Dark pixel art dungeon with a soft red glow along the screen edges and a tiny heart icon, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #21 kapağı arka planı",
+        "text": "Dark pixel art dungeon corridor with a small glowing green bar shape floating above a silhouette, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "Semantic HTML carousel arka planı",
-        "text": "Minimal dark charcoal background #0F1113 with faint teal angle bracket outlines and thin page layout wireframe lines, soft film grain, 1080x1350, no text"
+        "for": "C# params Reels kapağı",
+        "text": "Minimal dark charcoal vertical frame with faint teal curly braces and a row of small amber dots, empty top area for text, vertical, no text, no people"
       },
       {
-        "for": "Export ayarları Reels kapağı",
-        "text": "Dark charcoal vertical frame with a faint teal progress bar and small amber dots, empty top area for text, vertical, no text, no people"
+        "for": "List<T> carousel arka planı",
+        "text": "Dark charcoal background #0F1113 with faint teal square bracket outlines and a thin grid of small stacked boxes, soft film grain, 1080x1350, no text"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Yeni yılın ilk haftasında yayınladığın her gönderinin Insights'ında kaydetme ve paylaşım sayısını yaz; devlog, C# ipucu ve kurgu içeriklerini bu iki değere göre karşılaştır ve ocak planını kazanan türe göre ayarla. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Bu hafta 1 Oca'daki devlog'u ve 2 Oca'daki C# ipucunu aynı saatte yayınla; 48 saat sonra Insights'ta ikisinin kaydetme ve paylaşım sayısını karşılaştır ve kazanan türü not al. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -487,6 +487,10 @@ window.OFIS = {
       {
         "when": "Oyun döngüsü / klavye sorusu",
         "text": "Good question! KeyAvailable tells you if a key is waiting, so ReadKey only runs when there is one and the game doesn't freeze. Want a full tip on that?"
+      },
+      {
+        "when": "Params / metot sorusu",
+        "text": "Good question! params lets one method take any number of values, so you don't need a new overload for each count. Want a full tip on that?"
       }
     ]
   },
