@@ -1,6 +1,6 @@
 // avacenter Insta Ofisi: the day's package. Posts are in English (the account is English); notes are in Turkish.
 window.OFIS = {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "account": {
     "handle": "avaccenter",
     "brand": "avacenter",
@@ -11,34 +11,34 @@ window.OFIS = {
     "bio": "Junior C# developer. Websites & video edits.\navacenter: what I'm working on.\ngithub.com/axmedooo\nlinkedin.com/in/ahmad-allahverdiyev-46437122b"
   },
   "status": {
-    "lider": "2-8 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
-    "trend": "2 arama yaptı (Later, Planable, Perroly, SocialPilot, Metricool özetleri): yeni yıl hedef kolajı ve 'flop' formatları öne çıkıyor; Instagram'ın doğruladığı yeni bir kural yok, 5 hashtag sınırı geçerli (tek SEO kaynağının 16 Şubat hashtag arama iddiası doğrulanmadığı için kurallara eklenmedi).",
-    "strateji": "Sütun paylarını korudu ve 2-8 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
-    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #22 (kill counter), C# varsayılan parametre ipucu ve hook'u başa taşıma kurgusu; ayrıca C# exception handling carousel'ını hazırladı.",
+    "lider": "3-9 Ocak haftası için odağı, öncelikleri, onayları ve riskleri yeniledi.",
+    "trend": "2 arama yaptı (Later, Buffer, Metricool, Engadget, SocialPilot özetleri): seri Reels ve Trial Reels öne çıkıyor, özgün içerik öncelikli; 5 hashtag sınırı (Aralık 2025) geçerli, tek kaynağın 'AI etiketi zorunluluğu' iddiası doğrulanmadığı için kurallara eklenmedi, kendi çekimlerini kullandığın için zaten etkilenmiyorsun.",
+    "strateji": "Sütun paylarını korudu ve 3-9 Ocak için 4 Reels, 2 carousel, 1 story'lik yeni planı yazdı.",
+    "senarist": "3 yeni Reels yazdı: Runeveil Devlog #23 (düşman doğma sayacı), C# ThrowIfNull ipucu ve renk eşleştirme kurgusu; ayrıca C# dosya işlemleri carousel'ını hazırladı.",
     "caption": "Her içerik için soruyla biten İngilizce caption ve tam 5 hashtag (2 geniş + 3 niş) yazdı.",
     "tasarim": "Palet ve kuralları korudu; bugünün kapakları ve carousel için 3 yeni 'yazısız' görsel prompt'u yazdı.",
     "kurgu": "Kurgu kurallarında değişiklik gerekmedi; her Reels'in kendi kurgu notunu yazdı.",
-    "analist": "Anlık değerleri korudu; Reels'lerin ilk 3 saniye tutma oranını karşılaştırma ipucunu yazdı.",
-    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve varsayılan parametre soruları için yeni bir yanıt şablonu ekledi.",
-    "yetenek": "'instagram' ve 'reels' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
+    "analist": "Anlık değerleri korudu; aynı saatte yayınlanan Reels'leri 48 saat sonra karşılaştırma ve kaydetme oranı ipucunu yazdı.",
+    "topluluk": "Açık checklist maddelerini olduğu gibi bıraktı ve ThrowIfNull soruları için yeni bir yanıt şablonu ekledi.",
+    "yetenek": "'carousel' ve 'personal brand' aramalarını çalıştırdı: arama servisi hata verdi, skill listesi aynı kaldı."
   },
   "leader": {
-    "focus": "2-8 Ocak haftasında 3 yeni Reels ve C# exception carousel'ı hazır; yeni yılın ilk devlog'unu ertelemeden paylaş, Reels'lerin ilk 3 saniyesine dikkat et ve yorumlara 30 dakika içinde cevap ver.",
+    "focus": "3-9 Ocak haftasında 3 yeni Reels ve C# dosya işlemleri carousel'ı hazır; Devlog serisini sürdür, Reels'lerin ilk 3 saniyesine dikkat et ve yorumlara 30 dakika içinde cevap ver.",
     "priorities": [
-      "2 Oca Devlog #22 için Reels Senaristi'nin planını kullan; kill counter'ı gerçekten oyuna ekledikten sonra çek.",
-      "3 ve 4 Oca Reels'lerini Video Editörü'nün kurgu notlarına göre kendi çekimlerinle hazırla.",
-      "5 Oca carousel'ı için Reels Senaristi'nin exception slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
-      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in ilk 3 saniye notunu uygula."
+      "3 Oca Devlog #23 için Reels Senaristi'nin planını kullan; spawn sayacını gerçekten oyuna ekledikten sonra çek.",
+      "4 ve 5 Oca Reels'lerini Video Editörü'nün kurgu notlarına göre kendi çekimlerinle hazırla.",
+      "6 Oca carousel'ı için Reels Senaristi'nin dosya işlemleri slaytlarını ve Görsel Tasarımcı'nın arka plan prompt'unu kullan.",
+      "Yorumlarda Topluluk Yöneticisi'nin şablonlarını kullan ve Analist'in 48 saat karşılaştırma notunu uygula."
     ],
     "approvals": [
-      "2 Oca 19:30 · \"Devlog #22: Adding a kill counter to my RPG\" Reels'ini çek, kurgula ve paylaş.",
-      "3 Oca 19:30 · \"C# in 15 seconds: default parameters\" Reels'ini çek, kurgula ve paylaş.",
-      "4 Oca 19:30 · \"Hook first: start with your best moment\" Reels'ini çek, kurgula ve paylaş.",
-      "5 Oca 12:00 · \"5 C# exception handling basics\" carousel'ını paylaş. Checklist'te açık: bağlantılar, isim alanı, Öne çıkanlar, sabitleme, kategori."
+      "3 Oca 19:30 · \"Devlog #23: Adding an enemy spawn timer to my RPG\" Reels'ini çek, kurgula ve paylaş.",
+      "4 Oca 19:30 · \"C# in 15 seconds: ThrowIfNull\" Reels'ini çek, kurgula ve paylaş.",
+      "5 Oca 19:30 · \"Color match: make two clips look like one scene\" Reels'ini çek, kurgula ve paylaş.",
+      "6 Oca 12:00 · \"5 C# file handling basics\" carousel'ını paylaş. Checklist'te açık: bağlantılar, isim alanı, Öne çıkanlar, sabitleme, kategori."
     ],
     "risks": [
       "Hesapta hâlâ gönderi yok: ilk haftalarda erişim düşük olabilir, seriyi bırakma.",
-      "Devlog #22'de gösterdiğin kill counter gerçekten oyunda olmalı; çekmeden önce kontrol et."
+      "Devlog #23'te gösterdiğin spawn sayacı gerçekten oyunda olmalı; çekmeden önce kontrol et."
     ]
   },
   "trends": [
@@ -63,9 +63,9 @@ window.OFIS = {
       "forUs": "Her içeriğin ilk cümlesinde net konu kelimesi (C#, RPG devlog, video editing); niş dışına çıkma"
     },
     {
-      "format": "Yeni yıl hedef kolajı ('2027 I'm ready')",
-      "why": "Later'ın Ocak özeti, hedeflerin görsellerini klibin üstüne koyan '2027 I'm ready' kolajlarını ve yıl sonu 'flop' formatlarını öne çıkarıyor (üçüncü taraf özet, resmî değil). Yeni yıl akışında hedef göstermek izleyiciye takip etme nedeni verir.",
-      "forUs": "2 Oca'da Devlog #22 ile seriyi sürdür; ekranda 2027 hedeflerinden birini (ör. Runeveil'e yeni özellik) kısa göster, sonunda bir sonraki bölümün teaser'ı"
+      "format": "Özgün, kendi çekimin içerik",
+      "why": "Instagram'ın özgün içeriği öne çıkarıp toplayıcı hesapları geride bırakan algoritma değişikliği Engadget ve Social Media Today'de anlatılıyor (ikincil kaynak, resmî açıklama değil).",
+      "forUs": "Her Reels'te kendi ekran kaydın ve kendi kodun; başkasının klibi ya da hazır içerik yok"
     },
     {
       "format": "Trial Reels ile deneme",
@@ -97,56 +97,56 @@ window.OFIS = {
   ],
   "plan": [
     {
-      "date": "2 Oca",
-      "day": "Cumartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Devlog #22: Adding a kill counter to my RPG",
-      "pillar": "Runeveil devlog"
-    },
-    {
       "date": "3 Oca",
       "day": "Pazar",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "C# in 15 seconds: default parameters",
-      "pillar": "C# ipuçları"
-    },
-    {
-      "date": "4 Oca",
-      "day": "Pazartesi",
-      "time": "19:30",
-      "type": "Reels",
-      "title": "Hook first: start with your best moment",
-      "pillar": "Video kurgu"
-    },
-    {
-      "date": "5 Oca",
-      "day": "Salı",
-      "time": "12:00",
-      "type": "Carousel",
-      "title": "5 C# exception handling basics",
-      "pillar": "C# ipuçları"
-    },
-    {
-      "date": "6 Oca",
-      "day": "Çarşamba",
-      "time": "20:00",
-      "type": "Story",
-      "title": "Poll: try/catch or TryParse?",
-      "pillar": "C# ipuçları"
-    },
-    {
-      "date": "7 Oca",
-      "day": "Perşembe",
       "time": "19:30",
       "type": "Reels",
       "title": "Devlog #23: Adding an enemy spawn timer to my RPG",
       "pillar": "Runeveil devlog"
     },
     {
+      "date": "4 Oca",
+      "day": "Pazartesi",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "C# in 15 seconds: ThrowIfNull",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "5 Oca",
+      "day": "Salı",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Color match: make two clips look like one scene",
+      "pillar": "Video kurgu"
+    },
+    {
+      "date": "6 Oca",
+      "day": "Çarşamba",
+      "time": "12:00",
+      "type": "Carousel",
+      "title": "5 C# file handling basics",
+      "pillar": "C# ipuçları"
+    },
+    {
+      "date": "7 Oca",
+      "day": "Perşembe",
+      "time": "20:00",
+      "type": "Story",
+      "title": "Poll: File.ReadAllText or ReadAllLines?",
+      "pillar": "C# ipuçları"
+    },
+    {
       "date": "8 Oca",
       "day": "Cuma",
+      "time": "19:30",
+      "type": "Reels",
+      "title": "Devlog #24: Adding a wave counter to my RPG",
+      "pillar": "Runeveil devlog"
+    },
+    {
+      "date": "9 Oca",
+      "day": "Cumartesi",
       "time": "12:00",
       "type": "Carousel",
       "title": "5 quick wins for a faster website",
@@ -155,65 +155,65 @@ window.OFIS = {
   ],
   "reels": [
     {
-      "title": "Devlog #22: Adding a kill counter to my RPG",
+      "title": "Devlog #23: Adding an enemy spawn timer to my RPG",
       "length": "16 sn",
-      "hook": "My RPG never told me how many enemies I had beaten. So I added a kill counter.",
+      "hook": "My RPG enemies appeared all at once. So I gave them a spawn timer.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Runeveil'de oyuncu bir düşmanı yeniyor, ekranda hiçbir sayı yok",
-          "text": "How many enemies did I beat? No idea."
+          "visual": "Runeveil'de ekran bir anda düşmanlarla doluyor",
+          "text": "Too many enemies, all at once."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kodda kill sayısını tutan bir alan ve düşman ölünce artıran satır (kendi gerçek kodun)",
-          "text": "Step 1: count every defeat"
+          "visual": "Kodda geri sayım değişkeni ve süre dolunca düşman oluşturan satır (kendi gerçek kodun)",
+          "text": "Step 1: add a countdown"
         },
         {
           "t": "6-11 sn",
-          "visual": "Ekranın köşesinde 'Kills: 3' yazısı, her düşman ölünce sayı artıyor",
-          "text": "Step 2: show it on screen"
+          "visual": "Oyunda düşmanlar birkaç saniyede bir tek tek beliriyor",
+          "text": "Step 2: spawn one enemy per tick"
         },
         {
           "t": "11-14 sn",
           "visual": "Önce / sonra yan yana oyun kaydı",
-          "text": "Now every fight counts."
+          "text": "Now every fight has a rhythm."
         },
         {
           "t": "14-16 sn",
           "visual": "Oyun ekranı",
-          "text": "Next: an enemy spawn timer. Follow along!"
+          "text": "Next: a wave counter. Follow along!"
         }
       ],
-      "caption": "Devlog #22 of building Runeveil in public.\n\nMy browser pixel-art RPG now counts every enemy I defeat and shows the number on screen, so each fight feels like progress.\n\nWhat stat would you track in an RPG? Tell me in the comments.\n\nCode: github.com/axmedooo",
+      "caption": "Devlog #23 of building Runeveil in public.\n\nMy browser pixel-art RPG now spawns enemies on a timer, one at a time, so fights feel fair instead of chaotic.\n\nWhat would you spawn next in an RPG? Tell me in the comments.\n\nCode: github.com/axmedooo",
       "hashtags": "#gamedev #indiedev #pixelart #buildinpublic #devlog",
-      "cover": "KILL COUNTER",
-      "edit": "Sadece oyunda gerçekten olan özelliği göster; kill counter'ı henüz eklemediysen önce ekle, sonra çek. Sayının arttığı anı yavaşlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
+      "cover": "SPAWN TIMER",
+      "edit": "Sadece oyunda gerçekten olan özelliği göster; spawn sayacını henüz eklemediysen önce ekle, sonra çek. Düşmanın belirdiği anı yavaşlat. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin bir oyun müziği, düşük ses."
     },
     {
-      "title": "C# in 15 seconds: default parameters",
+      "title": "C# in 15 seconds: ThrowIfNull",
       "length": "15 sn",
-      "hook": "Stop writing two versions of the same method. Give the parameter a default value.",
+      "hook": "Stop writing if (x == null) throw by hand. C# has a one-line version.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Kod: Greet(string name) ve Greet(string name, string greeting) adında iki benzer metot",
-          "text": "Two methods for one job?"
+          "visual": "Kod: if (name == null) { throw new ArgumentNullException(nameof(name)); } satırları",
+          "text": "Five lines for a null check?"
         },
         {
           "t": "2-7 sn",
-          "visual": "Kod: static void Greet(string name, string greeting = \"Hello\")",
-          "text": "Add = \"Hello\" to the parameter"
+          "visual": "Kod: ArgumentNullException.ThrowIfNull(name);",
+          "text": "One line: ThrowIfNull"
         },
         {
           "t": "7-11 sn",
-          "visual": "Kod: Greet(\"Ali\") ve Greet(\"Ali\", \"Welcome\") çağrıları",
-          "text": "Skip it or override it"
+          "visual": "Kod: Greet(null) çağrısı ve konsolda hata mesajı",
+          "text": "Null in? It throws right away."
         },
         {
           "t": "11-14 sn",
-          "visual": "Konsol çıktısı: Hello, Ali! ve Welcome, Ali!",
-          "text": "One method. Two ways to call it."
+          "visual": "Konsol çıktısı: Value cannot be null. (Parameter 'name')",
+          "text": "A clear message for free."
         },
         {
           "t": "14-15 sn",
@@ -221,60 +221,60 @@ window.OFIS = {
           "text": "Save this for later"
         }
       ],
-      "caption": "A default parameter gives an argument a value when the caller leaves it out. One method can replace two overloads:\n\nstatic void Greet(string name, string greeting = \"Hello\")\n{\n    Console.WriteLine($\"{greeting}, {name}!\");\n}\n\nGreet(\"Ali\");            // Hello, Ali!\nGreet(\"Ali\", \"Welcome\"); // Welcome, Ali!\n\nParameters with default values must come after the required ones.\n\nDo you use default parameters or overloads?",
+      "caption": "ArgumentNullException.ThrowIfNull checks an argument for null in one line and throws a clear error if it is null:\n\nstatic void Greet(string name)\n{\n    ArgumentNullException.ThrowIfNull(name);\n    Console.WriteLine($\"Hello, {name}!\");\n}\n\nIt is available in .NET 6 and newer.\n\nDo you check your arguments for null?",
       "hashtags": "#programming #coding #csharp #dotnet #codingtips",
-      "cover": "C# DEFAULT PARAMETERS",
-      "edit": "Kodu büyük göster, JetBrains Mono. = \"Hello\" kısmını vurgu rengiyle (#E0A96D), çıktıyı yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
+      "cover": "C# THROWIFNULL",
+      "edit": "Kodu büyük göster, JetBrains Mono. ThrowIfNull satırını vurgu rengiyle (#E0A96D), hata mesajını yeşil (#7FD1B9) vurgula. Kendi ekran kaydını kullan. Müzik: Instagram kütüphanesinden sakin lo-fi, düşük ses."
     },
     {
-      "title": "Hook first: start with your best moment",
+      "title": "Color match: make two clips look like one scene",
       "length": "17 sn",
-      "hook": "Your best moment is at second 12. Nobody will get there. Move it to second 0.",
+      "hook": "Two clips, two different colors. Here is how I make them look like one scene.",
       "shots": [
         {
           "t": "0-2 sn",
-          "visual": "Bir klibin zaman çizelgesi, en iyi an (ör. oyunda düşmanı yendiğin an) ortada işaretli",
-          "text": "Best moment at 0:12? Too late."
+          "visual": "Kendi iki klibin yan yana: biri sıcak, biri soğuk tonlu",
+          "text": "These two clips don't match."
         },
         {
           "t": "2-6 sn",
-          "visual": "Kurgu programında o anın 1-2 saniyelik kısmını kesip klibin en başına sürükleme",
-          "text": "Step 1: cut the best 2 seconds"
+          "visual": "Kurgu programında ilk klibi seçip parlaklık ve sıcaklık ayarlarını açma",
+          "text": "Step 1: pick your reference clip"
         },
         {
-          "t": "6-10 sn",
-          "visual": "Kesilen parçayı başa koyma ve üstüne kısa bir hook yazısı ekleme",
-          "text": "Step 2: put it first"
+          "t": "6-11 sn",
+          "visual": "İkinci klibin sıcaklık ve parlaklığını ilkine benzetme",
+          "text": "Step 2: adjust warmth and brightness"
         },
         {
-          "t": "10-14 sn",
-          "visual": "Önce / sonra yan yana: yavaş başlangıç ve güçlü başlangıç",
-          "text": "Now the first second has a reason to stay."
+          "t": "11-14 sn",
+          "visual": "Önce / sonra: ayrı görünen klipler ve uyumlu klipler",
+          "text": "Now it feels like one scene."
         },
         {
           "t": "14-17 sn",
           "visual": "Zaman çizelgesi",
-          "text": "Do you open with your best moment?"
+          "text": "Do you color match your clips?"
         }
       ],
-      "caption": "A simple editing trick: find the most interesting 1-2 seconds of your clip and move them to the very start. Viewers decide in the first seconds whether to keep watching, so give them a reason right away.\n\nI do this in CapCut desktop on my own footage.\n\nDo you open your videos with your best moment?",
+      "caption": "A small editing habit: pick one clip as your reference, then adjust the warmth and brightness of the other clips until they look like it. The cut feels smoother because the viewer does not notice the jump.\n\nI do this in CapCut desktop on my own footage.\n\nDo you color match your clips?",
       "hashtags": "#contentcreator #reelstips #videoediting #editingtips #capcut",
-      "cover": "HOOK FIRST",
-      "edit": "Kendi klibini kullan; gerçekten başa taşıdığın anı göster. İlk karede hook yazısı olsun, güvenli alanı koru (alttaki %20'den uzak dur). Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
+      "cover": "COLOR MATCH",
+      "edit": "Kendi klibini kullan; gerçekten ayar yaptığın önce/sonra farkını göster. Bölünmüş ekranla iki klibi yan yana koy. Güvenli alanı koru (alttaki %20'den uzak dur). Müzik: Instagram kütüphanesinden tempolu bir parça (uygulama içinde ekle)."
     }
   ],
   "carousel": {
-    "title": "5 C# exception handling basics",
+    "title": "5 C# file handling basics",
     "slides": [
-      "5 C# exception handling basics",
-      "1. try / catch\ntry\n{\n    int n = int.Parse(\"abc\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"Not a number\");\n}\nCatch the error instead of crashing.",
-      "2. Read the message\ncatch (FormatException ex)\n{\n    Console.WriteLine(ex.Message);\n}\nex tells you what went wrong.",
-      "3. finally\ntry\n{\n    // risky work\n}\nfinally\n{\n    Console.WriteLine(\"Always runs\");\n}\nRuns whether or not an error happened.",
-      "4. throw\nif (age < 0)\n{\n    throw new ArgumentException(\"Age cannot be negative\");\n}\nStop bad data early with a clear message.",
-      "5. Expected input? Skip exceptions\nif (int.TryParse(input, out int n))\n{\n    Console.WriteLine(n);\n}\nTryParse is cleaner for user input.",
-      "Save this for your next project.\nHow do you handle errors in your code?"
+      "5 C# file handling basics",
+      "1. Read a whole file\nstring text = File.ReadAllText(\"notes.txt\");\nConsole.WriteLine(text);\nOne line to read everything.",
+      "2. Read line by line\nstring[] lines = File.ReadAllLines(\"notes.txt\");\nforeach (string line in lines)\n{\n    Console.WriteLine(line);\n}\nYou get an array, one item per line.",
+      "3. Write a file\nFile.WriteAllText(\"notes.txt\", \"Hello file\");\nCreates the file or replaces its content.",
+      "4. Add without erasing\nFile.AppendAllText(\"notes.txt\", \"New line\" + Environment.NewLine);\nKeeps what is already in the file.",
+      "5. Check first\nif (File.Exists(\"notes.txt\"))\n{\n    Console.WriteLine(\"Found it\");\n}\nHelps you avoid a FileNotFoundException.",
+      "Save this for your next project.\nHow do you store data in your C# programs?"
     ],
-    "caption": "Five exception handling basics I use in my C# projects: try/catch, reading the message, finally, throw and TryParse for input that might be wrong. They help my console programs fail with a clear message instead of crashing.\n\nHow do you handle errors in your code?",
+    "caption": "Five file handling basics I use in my C# console projects: ReadAllText, ReadAllLines, WriteAllText, AppendAllText and File.Exists. They are all you need to save and load simple data.\n\nHow do you store data in your C# programs?",
     "hashtags": "#programming #coding #csharp #dotnet #learncsharp"
   },
   "design": {
@@ -309,16 +309,16 @@ window.OFIS = {
     ],
     "prompts": [
       {
-        "for": "Devlog #22 kapağı arka planı",
-        "text": "Dark pixel art dungeon room with a glowing amber tally mark pattern carved on a stone wall, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
+        "for": "Devlog #23 kapağı arka planı",
+        "text": "Dark pixel art dungeon with a glowing amber hourglass on a stone pedestal, empty top area for text, 4:5 vertical, high contrast, no text, no characters"
       },
       {
-        "for": "C# default parameters Reels kapağı",
-        "text": "Minimal dark charcoal vertical frame with faint teal curly braces and one softly glowing amber equals sign, empty top area for text, vertical, no text, no people"
+        "for": "C# ThrowIfNull Reels kapağı",
+        "text": "Minimal dark charcoal vertical frame with a faint teal shield outline and one softly glowing amber exclamation mark, empty top area for text, vertical, no text, no people"
       },
       {
-        "for": "C# exception carousel arka planı",
-        "text": "Dark charcoal background #0F1113 with faint teal outlines of a shield and a small warning triangle, thin grid lines, soft film grain, 1080x1350, no text"
+        "for": "C# dosya işlemleri carousel arka planı",
+        "text": "Dark charcoal background #0F1113 with faint teal outlines of a folder and a document page, thin grid lines, soft film grain, 1080x1350, no text"
       }
     ]
   },
@@ -366,7 +366,7 @@ window.OFIS = {
       "Profil ziyareti → takip oranı: biyografi ikna ediyor mu?",
       "Bağlantı tıklamaları: GitHub ve LinkedIn'e giden kişi sayısı."
     ],
-    "notes": "Bu hafta 2, 3 ve 4 Oca Reels'lerini aynı saatte yayınla; 48 saat sonra Insights'ta her birinin ilk 3 saniyeyi geçen izleyici oranını karşılaştır ve en iyi hook'u not al. Uydurma rakam yazma, sadece gerçek değerleri gir."
+    "notes": "Bu hafta 3, 4 ve 5 Oca Reels'lerini aynı saatte yayınla; 48 saat sonra Insights'ta ilk 3 saniyeyi geçen izleyici oranını karşılaştır. 6 Oca carousel'ında kaydetme sayısına bak: kod slaytları genelde kaydedilir. Uydurma rakam yazma, sadece gerçek değerleri gir."
   },
   "community": {
     "checklist": [
@@ -495,6 +495,10 @@ window.OFIS = {
       {
         "when": "Varsayılan parametre / overload sorusu",
         "text": "Good question! A default value lets callers skip an argument, so one method can replace a few overloads. Want a full tip on that?"
+      },
+      {
+        "when": "Null kontrolü / ThrowIfNull sorusu",
+        "text": "Good question! ThrowIfNull stops the method right away if an argument is null, with a clear message. Want a full tip on that?"
       }
     ]
   },
